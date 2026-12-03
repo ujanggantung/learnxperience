@@ -1,13 +1,17 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { getClosingSoon, getFeatured, getStats, getTopics, listOpportunities } from "@/lib/queries";
+import {
+  allTopicsServer,
+  closingSoonItems,
+  featuredItems,
+  listItems,
+  statsCards,
+} from "@/lib/data-server";
 import { OpportunityCard } from "@/components/opportunity-card";
 import { LEVELS, site } from "@/lib/site";
 import {
   IconArrowRight, IconCalendar, IconCap, IconCheck, IconClock, IconSearch, IconTrophy,
 } from "@/components/icons";
-
-export const revalidate = 300;
 
 export const metadata: Metadata = {
   title: `${site.name} — Info Lomba & Beasiswa Terbaru`,
@@ -24,15 +28,13 @@ function Stat({ value, label }: { value: number | string; label: string }) {
   );
 }
 
-export default async function HomePage() {
-  const [stats, closing, featuredBeasiswa, featuredLomba, topics, latest] = await Promise.all([
-    getStats(),
-    getClosingSoon(6),
-    getFeatured(4, "beasiswa"),
-    getFeatured(4, "lomba"),
-    getTopics(),
-    listOpportunities({ sort: "newest", perPage: 6 }),
-  ]);
+export default function HomePage() {
+  const stats = statsCards();
+  const closing = closingSoonItems(14, 6);
+  const featuredBeasiswa = featuredItems(4, "beasiswa");
+  const featuredLomba = featuredItems(4, "lomba");
+  const topics = allTopicsServer;
+  const latest = listItems({ sort: "newest", perPage: 6 });
 
   const topicLomba = topics.filter((t) => t.kind !== "beasiswa").slice(0, 10);
   const topicBeasiswa = topics.filter((t) => t.kind !== "lomba").slice(0, 6);

@@ -32,6 +32,9 @@ cd "$WORKDIR"
 echo "▸ npm ci"
 npm ci --silent
 
+echo "▸ reset + seed database lokal (PGlite di folder build)"
+npm run db:reset
+
 echo "▸ export dataset"
 npm run data:export
 
