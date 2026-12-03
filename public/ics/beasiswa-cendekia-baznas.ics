@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Learn Xperience//Lomba & Beasiswa//ID
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Beasiswa Cendekia BAZNAS
+X-WR-TIMEZONE:Asia/Jakarta
+BEGIN:VEVENT
+UID:beasiswa-cendekia-baznas@learnxperience
+DTSTAMP:20261203T180237Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:[Beasiswa] Beasiswa Cendekia BAZNAS
+DESCRIPTION:Bantuan biaya kuliah dan pembinaan bagi mahasiswa D4/S1 dari 
+ keluarga prasejahtera di 246 perguruan tinggi mitra BAZNAS.\n\nSumber: h
+ ttps://baznas.go.id/news-show/BAZNAS_RI_Bersama_Kemendiktisaintek_Resmi_
+ Buka_Beasiswa_Cendekia_2026_di_246_Perguruan_Tinggi/4303\nInfo: https://
+ ujanggantung.github.io/learnxperience/beasiswa/beasiswa-cendekia-baznas
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/beasiswa-cende
+ kia-baznas
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

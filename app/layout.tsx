@@ -1,0 +1,63 @@
+import type { Metadata, Viewport } from "next";
+import { Plus_Jakarta_Sans } from "next/font/google";
+import "./globals.css";
+import { SiteHeader } from "@/components/site-header";
+import { SiteFooter } from "@/components/site-footer";
+import { MobileNav } from "@/components/mobile-nav";
+import { site } from "@/lib/site";
+
+const font = Plus_Jakarta_Sans({
+  subsets: ["latin"],
+  variable: "--font-sans",
+  display: "swap",
+});
+
+export const metadata: Metadata = {
+  metadataBase: new URL(site.url),
+  title: {
+    default: `${site.name} — ${site.tagline}`,
+    template: `%s · ${site.name}`,
+  },
+  description: site.description,
+  applicationName: site.name,
+  keywords: [
+    "lomba", "beasiswa", "lomba pelajar", "beasiswa dalam negeri", "beasiswa luar negeri",
+    "olimpiade", "lomba mahasiswa", "info lomba 2026", "beasiswa 2026",
+  ],
+  openGraph: {
+    type: "website",
+    locale: site.locale,
+    siteName: site.name,
+    title: `${site.name} — ${site.tagline}`,
+    description: site.description,
+    url: site.url,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${site.name} — ${site.tagline}`,
+    description: site.description,
+  },
+  robots: { index: true, follow: true },
+};
+
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
+    { media: "(prefers-color-scheme: dark)", color: "#0b0e1b" },
+  ],
+  width: "device-width",
+  initialScale: 1,
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="id" className={`${font.variable} h-full`}>
+      <body className="flex min-h-full flex-col pb-16 md:pb-0">
+        <SiteHeader />
+        <main className="flex-1 pb-20 md:pb-0">{children}</main>
+        <SiteFooter />
+        <MobileNav />
+      </body>
+    </html>
+  );
+}

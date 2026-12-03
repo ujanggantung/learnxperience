@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Learn Xperience//Lomba & Beasiswa//ID
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Australia Awards Scholarships (Indonesia)
+X-WR-TIMEZONE:Asia/Jakarta
+BEGIN:VEVENT
+UID:australia-awards-scholarships@learnxperience
+DTSTAMP:20261203T180237Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:[Beasiswa] Australia Awards Scholarships (Indonesia)
+DESCRIPTION:Beasiswa penuh pemerintah Australia untuk magister dan riset 
+ doktoral di universitas Australia\, dengan fokus kepemimpinan dan pemban
+ gunan.\n\nSumber: https://www.australiaawardsindonesia.org/id/Howtoapply
+ \nInfo: https://ujanggantung.github.io/learnxperience/beasiswa/australia
+ -awards-scholarships
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/australia-awar
+ ds-scholarships
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

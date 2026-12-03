@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Learn Xperience//Lomba & Beasiswa//ID
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:KAUST Fellowship (MS & PhD)
+X-WR-TIMEZONE:Asia/Jakarta
+BEGIN:VEVENT
+UID:kaust-fellowship@learnxperience
+DTSTAMP:20261203T180237Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:[Beasiswa] KAUST Fellowship (MS & PhD)
+DESCRIPTION:Beasiswa penuh KAUST Arab Saudi untuk S2 dan S3 bidang sains 
+ dan teknik: kuliah gratis\, tunjangan bulanan\, perumahan\, dan asuransi
+ .\n\nSumber: https://admissions.kaust.edu.sa/how-to-apply/admission-time
+ lines\nInfo: https://ujanggantung.github.io/learnxperience/beasiswa/kaus
+ t-fellowship
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/kaust-fellowsh
+ ip
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

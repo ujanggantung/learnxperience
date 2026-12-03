@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Learn Xperience//Lomba & Beasiswa//ID
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:France Excellence Eiffel Scholarship
+X-WR-TIMEZONE:Asia/Jakarta
+BEGIN:VEVENT
+UID:eiffel-excellence-scholarship@learnxperience
+DTSTAMP:20261203T180237Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:[Beasiswa] France Excellence Eiffel Scholarship
+DESCRIPTION:Beasiswa pemerintah Prancis untuk S2 dan S3 di universitas Pr
+ ancis\, dengan tunjangan bulanan\, tiket\, asuransi\, dan bantuan akomod
+ asi.\n\nSumber: https://www.campusfrance.org/en/eiffel-scholarship-progr
+ am-of-excellence\nInfo: https://ujanggantung.github.io/learnxperience/be
+ asiswa/eiffel-excellence-scholarship
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/eiffel-excelle
+ nce-scholarship
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

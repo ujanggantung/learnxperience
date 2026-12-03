@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Learn Xperience//Lomba & Beasiswa//ID
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Beasiswa Politeknik Astra (ASTRAtech)
+X-WR-TIMEZONE:Asia/Jakarta
+BEGIN:VEVENT
+UID:beasiswa-politeknik-astra@learnxperience
+DTSTAMP:20261203T180237Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:[Beasiswa] Beasiswa Politeknik Astra (ASTRAtech)
+DESCRIPTION:Kuliah gratis D3/D4 di Politeknik Astra plus uang saku\, baha
+ n praktik\, dan asrama selama satu tahun pertama.\n\nSumber: https://pmb
+ .polytechnic.astra.ac.id/Page_Jadwal_Seleksi.aspx\nInfo: https://ujangga
+ ntung.github.io/learnxperience/beasiswa/beasiswa-politeknik-astra
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/beasiswa-polit
+ eknik-astra
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Learn Xperience//Lomba & Beasiswa//ID
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BPI GTK untuk Guru dan Calon Guru
+X-WR-TIMEZONE:Asia/Jakarta
+BEGIN:VEVENT
+UID:bpi-gtk-guru-calon-guru@learnxperience
+DTSTAMP:20261203T180237Z
+DTSTART;VALUE=DATE:20260817
+DTEND;VALUE=DATE:20260818
+SUMMARY:[Beasiswa] BPI GTK untuk Guru dan Calon Guru
+DESCRIPTION:Beasiswa pemenuhan kualifikasi D4/S1 bagi guru yang sudah men
+ gajar dan calon guru di LPTK terakreditasi minimal B.\n\nSumber: https:/
+ /puslapdik.kemendikdasmen.go.id/bpi-gtk-beasiswa-untuk-tingkatkan-kompet
+ ensi-guru-dan-calon-guru/\nInfo: https://ujanggantung.github.io/learnxpe
+ rience/beasiswa/bpi-gtk-guru-calon-guru
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/bpi-gtk-guru-c
+ alon-guru
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

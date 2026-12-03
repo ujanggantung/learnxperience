@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Learn Xperience//Lomba & Beasiswa//ID
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Beasiswa Talenta Digital Universitas BSI
+X-WR-TIMEZONE:Asia/Jakarta
+BEGIN:VEVENT
+UID:beasiswa-talenta-digital-ubsi@learnxperience
+DTSTAMP:20261203T180237Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:[Beasiswa] Beasiswa Talenta Digital Universitas BSI
+DESCRIPTION:Potongan biaya kuliah hingga 100% untuk lulusan SMA/sederajat
+  berusia maksimal 25 tahun yang punya talenta digital terpublikasi.\n\nS
+ umber: https://bsi.today/beasiswa/talenta-digital\nInfo: https://ujangga
+ ntung.github.io/learnxperience/beasiswa/beasiswa-talenta-digital-ubsi
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/beasiswa-talen
+ ta-digital-ubsi
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

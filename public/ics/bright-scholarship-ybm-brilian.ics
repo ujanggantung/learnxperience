@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Learn Xperience//Lomba & Beasiswa//ID
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bright Scholarship YBM BRILiaN
+X-WR-TIMEZONE:Asia/Jakarta
+BEGIN:VEVENT
+UID:bright-scholarship-ybm-brilian@learnxperience
+DTSTAMP:20261203T180237Z
+DTSTART;VALUE=DATE:20260731
+DTEND;VALUE=DATE:20260801
+SUMMARY:[Beasiswa] Bright Scholarship YBM BRILiaN
+DESCRIPTION:Beasiswa fully funded untuk mahasiswa baru S1/D4 di PTN mitra
+  BRI: UKT penuh\, uang saku\, asrama\, dan pembinaan karakter.\n\nSumber
+ : https://ybmbrilian.id/ybm-brilian-resmi-buka-pendaftaran-bright-schola
+ rship-2026-untuk-mahasiswa-s1-d4-kuliah-fully-funded-plus-pembinaan\nInf
+ o: https://ujanggantung.github.io/learnxperience/beasiswa/bright-scholar
+ ship-ybm-brilian
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/bright-scholar
+ ship-ybm-brilian
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

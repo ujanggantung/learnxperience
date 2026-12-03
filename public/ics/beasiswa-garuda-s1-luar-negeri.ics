@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Learn Xperience//Lomba & Beasiswa//ID
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Beasiswa Garuda Sarjana (S1) Luar Negeri
+X-WR-TIMEZONE:Asia/Jakarta
+BEGIN:VEVENT
+UID:beasiswa-garuda-s1-luar-negeri@learnxperience
+DTSTAMP:20261203T180237Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:[Beasiswa] Beasiswa Garuda Sarjana (S1) Luar Negeri
+DESCRIPTION:Beasiswa penuh Kemdiktisaintek-LPDP untuk lulusan SMA/SMK/MA 
+ kelas XII kuliah S1/D4 di luar negeri\, bisa daftar tanpa LoA kampus.\n\
+ nSumber: https://lpdp.kemenkeu.go.id/beasiswa/pendaftaran-beasiswa\nInfo
+ : https://ujanggantung.github.io/learnxperience/beasiswa/beasiswa-garuda
+ -s1-luar-negeri
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/beasiswa-garud
+ a-s1-luar-negeri
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

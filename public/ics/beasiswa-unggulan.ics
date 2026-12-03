@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Learn Xperience//Lomba & Beasiswa//ID
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Beasiswa Unggulan Kemendikdasmen
+X-WR-TIMEZONE:Asia/Jakarta
+BEGIN:VEVENT
+UID:beasiswa-unggulan@learnxperience
+DTSTAMP:20261203T180237Z
+DTSTART;VALUE=DATE:20260824
+DTEND;VALUE=DATE:20260825
+SUMMARY:[Beasiswa] Beasiswa Unggulan Kemendikdasmen
+DESCRIPTION:Beasiswa biaya pendidikan untuk masyarakat berprestasi dan pe
+ nyandang disabilitas jenjang D4/S1\, S2\, dan S3 di perguruan tinggi ter
+ akreditasi.\n\nSumber: https://beasiswaunggulan.kemendikdasmen.go.id/faq
+ /\nInfo: https://ujanggantung.github.io/learnxperience/beasiswa/beasiswa
+ -unggulan
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/beasiswa-unggu
+ lan
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

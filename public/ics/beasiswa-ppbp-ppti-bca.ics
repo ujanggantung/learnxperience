@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Learn Xperience//Lomba & Beasiswa//ID
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Beasiswa PPBP dan PPTI BCA
+X-WR-TIMEZONE:Asia/Jakarta
+BEGIN:VEVENT
+UID:beasiswa-ppbp-ppti-bca@learnxperience
+DTSTAMP:20261203T180237Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:[Beasiswa] Beasiswa PPBP dan PPTI BCA
+DESCRIPTION:Pendidikan 2\,5 tahun gratis di BCA Learning Institute untuk 
+ lulusan SMA/SMK yang ingin berkarier di perbankan atau teknologi informa
+ si.\n\nSumber: https://www.bca.co.id/id/tentang-bca/media-riset/pressroo
+ m/siaran-pers/2026/06/09/08/56/beasiswa-ppbp-dan-ppti-bca-tahun-ajaran-2
+ 027-telah-dibuka-hingga-oktober\nInfo: https://ujanggantung.github.io/le
+ arnxperience/beasiswa/beasiswa-ppbp-ppti-bca
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/beasiswa-ppbp-
+ ppti-bca
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

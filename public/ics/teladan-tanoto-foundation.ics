@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Learn Xperience//Lomba & Beasiswa//ID
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Beasiswa TELADAN Tanoto Foundation
+X-WR-TIMEZONE:Asia/Jakarta
+BEGIN:VEVENT
+UID:teladan-tanoto-foundation@learnxperience
+DTSTAMP:20261203T180237Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:[Beasiswa] Beasiswa TELADAN Tanoto Foundation
+DESCRIPTION:Beasiswa penuh plus tunjangan hidup dan pembinaan kepemimpina
+ n 3\,5 tahun bagi mahasiswa semester satu di 10 kampus mitra.\n\nSumber:
+  https://www.tanotofoundation.org/wp-content/uploads/2026/06/TELADAN-FAQ
+ .pdf\nInfo: https://ujanggantung.github.io/learnxperience/beasiswa/telad
+ an-tanoto-foundation
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/teladan-tanoto
+ -foundation
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

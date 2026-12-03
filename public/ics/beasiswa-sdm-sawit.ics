@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Learn Xperience//Lomba & Beasiswa//ID
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Beasiswa SDM Perkebunan Kelapa Sawit (BPDP)
+X-WR-TIMEZONE:Asia/Jakarta
+BEGIN:VEVENT
+UID:beasiswa-sdm-sawit@learnxperience
+DTSTAMP:20261203T180237Z
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260621
+SUMMARY:[Beasiswa] Beasiswa SDM Perkebunan Kelapa Sawit (BPDP)
+DESCRIPTION:Beasiswa pendidikan tinggi dari BPDP Kementerian Keuangan bag
+ i putra daerah\, pekebun\, dan keluarga pekerja sawit usia maksimal 23 t
+ ahun.\n\nSumber: https://ditjenbun.pertanian.go.id/pembukaan-pendaftaran
+ -seleksi-beasiswa-pengembangan-sumber-daya-manusia-perkebunan-sdmp-kelap
+ a-sawit-tahun-2026\nInfo: https://ujanggantung.github.io/learnxperience/
+ beasiswa/beasiswa-sdm-sawit
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/beasiswa-sdm-s
+ awit
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
