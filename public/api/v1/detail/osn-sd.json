@@ -1,5 +1,5 @@
 {
- "id": "b2466efa-4916-45e1-ba4d-94addcddd26d",
+ "id": "f326c5c1-da0a-4c56-9927-b22bf987aec4",
  "slug": "osn-sd",
  "type": "lomba",
  "title": "Olimpiade Sains Nasional (OSN) SD/MI",
@@ -37,13 +37,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.426Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.735Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/osn-sd.json"
 }

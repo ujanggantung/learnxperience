@@ -1,5 +1,5 @@
 {
- "id": "2c983a11-2cc7-4ec6-a945-f3320cf124e2",
+ "id": "078ec0d9-fcb6-445d-9b43-113a9bfcb75c",
  "slug": "osn-astronomi",
  "type": "lomba",
  "title": "OSN Bidang Astronomi (SMA/MA/SMK)",
@@ -38,13 +38,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.440Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.748Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/osn-astronomi.json"
 }

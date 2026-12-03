@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { readSaved, type SavedItem } from "@/components/save-button";
 import { deadlineInfo } from "@/lib/format";
+import { site } from "@/lib/site";
 import { IconBookmark, IconCalendar, IconTrash } from "@/components/icons";
 
 export default function TersimpanPage() {
@@ -94,7 +95,7 @@ export default function TersimpanPage() {
         <div className="mt-8 rounded-2xl border bg-[var(--surface-2)] p-4 text-sm text-muted">
           <IconCalendar className="mr-1.5 inline h-4 w-4" />
           Mau pengingat otomatis? Unduh{" "}
-          <a href="/api/ics" className="font-semibold text-brand-600 hover:underline">semua deadline (.ics)</a>{" "}
+          <a href={`${site.base}/ics/semua.ics`} className="font-semibold text-brand-600 hover:underline">semua deadline (.ics)</a>{" "}
           lalu impor ke Google Calendar.
         </div>
       )}

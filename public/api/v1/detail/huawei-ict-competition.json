@@ -1,5 +1,5 @@
 {
- "id": "2407d58a-03c6-42fb-a6fe-27e636105a4a",
+ "id": "16bce9e3-b2da-4ce0-ac2d-914b421a6911",
  "slug": "huawei-ict-competition",
  "type": "lomba",
  "title": "Huawei ICT Competition",
@@ -39,13 +39,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.524Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.841Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/huawei-ict-competition.json"
 }

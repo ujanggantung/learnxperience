@@ -1,5 +1,5 @@
 {
- "id": "10761dc6-5b8a-4ff8-8b7b-bdefcc2a7c66",
+ "id": "a3a12607-a9c7-425d-8210-feae1a54e8a0",
  "slug": "fulbright-masters-degree",
  "type": "beasiswa",
  "title": "Fulbright Master's Degree Scholarship (AMINEF)",
@@ -36,13 +36,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.375Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.669Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/fulbright-masters-degree.json"
 }

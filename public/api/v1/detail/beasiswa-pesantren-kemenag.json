@@ -1,5 +1,5 @@
 {
- "id": "76ad8d8e-7339-4729-8b43-08b0b8a83169",
+ "id": "7a50a052-78bd-4093-9425-036a28c50440",
  "slug": "beasiswa-pesantren-kemenag",
  "type": "beasiswa",
  "title": "Beasiswa Pesantren (Beasiswa Santri Sarjana)",
@@ -36,13 +36,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.342Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.626Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/beasiswa-pesantren-kemenag.json"
 }

@@ -1,5 +1,5 @@
 {
- "id": "19906ae9-3f92-415d-bfc0-2d97f297d6ec",
+ "id": "b8f8afb7-7b13-4003-950c-9f693f3079b1",
  "slug": "kontes-robot-terbang-indonesia",
  "type": "lomba",
  "title": "Kontes Robot Terbang Indonesia (KRTI)",
@@ -38,13 +38,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.502Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.816Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/kontes-robot-terbang-indonesia.json"
 }

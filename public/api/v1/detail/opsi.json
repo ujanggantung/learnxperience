@@ -1,5 +1,5 @@
 {
- "id": "00820999-e6c5-4b40-94f7-2b02f6b59e50",
+ "id": "b0a36938-db1e-4a51-8d4f-8bdfa0a1f8b8",
  "slug": "opsi",
  "type": "lomba",
  "title": "Olimpiade Penelitian Siswa Indonesia (OPSI)",
@@ -39,13 +39,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.453Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.759Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/opsi.json"
 }

@@ -1,5 +1,5 @@
 {
- "id": "8ea46925-5b1f-4807-bb71-24dbf3e7ede2",
+ "id": "f80df79a-6a81-4730-bb98-165b450a3952",
  "slug": "mext-scholarship",
  "type": "beasiswa",
  "title": "MEXT Scholarship (Beasiswa Pemerintah Jepang)",
@@ -38,13 +38,13 @@
  "language": "id",
  "status": "published",
  "featured": true,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.385Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.689Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/mext-scholarship.json"
 }

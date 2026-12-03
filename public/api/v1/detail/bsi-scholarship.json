@@ -1,5 +1,5 @@
 {
- "id": "0f46690e-01e6-4ff7-b3b2-476e2d6a54ec",
+ "id": "fd3da7f1-4ee7-44a8-8fa5-3052049ee710",
  "slug": "bsi-scholarship",
  "type": "beasiswa",
  "title": "BSI Scholarship",
@@ -37,13 +37,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.316Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.594Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/bsi-scholarship.json"
 }

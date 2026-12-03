@@ -1,5 +1,5 @@
 {
- "id": "f13b2156-e784-4136-b166-48062bddb41b",
+ "id": "70ea7ec3-184c-406d-aa0b-cc233f4421ab",
  "slug": "ikmc",
  "type": "lomba",
  "title": "International Kangaroo Mathematics Contest (IKMC)",
@@ -38,13 +38,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.465Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.774Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/ikmc.json"
 }

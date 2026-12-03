@@ -1,5 +1,5 @@
 {
- "id": "56350894-c535-4f56-afe6-fbb5fb73329a",
+ "id": "fd46b3d5-79e2-40c1-9ad9-a9aa6931908c",
  "slug": "beasiswa-riset-baznas",
  "type": "beasiswa",
  "title": "Beasiswa Riset BAZNAS",
@@ -39,13 +39,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.289Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.576Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/beasiswa-riset-baznas.json"
 }

@@ -1,5 +1,5 @@
 {
- "id": "7f6ea6d1-f3b3-41b4-a5e0-708bae0fd8b4",
+ "id": "6216ae42-c494-4fa0-a0aa-167d71f51bad",
  "slug": "ldi",
  "type": "lomba",
  "title": "Lomba Debat Indonesia (LDI)",
@@ -37,13 +37,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.459Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.767Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/ldi.json"
 }

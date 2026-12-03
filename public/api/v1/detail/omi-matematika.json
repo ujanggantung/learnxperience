@@ -1,5 +1,5 @@
 {
- "id": "028c972c-a50e-4543-be6e-7f7582b8bf82",
+ "id": "78879a24-e50f-4ba7-8a58-3193916757c1",
  "slug": "omi-matematika",
  "type": "lomba",
  "title": "Olimpiade Matematika Indonesia (OMI)",
@@ -36,13 +36,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.473Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.784Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/omi-matematika.json"
 }

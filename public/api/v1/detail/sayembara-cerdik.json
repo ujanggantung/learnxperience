@@ -1,5 +1,5 @@
 {
- "id": "41573d29-9190-4644-af5a-7dfaa7ccc137",
+ "id": "f0487e98-0f41-42ba-86e1-a7dee4e739d5",
  "slug": "sayembara-cerdik",
  "type": "lomba",
  "title": "Sayembara Cerdik — Cerita Anak Indonesia tentang Ibu Kartini",
@@ -40,13 +40,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.483Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.795Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/sayembara-cerdik.json"
 }

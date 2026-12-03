@@ -1,5 +1,5 @@
 {
- "id": "8a920773-54c7-458d-a6b8-ada15174ca69",
+ "id": "f71b68f7-3613-4486-8732-ca22e3e74f96",
  "slug": "fiksi",
  "type": "lomba",
  "title": "Festival Inovasi dan Kewirausahaan Siswa Nasional (FIKSI)",
@@ -37,13 +37,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.456Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.764Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/fiksi.json"
 }

@@ -1,5 +1,5 @@
 {
- "id": "2a259c00-2c3f-421f-8d9f-0d1cddc0d1aa",
+ "id": "c4c50451-4259-4ed5-9cd9-7a13ece67fe4",
  "slug": "astra-1st",
  "type": "beasiswa",
  "title": "Astra1st",
@@ -37,13 +37,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.280Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.568Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/astra-1st.json"
 }

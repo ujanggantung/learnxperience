@@ -1,5 +1,5 @@
 {
- "id": "e8162893-10e6-4b14-aa93-c5e75621989a",
+ "id": "2522ba62-7e6b-4b8d-86fb-6fccb1dd4d4f",
  "slug": "kontes-mobil-hemat-energi",
  "type": "lomba",
  "title": "Kontes Mobil Hemat Energi (KMHE)",
@@ -38,13 +38,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.505Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.819Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/kontes-mobil-hemat-energi.json"
 }

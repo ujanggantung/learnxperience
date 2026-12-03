@@ -1,5 +1,5 @@
 {
- "id": "625c16a8-20c6-4cfc-a7a6-1c828aa8f15d",
+ "id": "b2f873d6-59c7-4e0d-a3ad-bbb3db3abc44",
  "slug": "beasiswa-pendidikan-indonesia-doktor",
  "type": "beasiswa",
  "title": "BPI Program Doktor Penyelesaian Studi",
@@ -37,13 +37,13 @@
  "language": "id",
  "status": "published",
  "featured": true,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.238Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.513Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/beasiswa-pendidikan-indonesia-doktor.json"
 }

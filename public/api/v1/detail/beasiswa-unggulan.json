@@ -1,5 +1,5 @@
 {
- "id": "727ea997-6be6-4bb3-be45-881147c2b50f",
+ "id": "7c9581bd-ec95-41fe-9e19-26008053fed2",
  "slug": "beasiswa-unggulan",
  "type": "beasiswa",
  "title": "Beasiswa Unggulan Kemendikdasmen",
@@ -38,13 +38,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.229Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.505Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/beasiswa-unggulan.json"
 }

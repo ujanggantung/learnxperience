@@ -1,5 +1,5 @@
 {
- "id": "3c138451-38f5-402d-8099-7fd977104c47",
+ "id": "7c202f54-7e71-4e75-972f-7a6aaa99db26",
  "slug": "bright-scholarship-ybm-brilian",
  "type": "beasiswa",
  "title": "Bright Scholarship YBM BRILiaN",
@@ -36,13 +36,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.294Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.581Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/bright-scholarship-ybm-brilian.json"
 }

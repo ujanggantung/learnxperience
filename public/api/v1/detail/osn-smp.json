@@ -1,5 +1,5 @@
 {
- "id": "0d1b2b0e-6727-4209-813c-bb69e6ae783a",
+ "id": "339cd861-5da8-4999-893d-e554407d17a6",
  "slug": "osn-smp",
  "type": "lomba",
  "title": "Olimpiade Sains Nasional (OSN) SMP/MTs",
@@ -37,13 +37,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.431Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.740Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/osn-smp.json"
 }

@@ -1,5 +1,5 @@
 {
- "id": "6d8e81e6-4c5e-4af1-8220-02b2d75a7a5e",
+ "id": "ea2bdbb7-6f8b-41a7-8ea1-3151f56688a3",
  "slug": "beasiswa-politeknik-astra",
  "type": "beasiswa",
  "title": "Beasiswa Politeknik Astra (ASTRAtech)",
@@ -36,13 +36,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.270Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.558Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/beasiswa-politeknik-astra.json"
 }

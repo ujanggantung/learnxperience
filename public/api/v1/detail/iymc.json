@@ -1,5 +1,5 @@
 {
- "id": "7b751293-23b5-4636-a5d2-77dfa4d2f5eb",
+ "id": "c5df3cb6-5aab-4fd1-aeb9-36d311cfc348",
  "slug": "iymc",
  "type": "lomba",
  "title": "International Youth Math Challenge (IYMC)",
@@ -37,13 +37,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.470Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.781Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/iymc.json"
 }

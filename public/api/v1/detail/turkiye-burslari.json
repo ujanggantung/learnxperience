@@ -1,5 +1,5 @@
 {
- "id": "e9b6396e-92a5-4b2d-a324-2b5ee9abdb38",
+ "id": "b50a70c9-cc71-4bb9-9904-3d1cb4f47f31",
  "slug": "turkiye-burslari",
  "type": "beasiswa",
  "title": "Türkiye Bursları (Beasiswa Pemerintah Türkiye)",
@@ -38,13 +38,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.391Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.698Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/turkiye-burslari.json"
 }

@@ -1,5 +1,5 @@
 {
- "id": "e05910f2-6632-444d-9490-f08d0dbc1847",
+ "id": "ac937830-acd3-4dc8-b177-cafe1d45a957",
  "slug": "arkavidia",
  "type": "lomba",
  "title": "Arkavidia",
@@ -39,13 +39,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.529Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.849Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/arkavidia.json"
 }

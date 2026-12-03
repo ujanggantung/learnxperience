@@ -1,5 +1,5 @@
 {
- "id": "a02603c1-75c7-4546-9551-f6827c8c34aa",
+ "id": "aaca5570-d524-489e-83ea-95155aa84151",
  "slug": "teladan-tanoto-foundation",
  "type": "beasiswa",
  "title": "Beasiswa TELADAN Tanoto Foundation",
@@ -36,13 +36,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.265Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.553Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/teladan-tanoto-foundation.json"
 }

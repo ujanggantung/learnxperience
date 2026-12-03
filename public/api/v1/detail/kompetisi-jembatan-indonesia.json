@@ -1,5 +1,5 @@
 {
- "id": "ef07cc02-3fad-4124-97d5-6733d40abb7c",
+ "id": "216741b1-14c7-4816-9b77-80831eaa6324",
  "slug": "kompetisi-jembatan-indonesia",
  "type": "lomba",
  "title": "Kompetisi Jembatan Indonesia (KJI)",
@@ -38,13 +38,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.509Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.823Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/kompetisi-jembatan-indonesia.json"
 }

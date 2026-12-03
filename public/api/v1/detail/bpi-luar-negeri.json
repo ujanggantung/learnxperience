@@ -1,5 +1,5 @@
 {
- "id": "ac9e0f72-50fa-4f8d-8c69-c6fa183f2ee9",
+ "id": "46e4001c-ff81-47d6-88d8-162d9ecdc1da",
  "slug": "bpi-luar-negeri",
  "type": "beasiswa",
  "title": "Beasiswa Pendidikan Indonesia (BPI) Luar Negeri",
@@ -38,13 +38,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.361Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.656Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/bpi-luar-negeri.json"
 }

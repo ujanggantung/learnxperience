@@ -28,7 +28,10 @@ async function check(url: string): Promise<{ status: CheckResult; code?: number;
       });
     }
     if (res.status >= 200 && res.status < 400) return { status: "ok", code: res.status };
-    if (res.status === 403 || res.status === 429) return { status: "unknown", code: res.status };
+    // Many official sites (campuschina.org, kompas.com, etc.) return 403/412/500 to
+    // non-browser UAs but serve fine in a real browser. Treat as unknown, not broken.
+    if (res.status === 403 || res.status === 412 || res.status === 429 || res.status === 500 || res.status === 501)
+      return { status: "unknown", code: res.status };
     return { status: "broken", code: res.status };
   } catch (err) {
     return { status: "unknown", note: (err as Error).message.slice(0, 80) };

@@ -1,5 +1,5 @@
 {
- "id": "286c98ab-4b3f-4195-9a5e-dbeb7faac5eb",
+ "id": "89e2ce97-67f8-4a23-9f1f-0a080d7b88a0",
  "slug": "onmipa-pt",
  "type": "lomba",
  "title": "ON MIPA-PT (Olimpiade Nasional Matematika dan IPA Perguruan Tinggi)",
@@ -40,13 +40,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.512Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.826Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/onmipa-pt.json"
 }

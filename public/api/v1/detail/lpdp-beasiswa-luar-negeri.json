@@ -1,5 +1,5 @@
 {
- "id": "40c50274-6a5a-4fea-9402-1d81e742d301",
+ "id": "88671c0d-df87-44a9-b708-03dc850ec4a6",
  "slug": "lpdp-beasiswa-luar-negeri",
  "type": "beasiswa",
  "title": "Beasiswa LPDP Luar Negeri (Magister & Doktor)",
@@ -38,13 +38,13 @@
  "language": "id",
  "status": "published",
  "featured": true,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.354Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.647Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/lpdp-beasiswa-luar-negeri.json"
 }

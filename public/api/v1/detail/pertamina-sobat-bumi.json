@@ -1,5 +1,5 @@
 {
- "id": "fc9ee266-510b-4147-b6b8-c7a36a855c69",
+ "id": "24e78e59-f705-4738-aa4f-1ac333476ee1",
  "slug": "pertamina-sobat-bumi",
  "type": "beasiswa",
  "title": "Beasiswa Pertamina Sobat Bumi",
@@ -37,13 +37,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.274Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.564Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/pertamina-sobat-bumi.json"
 }

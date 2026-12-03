@@ -1,5 +1,5 @@
 {
- "id": "2fa4b5c5-413c-4395-b722-d7c8cd82bc96",
+ "id": "6ae59227-b723-44d4-bdfe-52b61644612b",
  "slug": "isef",
  "type": "lomba",
  "title": "Regeneron International Science and Engineering Fair (ISEF)",
@@ -37,13 +37,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.479Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.789Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/isef.json"
 }

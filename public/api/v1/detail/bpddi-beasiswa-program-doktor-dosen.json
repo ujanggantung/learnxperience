@@ -1,5 +1,5 @@
 {
- "id": "56db4379-9295-400a-a758-f8d3b857c236",
+ "id": "30572ff4-1eff-4d06-a9e2-ead6a1073eb3",
  "slug": "bpddi-beasiswa-program-doktor-dosen",
  "type": "beasiswa",
  "title": "Beasiswa Program Doktor untuk Dosen Indonesia (BPDDI)",
@@ -36,13 +36,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.244Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.521Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/bpddi-beasiswa-program-doktor-dosen.json"
 }

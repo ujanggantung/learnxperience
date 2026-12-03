@@ -1,5 +1,5 @@
 {
- "id": "ba1805b2-b0a0-4acb-a3f4-d8d0f1dde0ce",
+ "id": "154edb04-2306-45d8-a970-68e4ec1e500f",
  "slug": "kontes-robot-indonesia",
  "type": "lomba",
  "title": "Kontes Robot Indonesia (KRI/KRAI)",
@@ -38,13 +38,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.500Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.814Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/kontes-robot-indonesia.json"
 }

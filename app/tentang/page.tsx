@@ -56,10 +56,10 @@ export default function TentangPage() {
       </p>
       <p className="mt-2 text-[15px] text-muted">
         Untuk developer, data tersedia lewat{" "}
-        <a href="/api/v1/opportunities" className="inline-flex items-center gap-1 font-semibold text-brand-600 hover:underline">
+        <a href={`${site.base}/api/v1/opportunities.json`} className="inline-flex items-center gap-1 font-semibold text-brand-600 hover:underline">
           API publik <IconExternal className="h-3.5 w-3.5" />
         </a>{" "}
-        dan <a href="/feed.xml" className="font-semibold text-brand-600 hover:underline">RSS</a>.
+        dan <a href={`${site.base}/feed.xml`} className="font-semibold text-brand-600 hover:underline">RSS</a>.
       </p>
 
       <p className="mt-10 border-t pt-4 text-xs text-muted">

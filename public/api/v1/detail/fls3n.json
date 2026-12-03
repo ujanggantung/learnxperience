@@ -1,5 +1,5 @@
 {
- "id": "ee605dc7-2ece-439d-8440-863e8e8633de",
+ "id": "72012d60-972b-47f0-9580-1a053b6d7ff2",
  "slug": "fls3n",
  "type": "lomba",
  "title": "Festival Lomba Seni dan Sastra Siswa Nasional (FLS3N)",
@@ -41,13 +41,13 @@
  "language": "id",
  "status": "published",
  "featured": true,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.448Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.754Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/fls3n.json"
 }

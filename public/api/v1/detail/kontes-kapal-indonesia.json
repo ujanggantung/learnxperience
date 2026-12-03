@@ -1,5 +1,5 @@
 {
- "id": "300e160a-335b-4d97-b5a0-82cf81e13d25",
+ "id": "51707d2e-7c73-4ced-8f98-ab51167e12b2",
  "slug": "kontes-kapal-indonesia",
  "type": "lomba",
  "title": "Kontes Kapal Indonesia (KKI)",
@@ -38,13 +38,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.507Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.821Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/kontes-kapal-indonesia.json"
 }

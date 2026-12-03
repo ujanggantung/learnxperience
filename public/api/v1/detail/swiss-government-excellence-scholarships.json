@@ -1,5 +1,5 @@
 {
- "id": "5904ea6e-9092-4cf1-b790-c8a30e441d86",
+ "id": "06efe812-b686-4c3f-9886-2c76c38e8d32",
  "slug": "swiss-government-excellence-scholarships",
  "type": "beasiswa",
  "title": "Swiss Government Excellence Scholarships",
@@ -37,13 +37,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.417Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.723Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/swiss-government-excellence-scholarships.json"
 }

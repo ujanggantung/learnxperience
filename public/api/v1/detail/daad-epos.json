@@ -1,5 +1,5 @@
 {
- "id": "51ad33fd-c6f3-4bc6-a78c-cbd609c536de",
+ "id": "2a1a4800-8bd9-4765-8ff6-3706e32e02c4",
  "slug": "daad-epos",
  "type": "beasiswa",
  "title": "DAAD EPOS — Development-Related Postgraduate Courses",
@@ -38,13 +38,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.365Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.661Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/daad-epos.json"
 }

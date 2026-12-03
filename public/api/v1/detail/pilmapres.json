@@ -1,5 +1,5 @@
 {
- "id": "553bfff1-9b9b-4d20-9c4a-19f7696007be",
+ "id": "4d145a14-1701-42b0-a46e-54d684bb0f69",
  "slug": "pilmapres",
  "type": "lomba",
  "title": "PILMAPRES (Pemilihan Mahasiswa Berprestasi)",
@@ -38,13 +38,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.515Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.829Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/pilmapres.json"
 }

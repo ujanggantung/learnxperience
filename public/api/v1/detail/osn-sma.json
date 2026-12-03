@@ -1,5 +1,5 @@
 {
- "id": "2138a333-7d28-4472-8d5b-75bb1e5df19e",
+ "id": "1c72bb60-acda-483d-9c96-91d91a2f8fcd",
  "slug": "osn-sma",
  "type": "lomba",
  "title": "Olimpiade Sains Nasional (OSN) SMA/MA/SMK",
@@ -40,13 +40,13 @@
  "language": "id",
  "status": "published",
  "featured": true,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.435Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.744Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/osn-sma.json"
 }

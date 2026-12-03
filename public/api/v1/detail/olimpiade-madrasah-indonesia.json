@@ -1,5 +1,5 @@
 {
- "id": "afb240be-41fe-411d-afc9-140352976cc2",
+ "id": "4a5356a1-c1bc-4be9-b6d1-afedbdc7d749",
  "slug": "olimpiade-madrasah-indonesia",
  "type": "lomba",
  "title": "Olimpiade Madrasah Indonesia (OMI) — Bidang Sains",
@@ -39,13 +39,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.462Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.771Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/olimpiade-madrasah-indonesia.json"
 }

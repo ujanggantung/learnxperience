@@ -1,5 +1,5 @@
 {
- "id": "15082ab3-cd58-4c57-bebe-15014de90bcd",
+ "id": "f3e95d5d-6ad2-4495-aec2-2d1755e1231b",
  "slug": "beasiswa-jakarta-unggul-s2",
  "type": "beasiswa",
  "title": "Beasiswa Jakarta Unggul S2 Dalam Negeri",
@@ -36,13 +36,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.331Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.611Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/beasiswa-jakarta-unggul-s2.json"
 }

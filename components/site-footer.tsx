@@ -19,7 +19,7 @@ export function SiteFooter() {
             dan tanggal verifikasi — biar kamu nggak salah tanggal.
           </p>
           <a
-            href="/feed.xml"
+            href={`${site.base}/feed.xml`}
             className="focus-ring mt-4 inline-flex items-center gap-2 text-sm font-medium text-brand-600 hover:underline"
           >
             <IconRss className="h-4 w-4" /> RSS feed
@@ -52,7 +52,7 @@ export function SiteFooter() {
           <ul className="mt-3 space-y-2 text-sm">
             <li><Link className="hover:text-brand-600" href="/tentang">Tentang & metode sumber</Link></li>
             <li><Link className="hover:text-brand-600" href="/laporkan">Laporkan info salah</Link></li>
-            <li><Link className="hover:text-brand-600" href="/api/v1/opportunities">API publik</Link></li>
+            <li><a className="hover:text-brand-600" href={`${site.base}/api/v1/opportunities.json`}>API publik</a></li>
             <li><a className="hover:text-brand-600" href={`mailto:${site.email}`}>{site.email}</a></li>
           </ul>
         </div>

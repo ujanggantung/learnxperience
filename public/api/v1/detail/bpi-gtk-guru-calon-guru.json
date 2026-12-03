@@ -1,5 +1,5 @@
 {
- "id": "abc818ee-25ea-4531-86ae-07f04b94a474",
+ "id": "5b432c66-a278-4eb5-8007-40d545847f95",
  "slug": "bpi-gtk-guru-calon-guru",
  "type": "beasiswa",
  "title": "BPI GTK untuk Guru dan Calon Guru",
@@ -37,13 +37,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.250Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.530Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/bpi-gtk-guru-calon-guru.json"
 }

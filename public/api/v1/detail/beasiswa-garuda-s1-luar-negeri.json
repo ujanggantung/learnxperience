@@ -1,5 +1,5 @@
 {
- "id": "96fd75aa-c92d-4375-afb5-355494d24603",
+ "id": "59c7df46-edad-4489-8500-48ebe800a040",
  "slug": "beasiswa-garuda-s1-luar-negeri",
  "type": "beasiswa",
  "title": "Beasiswa Garuda Sarjana (S1) Luar Negeri",
@@ -36,13 +36,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.357Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.651Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/beasiswa-garuda-s1-luar-negeri.json"
 }

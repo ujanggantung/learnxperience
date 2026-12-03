@@ -1,5 +1,5 @@
 {
- "id": "46b009a3-2646-4326-9a3c-ddfe57a5fe76",
+ "id": "60e96196-1bb1-4896-871e-40e828b41d7d",
  "slug": "nudc",
  "type": "lomba",
  "title": "NUDC (National University Debating Championship)",
@@ -38,13 +38,13 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T17:03:26.617Z",
+ "verifiedAt": "2026-12-03T23:34:30.866Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": null,
  "viewCount": 0,
  "saveCount": 0,
- "createdAt": "2026-12-03T16:32:01.517Z",
- "updatedAt": "2026-12-03T17:03:26.617Z",
+ "createdAt": "2026-12-03T23:34:31.832Z",
+ "updatedAt": "2026-12-03T23:34:30.866Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/nudc.json"
 }

@@ -860,7 +860,7 @@ Pendaftaran untuk tahun akademik 2027/8 sudah dibuka sejak 11 September 2026. Wa
 - Melengkapi bagian pendanaan Gates Cambridge dalam aplikasi admisi
 - Dua surat rekomendasi akademik`,
     registrationUrl: 'https://www.gatescambridge.org/apply/',
-    sourceUrl: 'https://www.gatescambridge.org/apply/timeline/',
+    sourceUrl: 'https://www.gatescambridge.org/apply/timeline',
     contactText: 'info@gatescambridge.org',
   },
 ];
