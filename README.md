@@ -39,20 +39,31 @@ npm run data:export
 
 ## Deploy
 
-Push ke `main` → GitHub Actions (`.github/workflows/deploy.yml`) menjalankan
-migrate → seed → export → build → publish ke Pages. Ada cron harian 01:30 WIB
-supaya status deadline tetap segar.
+**Cara resmi (dipakai sekarang): branch `gh-pages`.**
+
+```bash
+bash scripts/deploy-pages.sh
+```
+
+Script itu menyalin proyek ke drive C:, menjalankan `data:export` + `next build`,
+lalu force-push `out/` ke branch `gh-pages` — Pages repo ini diset ke
+`gh-pages` / root. Tidak butuh GitHub Actions, jadi tidak butuh token scope `workflow`.
+Tunggu ±30–60 detik setelah push, lalu cek https://ujanggantung.github.io/learnxperience/.
+
+> Kenapa bukan Actions? Workflow `.github/workflows/*` hanya bisa di-push kalau token
+> punya scope `workflow` (`gh auth refresh -s workflow`). Kalau nanti scope itu
+> ditambahkan, workflow CI bisa dipakai lagi dan script ini jadi cadangan.
 
 Build manual:
 
 ```bash
 NEXT_PUBLIC_BASE_PATH=/learnxperience \
 NEXT_PUBLIC_SITE_URL=https://ujanggantung.github.io/learnxperience \
-npx next build
+npx next build --webpack
 ```
 
 > Turbopack butuh junction/symlink; di drive `H:` (tanpa symlink) build harus
-> jalan di drive lain atau di CI. `npm run build` sudah memakai `--webpack`.
+> jalan di drive lain. `npm run build` sudah memakai `--webpack`.
 
 ## Struktur
 
