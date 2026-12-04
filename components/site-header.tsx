@@ -44,7 +44,7 @@ export function SiteHeader() {
           >
             <IconSearch className="h-4 w-4 shrink-0" />
             <span className="hidden truncate whitespace-nowrap md:inline">Cari lomba, beasiswa…</span>
-            <kbd className="ml-auto hidden rounded border px-1.5 py-0.5 text-[10px] font-semibold md:inline">⌘K</kbd>
+            <kbd className="ml-auto hidden rounded border px-1.5 py-0.5 text-[10px] font-semibold md:inline" title="Tekan Ctrl+K atau ⌘K">Ctrl K</kbd>
           </Link>
           <Link
             href="/tersimpan"

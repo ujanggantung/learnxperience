@@ -34,7 +34,7 @@ export function organizationJsonLd(): Json {
     url: absoluteUrl("/"),
     logo: absoluteUrl("/og.png"),
     sameAs: [site.repo],
-    email: site.email,
+    ...(site.email ? { email: site.email } : {}),
     inLanguage: "id-ID",
   };
 }

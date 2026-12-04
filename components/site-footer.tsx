@@ -53,7 +53,8 @@ export function SiteFooter() {
             <li><Link className="hover:text-brand-600" href="/tentang">Tentang & metode sumber</Link></li>
             <li><Link className="hover:text-brand-600" href="/laporkan">Laporkan info salah</Link></li>
             <li><a className="hover:text-brand-600" href={`${site.base}/api/v1/opportunities.json`}>API publik</a></li>
-            <li><a className="hover:text-brand-600" href={`mailto:${site.email}`}>{site.email}</a></li>
+            <li><a className="hover:text-brand-600" href={site.repo} target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            {site.email && <li><a className="hover:text-brand-600" href={`mailto:${site.email}`}>{site.email}</a></li>}
           </ul>
         </div>
       </div>

@@ -7,9 +7,19 @@ export const site = {
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://ujanggantung.github.io/learnxperience",
   base: process.env.NEXT_PUBLIC_BASE_PATH ?? "",
   locale: "id_ID",
-  email: "halo@learnxperience.id",
   repo: "https://github.com/ujanggantung/learnxperience",
+  /** null = belum ada alamat email terverifikasi (jangan tampilkan). */
+  email: null as string | null,
 } as const;
+
+/** Kanal kontak yang benar-benar hidup: GitHub Issues (gratis, terbuka, bisa dilacak). */
+export function contactIssuesUrl(title = "", body = ""): string {
+  const sp = new URLSearchParams();
+  if (title) sp.set("title", title);
+  if (body) sp.set("body", body);
+  const q = sp.toString();
+  return `${site.repo}/issues/new${q ? `?${q}` : ""}`;
+}
 
 export const LEVELS = [
   { value: "sd", label: "SD", group: "Sekolah", blurb: "Lomba & beasiswa untuk siswa sekolah dasar." },

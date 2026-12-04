@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { site } from "@/lib/site";
+import { site, contactIssuesUrl } from "@/lib/site";
 import { IconCheck, IconExternal } from "@/components/icons";
 
 export const metadata: Metadata = {
@@ -51,8 +51,18 @@ export default function TentangPage() {
 
       <h2 className="mt-10 text-lg font-bold">Kontak</h2>
       <p className="mt-2 text-[15px] text-muted">
-        Pertanyaan, kerja sama, atau permintaan koreksi/hapus data:{" "}
-        <a href={`mailto:${site.email}`} className="font-semibold text-brand-600 hover:underline">{site.email}</a>.
+        Pertanyaan, kerja sama, atau permintaan koreksi/hapus data: buka{" "}
+        <a href={contactIssuesUrl()} target="_blank" rel="noopener noreferrer" className="font-semibold text-brand-600 hover:underline">
+          GitHub Issues kami <IconExternal className="h-3.5 w-3.5" />
+        </a>{" "}
+        atau lewat{" "}
+        <Link href="/laporkan" className="font-semibold text-brand-600 hover:underline">halaman laporan</Link>.{" "}
+        {site.email && (
+          <>
+            Bisa juga email ke{" "}
+            <a href={`mailto:${site.email}`} className="font-semibold text-brand-600 hover:underline">{site.email}</a>.
+          </>
+        )}
       </p>
       <p className="mt-2 text-[15px] text-muted">
         Untuk developer, data tersedia lewat{" "}

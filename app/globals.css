@@ -47,10 +47,12 @@
   --brand: #4f46e5;
   --brand-soft: #eef2ff;
   --ring: #6366f1;
+  color-scheme: light;
 }
 
+/* Gelap: ikut sistem, KECUALI pengunjung memilih terang lewat toggle. */
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     --background: #0b0e1b;
     --surface: #12172a;
     --surface-2: #171d33;
@@ -60,7 +62,22 @@
     --brand: #818cf8;
     --brand-soft: #1c2140;
     --ring: #818cf8;
+    color-scheme: dark;
   }
+}
+
+/* Pilihan eksplisit menang atas preferensi sistem, dua arah. */
+:root[data-theme="dark"] {
+  --background: #0b0e1b;
+  --surface: #12172a;
+  --surface-2: #171d33;
+  --foreground: #eef0f8;
+  --muted: #9aa3bf;
+  --border: #232a44;
+  --brand: #818cf8;
+  --brand-soft: #1c2140;
+  --ring: #818cf8;
+  color-scheme: dark;
 }
 
 * {

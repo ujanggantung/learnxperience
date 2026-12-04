@@ -176,7 +176,7 @@ export function ListingView({
               </p>
               <div className="mt-4 flex flex-wrap justify-center gap-2">
                 <button
-                  onClick={() => applyFilters({ level: [], topics: [], free: false, sort: "deadline" })}
+                  onClick={() => applyFilters({ level: [], topics: [], free: false, openNow: undefined, sort: "deadline" })}
                   className="rounded-lg border px-3 py-1.5 text-xs font-semibold hover:border-brand-400 hover:text-brand-600"
                 >
                   Reset filter

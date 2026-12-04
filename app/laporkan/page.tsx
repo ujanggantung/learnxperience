@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { site } from "@/lib/site";
+import { site, contactIssuesUrl } from "@/lib/site";
 import { IconCheck } from "@/components/icons";
 
 export default function LaporkanPage() {
@@ -21,7 +21,10 @@ Info terkait: ${opp || "(slug halaman)"}
 Kontak balasan: ${contact || "(opsional)"}
 `;
 
-  const mailto = `mailto:${site.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  const mailto = site.email
+    ? `mailto:${site.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
+    : null;
+  const issuesUrl = contactIssuesUrl(subject, body);
 
   return (
     <div className="container-xl max-w-xl py-10 md:py-14">
@@ -78,21 +81,27 @@ Kontak balasan: ${contact || "(opsional)"}
         </div>
         <div className="flex flex-wrap gap-2">
           <a
-            href={mailto}
-            onClick={() => setSent(true)}
-            className="focus-ring inline-flex h-11 items-center rounded-xl bg-brand-600 px-5 text-sm font-semibold text-white hover:bg-brand-700"
-          >
-            Kirim lewat email
-          </a>
-          <a
-            href={`${site.repo}/issues/new?title=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`}
+            href={issuesUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="focus-ring inline-flex h-11 items-center rounded-xl border px-5 text-sm font-semibold hover:border-brand-400"
+            className="focus-ring inline-flex h-11 items-center rounded-xl bg-brand-600 px-5 text-sm font-semibold text-white hover:bg-brand-700"
           >
-            Lapor via GitHub
+            Kirim via GitHub Issues
           </a>
+          {mailto && (
+            <a
+              href={mailto}
+              onClick={() => setSent(true)}
+              className="focus-ring inline-flex h-11 items-center rounded-xl border px-5 text-sm font-semibold hover:border-brand-400"
+            >
+              Kirim lewat email
+            </a>
+          )}
         </div>
+        <p className="text-xs leading-relaxed text-muted">
+          Laporan lewat GitHub terbuka untuk publik (bisa dilihat semua orang) dan dilacak sampai
+          beres — jangan cantumkan data pribadi sensitif di sana.
+        </p>
       </div>
     </div>
   );
