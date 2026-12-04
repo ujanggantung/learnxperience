@@ -79,7 +79,7 @@ export function DetailView({
 
           {/* Info penting */}
           <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
-            <InfoTile label="Deadline" value={opp.deadline ? formatDateId(opp.deadline) : "Rolling"} sub={dl.tone === "soon" || dl.tone === "today" ? dl.label : undefined} accent />
+            <InfoTile label="Deadline" value={opp.deadline ? formatDateId(opp.deadline) : dl.tone === "waiting" || dl.tone === "info" ? "Belum diumumkan" : "Terbuka"} sub={dl.tone === "soon" || dl.tone === "today" ? dl.label : undefined} accent />
             <InfoTile label="Jenjang" value={opp.levels.map((l) => LEVEL_LABEL[l]).join(", ")} />
             <InfoTile label="Biaya" value={opp.isFree ? "Gratis" : compactIdr(opp.feeAmountIdr) || "Berbayar"} />
             <InfoTile label="Pelaksanaan" value={opp.mode === "online" ? "Online" : opp.mode === "hybrid" ? "Hybrid" : "Offline"} />
@@ -164,12 +164,12 @@ export function DetailView({
           <div className="surface rounded-2xl p-5">
             <p className="text-[11px] font-bold uppercase tracking-wider text-muted">Batas pendaftaran</p>
             <p className={`mt-1 text-2xl font-extrabold tracking-tight ${dl.tone === "closed" ? "text-muted line-through" : ""}`}>
-              {opp.deadline ? formatDateId(opp.deadline, true) : "Rolling"}
+              {opp.deadline ? formatDateId(opp.deadline, true) : dl.tone === "waiting" || dl.tone === "info" ? "Belum diumumkan" : "Terbuka"}
             </p>
             <div className={`mt-2 inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1 text-xs font-bold ${
               dl.tone === "soon" || dl.tone === "today"
                 ? "bg-rose-100 text-rose-700 dark:bg-rose-500/15 dark:text-rose-300"
-                : dl.tone === "closed"
+                : dl.tone === "closed" || dl.tone === "waiting"
                   ? "bg-[var(--surface-2)] text-muted"
                   : "bg-mint-50 text-mint-700 dark:bg-mint-950/40 dark:text-mint-300"
             }`}>

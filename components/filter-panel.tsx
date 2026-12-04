@@ -18,6 +18,7 @@ export interface FilterState {
   free: boolean;
   funding?: string;
   deadlineIn?: number;
+  openNow?: boolean;
   q?: string;
   sort?: string;
 }
@@ -45,7 +46,8 @@ export function FilterPanel({ type, current, topics, onChange }: Props) {
     current.topics.length +
     (current.free ? 1 : 0) +
     (current.funding ? 1 : 0) +
-    (current.deadlineIn ? 1 : 0);
+    (current.deadlineIn ? 1 : 0) +
+    (current.openNow ? 1 : 0);
 
   function apply(next: FilterState) {
     setDraft(next);
@@ -92,6 +94,7 @@ export function FilterPanel({ type, current, topics, onChange }: Props) {
       ? [{ label: current.funding === "full" ? "Full funding" : "Partial funding", clear: () => apply({ ...current, funding: undefined }) }]
       : []),
     ...(current.deadlineIn ? [{ label: `≤ ${current.deadlineIn} hari`, clear: () => apply({ ...current, deadlineIn: undefined }) }] : []),
+    ...(current.openNow ? [{ label: "Masih dibuka", clear: () => apply({ ...current, openNow: undefined }) }] : []),
     ...current.topics.map((t) => ({
       label: topics.find((x) => x.slug === t)?.name ?? t,
       clear: () => apply({ ...current, topics: current.topics.filter((x) => x !== t) }),
@@ -168,6 +171,13 @@ export function FilterPanel({ type, current, topics, onChange }: Props) {
       </Group>
 
       <Group title="Sisa waktu">
+        <div className="mb-2">
+          <Check
+            checked={Boolean(draft.openNow)}
+            onChange={() => apply({ ...draft, openNow: draft.openNow ? undefined : true })}
+            label="Hanya yang masih bisa didaftari"
+          />
+        </div>
         <div className="flex flex-wrap gap-1.5">
           {DEADLINE_BUCKETS.map((b) => {
             const num = Number(b.value);

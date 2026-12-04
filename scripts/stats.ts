@@ -8,9 +8,8 @@ async function main() {
       total: sql<number>`count(*)::int`,
       lomba: sql<number>`count(*) filter (where type = 'lomba')::int`,
       beasiswa: sql<number>`count(*) filter (where type = 'beasiswa')::int`,
-      open: sql<number>`count(*) filter (where deadline is null or deadline >= current_date)::int`,
-      closed: sql<number>`count(*) filter (where deadline < current_date)::int`,
-      rolling: sql<number>`count(*) filter (where deadline is null)::int`,
+      tutup: sql<number>`count(*) filter (where deadline < current_date)::int`,
+      tanpa_tanggal: sql<number>`count(*) filter (where deadline is null)::int`,
       featured: sql<number>`count(*) filter (where featured)::int`,
     })
     .from(opportunities)

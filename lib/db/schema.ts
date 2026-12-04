@@ -31,7 +31,7 @@ export const opportunities = pgTable("opportunities", {
   topics: text("topics").array().notNull().default([]),
 
   // jadwal
-  deadline: date("deadline"), // null = rolling
+  deadline: date("deadline"), // null = tanggal belum diumumkan (lihat deadlineNote)
   deadlineNote: text("deadline_note"),
   opensAt: date("opens_at"),
   eventStart: date("event_start"),

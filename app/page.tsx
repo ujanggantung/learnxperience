@@ -101,8 +101,8 @@ export default function HomePage() {
 
           <div className="mx-auto mt-12 grid max-w-2xl grid-cols-3 gap-6 rounded-2xl border bg-[var(--surface)]/80 px-6 py-5 backdrop-blur">
             <Stat value={stats.total} label="Info terverifikasi" />
-            <Stat value={stats.lomba} label="Lomba aktif" />
-            <Stat value={stats.beasiswa} label="Beasiswa aktif" />
+            <Stat value={stats.lomba} label="Lomba" />
+            <Stat value={stats.beasiswa} label="Beasiswa" />
           </div>
         </div>
       </section>

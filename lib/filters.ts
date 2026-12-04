@@ -9,6 +9,8 @@ export interface ListParams {
   free?: boolean;
   funding?: string;
   deadlineIn?: number;
+  /** true = hanya yang benar-benar masih bisa didaftari hari ini. */
+  openNow?: boolean;
   q?: string;
   sort?: "deadline" | "newest" | "popular";
   page?: number;
@@ -42,6 +44,7 @@ export function parseListParams(sp: Record<string, string | string[] | undefined
     free: split(sp.free)[0] === "1" ? true : undefined,
     funding: split(sp.funding)[0] || undefined,
     deadlineIn: Number.isFinite(deadlineRaw) && deadlineRaw > 0 ? deadlineRaw : undefined,
+    openNow: split(sp.buka)[0] === "1" ? true : undefined,
     q: (split(sp.q)[0] ?? "").slice(0, 80) || undefined,
     sort: sortRaw === "newest" || sortRaw === "popular" ? sortRaw : "deadline",
     page,

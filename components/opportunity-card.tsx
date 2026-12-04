@@ -4,11 +4,12 @@ import { deadlineInfo, levelsLabel, timeAgoId } from "@/lib/format";
 import { IconArrowRight, IconCap, IconGlobe, IconTrophy } from "@/components/icons";
 
 const toneStyles: Record<string, string> = {
-  open: "bg-[var(--surface-2)] text-muted",
+  open: "bg-mint-50 text-mint-700 dark:bg-mint-950/40 dark:text-mint-300",
   soon: "bg-rose-50 text-rose-700 dark:bg-rose-950/40 dark:text-rose-300",
   today: "bg-rose-600 text-white",
   closed: "bg-[var(--surface-2)] text-muted line-through",
-  rolling: "bg-mint-50 text-mint-700 dark:bg-mint-950/40 dark:text-mint-300",
+  waiting: "bg-[var(--surface-2)] text-muted",
+  info: "bg-brand-50 text-brand-700 dark:bg-brand-900/40 dark:text-brand-300",
 };
 
 export function OpportunityCard({ opp, compact = false }: { opp: Opp; compact?: boolean }) {

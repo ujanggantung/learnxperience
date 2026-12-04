@@ -21,7 +21,7 @@ export interface OppSeed {
   city?: string;
   mode: Mode;
   topics: string[];             // slug dari lib/seed/topics.ts
-  deadline?: string | null;     // "YYYY-MM-DD" | null (rolling)
+  deadline?: string | null;     // "YYYY-MM-DD" | null = belum diumumkan
   deadlineNote?: string;        // wajib diisi bila deadline null atau perkiraan
   opensAt?: string | null;
   eventStart?: string | null;

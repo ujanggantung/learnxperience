@@ -6,6 +6,7 @@ import cardsJson from "@/lib/generated/cards.json";
 import topicsJson from "@/lib/generated/topics.json";
 import type { ListParams } from "@/lib/filters";
 import type { Opp, TopicRow } from "@/lib/data-types";
+import { isOpenNow } from "@/lib/format";
 
 export const allCards = cardsJson as unknown as Opp[];
 export const allTopics = topicsJson as unknown as TopicRow[];
@@ -37,6 +38,7 @@ export function filterCards(params: ListParams, source: Opp[] = allCards): Opp[]
     if (until) {
       if (o.deadline && (o.deadline < today || o.deadline > until)) return false;
     }
+    if (params.openNow && !isOpenNow(o.deadline, o.deadlineNote)) return false;
     if (q) {
       const hay = `${o.title} ${o.summary} ${o.organizerName} ${o.country ?? ""}`.toLowerCase();
       if (!hay.includes(q)) return false;
@@ -47,7 +49,7 @@ export function filterCards(params: ListParams, source: Opp[] = allCards): Opp[]
   list = [...list].sort((a, b) => {
     if (params.sort === "newest") return (b.verifiedAt ?? "").localeCompare(a.verifiedAt ?? "");
     if (params.sort === "popular") return b.viewCount - a.viewCount;
-    // deadline: yang buka dulu, lalu rolling, lalu yang sudah tutup
+    // deadline: buka dulu → jadwal belum diumumkan → sudah tutup
     const rank = (d: string | null) => (d === null ? 1 : d >= today ? 0 : 2);
     const ra = rank(a.deadline);
     const rb = rank(b.deadline);
@@ -67,12 +69,11 @@ export function paginate<T>(list: T[], page = 1, perPage = 24) {
 }
 
 export function statsCards(source: Opp[] = allCards) {
-  const today = todayIso();
   return {
     total: source.length,
     lomba: source.filter((o) => o.type === "lomba").length,
     beasiswa: source.filter((o) => o.type === "beasiswa").length,
-    open: source.filter((o) => !o.deadline || o.deadline >= today).length,
+    open: source.filter((o) => isOpenNow(o.deadline, o.deadlineNote)).length,
   };
 }
 
@@ -84,3 +85,4 @@ export function closingSoon(days = 14, limit = 6, source: Opp[] = allCards) {
     .sort((a, b) => (a.deadline ?? "").localeCompare(b.deadline ?? ""))
     .slice(0, limit);
 }
+

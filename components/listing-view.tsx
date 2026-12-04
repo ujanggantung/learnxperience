@@ -32,6 +32,7 @@ function paramsToState(p: ListParams): FilterState {
     free: p.free ?? false,
     funding: p.funding,
     deadlineIn: p.deadlineIn,
+    openNow: p.openNow,
     q: p.q,
     sort: p.sort ?? "deadline",
   };
@@ -46,6 +47,7 @@ export function stateToQuery(state: FilterState, page: number): string {
   if (state.free) sp.set("free", "1");
   if (state.funding) sp.set("funding", state.funding);
   if (state.deadlineIn) sp.set("deadline", String(state.deadlineIn));
+  if (state.openNow) sp.set("buka", "1");
   if (state.q) sp.set("q", state.q);
   if (state.sort && state.sort !== "deadline") sp.set("sort", state.sort);
   if (page > 1) sp.set("page", String(page));
@@ -118,6 +120,7 @@ export function ListingView({
       free: state.free,
       funding: state.funding,
       deadlineIn: state.deadlineIn,
+      openNow: state.openNow,
       q: state.q,
       sort: state.sort as ListParams["sort"],
       page,
