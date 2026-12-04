@@ -1,5 +1,5 @@
 {
- "id": "755dc44b-ce99-4274-acab-df9ee96b2be6",
+ "id": "dfc5a217-6d2b-4caa-9441-e692dc154b8d",
  "slug": "chevening-scholarship",
  "type": "beasiswa",
  "title": "Chevening Scholarship (Britania Raya)",
@@ -36,11 +36,11 @@
  "language": "id",
  "status": "published",
  "featured": true,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:17:24.248Z",
- "createdAt": "2026-12-03T23:34:31.666Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.752Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/chevening-scholarship.json"
 }

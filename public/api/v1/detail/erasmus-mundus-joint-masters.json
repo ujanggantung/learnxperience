@@ -1,5 +1,5 @@
 {
- "id": "8069d3f0-1ef4-49ab-8674-7d9a2211a0ba",
+ "id": "91e47ba9-c9c1-478c-8612-78fada8ab218",
  "slug": "erasmus-mundus-joint-masters",
  "type": "beasiswa",
  "title": "Erasmus Mundus Joint Masters Scholarship",
@@ -37,11 +37,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:17:31.040Z",
- "createdAt": "2026-12-03T23:34:31.702Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.783Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/erasmus-mundus-joint-masters.json"
 }

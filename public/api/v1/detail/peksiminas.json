@@ -1,5 +1,5 @@
 {
- "id": "4287fc22-b357-40bd-8fbe-76d63c7d855a",
+ "id": "70d786f6-f729-48e1-a43b-ce53bdc25438",
  "slug": "peksiminas",
  "type": "lomba",
  "title": "Pekan Seni Mahasiswa Nasional (Peksiminas)",
@@ -30,8 +30,8 @@
  "isFree": true,
  "feeAmountIdr": null,
  "fundingType": null,
- "benefitsMd": null,
- "requirementsMd": "- Mahasiswa aktif program diploma dan sarjana, terdaftar pada PDDIKTI\n- Berusia tidak lebih dari 25 tahun pada 8 September 2026\n- Merupakan hasil seleksi daerah (Peksimida) oleh BPSMI provinsi\n- Didaftarkan operator BPSMI provinsi dengan SK, surat rekomendasi, dan berita acara seleksi\n- Juara pertama tangkai lomba yang sama pada Peksiminas sebelumnya tidak boleh ikut lagi",
+ "benefitsMd": "- Mengembangkan minat, bakat, prestasi, dan penguatan karakter mahasiswa di bidang seni.\n- Seleksi daerah (Peksimida) menjadi bagian dari tahapan seleksi dan penjaringan peserta tingkat nasional.",
+ "requirementsMd": "- Mahasiswa Program Diploma dan Sarjana di lingkungan Kemdiktisaintek yang aktif terdaftar pada PDDikti.\n- Berusia tidak lebih dari 25 tahun pada tanggal 8 September 2026.\n- Setiap BPSMI Provinsi hanya diperkenankan mengirimkan satu peserta atau kelompok untuk tiap tangkai lomba.\n- Pada tangkai lomba putra dan putri, setiap BPSMI Provinsi dapat mengirimkan satu putra dan satu putri.\n- Mahasiswa yang pernah menjadi juara pertama Peksiminas tahun sebelumnya tidak diperkenankan mengikuti tangkai lomba yang sama.\n- Peserta harus didaftarkan oleh operator BPSMI Provinsi dengan melampirkan SK pengurus BPSMI Provinsi yang masih berlaku, surat rekomendasi Ketua Umum BPSMI Provinsi, dan berita acara seleksi BPSMI Provinsi.",
  "eligibility": null,
  "registrationUrl": "https://simbelmawa.kemdiktisaintek.go.id/peksiminas",
  "sourceUrl": "https://simbelmawa.kemdiktisaintek.go.id/portal/panduan-pekan-seni-mahasiswa-nasional-peksiminas-xviii-tahun-2026",
@@ -39,11 +39,11 @@
  "language": "id",
  "status": "published",
  "featured": true,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": "2026-12-04T15:18:14.331Z",
- "createdAt": "2026-12-03T23:34:31.805Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.902Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/peksiminas.json"
 }

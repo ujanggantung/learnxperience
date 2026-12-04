@@ -32,6 +32,8 @@ Pendaftaran dilakukan operator sekolah melalui portal ajang talenta Puspresnas d
     feeAmountIdr: 0,
     registrationUrl: "https://daftar-bpti.kemendikdasmen.go.id/",
     sourceUrl: "https://pusatprestasinasional.kemendikdasmen.go.id/event/riset-dan-inovasi/sd/olimpiade-sains-nasional-2026-2026-sd",
+    benefitsMd: "- Seleksi berjenjang dari tingkat sekolah (OSN-S), kabupaten/kota (OSN-K), provinsi (OSN-P), hingga nasional.\n- Penghargaan tingkat nasional dari Puspresnas: Peringkat 1 s.d. 5 medali emas + sertifikat digital + uang pembinaan; Peringkat 6 s.d. 15 medali perak + sertifikat digital + uang pembinaan; Peringkat 31 s.d. 50 medali perunggu + sertifikat digital + uang pembinaan.\n- Peserta terbaik per bidang (IPA, IPS, Matematika) ditetapkan Tim Juri (the best theory, the best experiment/exploration, the best overall).\n- Juara OSN jenjang SD/MI/Sederajat 2026 ditetapkan melalui SK Kepala Puspresnas dan diumumkan.",
+    requirementsMd: "- Peserta warga negara Indonesia (WNI) yang mewakili sekolahnya.\n- Peserta didik kelas IV dan V SD/MI/Sederajat.\n- Peserta memiliki kompetensi pada bidang Matematika, IPA, atau IPS.\n- Pendaftaran oleh sekolah via operator: NISN dan Surat Keterangan Delegasi Lomba yang disahkan Kepala Sekolah.\n- Sekolah mengajukan maksimal lima (5) peserta didik terbaik per cabang ajang hasil seleksi OSN-S.",
   },
   {
     slug: "osn-smp",
@@ -61,6 +63,8 @@ Pada 2026 rangkaian OSN jenjang SMP berlangsung 16 Februari hingga 31 Agustus 20
     feeAmountIdr: 0,
     registrationUrl: "https://daftar-bpti.kemendikdasmen.go.id/",
     sourceUrl: "https://pusatprestasinasional.kemendikdasmen.go.id/event/riset-dan-inovasi/smp/olimpiade-sains-nasional-2026-2026-smp",
+    benefitsMd: "- Seleksi berjenjang dari tingkat sekolah (OSN-S), kabupaten/kota (OSN-K), provinsi (OSN-P), hingga nasional.\n- Penghargaan jenjang nasional dari Puspresnas: Peringkat 1 s.d. 5 medali emas + sertifikat digital + uang pembinaan; Peringkat 6 s.d. 15 medali perak + sertifikat digital + uang pembinaan; Peringkat 31 s.d. 50 medali perunggu + sertifikat digital + uang pembinaan; sertifikat digital Honorable Mention.\n- Peserta terbaik per bidang (Matematika, IPA, IPS) ditetapkan Tim Juri.\n- Juara OSN-SMP 2026 ditetapkan melalui SK Kepala Puspresnas dan diumumkan.",
+    requirementsMd: "- Peserta warga negara Indonesia (WNI) yang mewakili sekolahnya.\n- Peserta didik kelas VII atau VIII SMP/MTs/Sederajat Tahun Ajaran 2025/2026.\n- Peserta memiliki kompetensi pada bidang Matematika, IPA, atau IPS.\n- Pendaftaran oleh sekolah: NISN dan Surat Keterangan Kepala Sekolah, serta unggah Pakta Integritas yang ditandatangani peserta di portal registrasi.\n- Maksimal 5 peserta terbaik per cabang ajang dari hasil seleksi OSN-S.",
   },
   {
     slug: "osn-sma",
@@ -90,6 +94,8 @@ Final OSN Dikmen 2026 berlangsung di Universitas Muhammadiyah Malang dan ditutup
     feeAmountIdr: 0,
     registrationUrl: "https://daftar-bpti.kemendikdasmen.go.id/",
     sourceUrl: "https://pusatprestasinasional.kemendikdasmen.go.id/event/riset-dan-inovasi/sma/olimpiade-sains-nasional-2026-2026-sma",
+    benefitsMd: "- Seleksi berjenjang dari tingkat satuan pendidikan, kabupaten/kota, provinsi, serta nasional dengan tahap Semifinal dan Final.\n- Penghargaan tingkat nasional dari Puspresnas: Peringkat 1 s.d. 5 medali emas + sertifikat digital + uang pembinaan; Peringkat 6 s.d. 15 medali perak + sertifikat digital + uang pembinaan; Peringkat 16 s.d. 30 medali perunggu + sertifikat digital + uang pembinaan; Peringkat 31 s.d. 40 sertifikat digital juara harapan.\n- Penghargaan Khusus peserta OSN tingkat SMA/MA/SMK/MAK/Sederajat disampaikan saat pengumuman pemenang.",
+    requirementsMd: "- Peserta peserta didik SMP/MTs/Sederajat kelas IX dan SMA/MA/SMK/MAK/sederajat kelas X dan XI.\n- Pendaftaran oleh operator satuan pendidikan: NISN dan Surat Keterangan Kepala satuan pendidikan (hasil seleksi OSN-S).\n- Peserta hanya dapat mendaftar satu cabang ajang.\n- Peserta mampu mengikuti seluruh rangkaian tes OSN secara mandiri.\n- Tidak buta warna untuk cabang astronomi, kimia, geografi dan kebumian; mampu melakukan kegiatan praktik lapangan untuk cabang geografi, kebumian dan astronomi.",
   },
   {
     slug: "osn-astronomi",
@@ -119,6 +125,8 @@ Pada 2026 tim Indonesia meraih tiga medali perunggu, satu honorable mention, dan
     feeAmountIdr: 0,
     registrationUrl: "https://daftar-bpti.kemendikdasmen.go.id/",
     sourceUrl: "https://pusatprestasinasional.kemendikdasmen.go.id/event/riset-dan-inovasi/sma/olimpiade-sains-nasional-2026-2026-sma",
+    benefitsMd: "- Astronomi adalah salah satu cabang ajang OSN jenjang SMA/MA/SMK/MAK/Sederajat dengan seleksi berjenjang hingga tingkat nasional (Semifinal dan Final).\n- Penghargaan tingkat nasional dari Puspresnas: medali emas/perak/perunggu + sertifikat digital + uang pembinaan sesuai peringkat, dan sertifikat digital juara harapan (Peringkat 31 s.d. 40).\n- Penghargaan Khusus disampaikan pada saat pengumuman pemenang peserta.",
+    requirementsMd: "- Peserta peserta didik SMP/MTs/Sederajat kelas IX dan SMA/MA/SMK/MAK/sederajat kelas X dan XI.\n- Tidak buta warna untuk cabang astronomi, kimia, geografi dan kebumian.\n- Mampu melakukan kegiatan praktik lapangan untuk cabang geografi, kebumian dan astronomi.\n- Peserta hanya dapat mendaftar satu cabang ajang.\n- Pendaftaran oleh operator satuan pendidikan dengan NISN dan Surat Keterangan Kepala satuan pendidikan.",
   },
   {
     slug: "o2sn",
@@ -148,6 +156,8 @@ Pendaftaran melalui sekolah dan dinas pendidikan, tanpa biaya, dengan portal aja
     feeAmountIdr: 0,
     registrationUrl: "https://daftar-bpti.kemendikdasmen.go.id/",
     sourceUrl: "https://pusatprestasinasional.kemendikdasmen.go.id/event/olahraga/sma/olimpiade-olahraga-siswa-nasional-o2sn-jenjang-pendidikan-menengah-smamasmkmaksederajat-2026-2026-sma",
+    benefitsMd: "- Penghargaan tingkat nasional dari PUSPRESNAS berupa sertifikat, medali, dan uang pembinaan.\n- Juara I/II/III tiap nomor cabang (Atletik, Renang, Bulu Tangkis, Pencak Silat, Panjat Tebing): medali emas/perak/perunggu, piagam penghargaan, dan uang pembinaan; Peringkat IV s.d. VIII besar: piagam penghargaan (honorable mention).\n- Ada Juara Fair Play (piala fair play) dan Juara Umum (piala bergilir dan piagam juara umum).\n- Puspresnas menanggung biaya transportasi pergi pulang (PP), akomodasi dan konsumsi bagi peserta putra, putri dan ketua kontingen selama pelaksanaan O2SN-SMA/SMK tingkat nasional.",
+    requirementsMd: "- Berkewarganegaraan Indonesia (WNI) dan terdaftar sebagai murid SMA/MA/SMK/MAK Negeri/Swasta atau sederajat.\n- Juara terbaik pada tingkat perlombaan yang diikuti, dibuktikan hasil seleksi dan SK dari pejabat yang berwenang.\n- Pada saat pendaftaran terdaftar di kelas 10 atau 11 tahun pelajaran 2025/2026 dan dilahirkan 1 Januari 2008 atau sesudahnya.\n- Memiliki NISN dan terdaftar pada Pusat Data VervalPD; bukan peraih juara 1-3 O2SN-SMA/SMK nasional tahun sebelumnya; bukan peraih juara 1-3 Popnas/Pospenas 2025 atau Kejurnas/kejuaraan internasional sesuai ketentuan; bukan binaan PPLP/SLOMPN/CYATC/PPLPD/PPOP/DIKLAT/SKO.\n- Berkelakuan baik (surat keterangan kepala sekolah), hanya mengikuti satu cabang olahraga, terdaftar BPJS Ketenagakerjaan, sehat jasmani (surat dokter maksimal 7 hari sebelum pelaksanaan), wajib mendaftar daring mulai tingkat kecamatan.",
   },
   {
     slug: "fls3n",
@@ -177,6 +187,8 @@ Pada 2026 pelaksanaan berlangsung Maret–Oktober (SD 11 Maret–3 Oktober, SMP 
     feeAmountIdr: 0,
     registrationUrl: "https://daftar-bpti.kemendikdasmen.go.id/",
     sourceUrl: "https://pusatprestasinasional.kemendikdasmen.go.id/event/seni-budaya/sd/festival-lomba-seni-dan-sastra-siswa-nasional-fls3n-jenjang-pendidikan-dasar-sdmisederajat-2026-2026-sd",
+    benefitsMd: "- Penghargaan tingkat nasional: Juara 1 medali emas, e-sertifikat, dan uang pembinaan; Juara 2 medali perak, e-sertifikat, dan uang pembinaan; Juara 3 medali perunggu, e-sertifikat, dan uang pembinaan.\n- Juara Harapan 1, 2, 3: e-sertifikat dan uang pembinaan.\n- Finalis nasional non-juara memperoleh e-sertifikat partisipasi FLS3N dari Puspresnas.\n- Penghargaan tingkat Kabupaten/Kota dan Provinsi sesuai kebijakan daerah masing-masing.",
+    requirementsMd: "- Murid WNI (termasuk Sekolah Indonesia Luar Negeri) berstatus murid aktif jenjang SD/MI/Sederajat kelas 3, 4, dan 5 saat pendaftaran.\n- Berasal dari satuan pendidikan terakreditasi (atau sekolah luar negeri yang diakui Kementerian).\n- Memiliki NISN dan NIK valid serta tersinkronisasi pada Dapodik dan PD Data.\n- Setiap sekolah maksimal 2 orang peserta/tim pada cabang lomba yang sama.\n- Belum pernah menjadi Juara 1 FLS3N tingkat nasional pada cabang lomba dan jenjang yang sama di tahun-tahun sebelumnya.\n- Wajib membuat Surat Pernyataan Keaslian Karya dan Surat Keterangan Kebenaran Dokumen bermeterai Rp10.000.",
   },
   {
     slug: "lks-smk",
@@ -206,6 +218,8 @@ Peserta mewakili provinsi setelah menang di seleksi daerah; tidak ada biaya pend
     feeAmountIdr: 0,
     registrationUrl: "https://daftar-bpti.kemendikdasmen.go.id/",
     sourceUrl: "https://pusatprestasinasional.kemendikdasmen.go.id/event/riset-dan-inovasi/smk/lomba-kompetensi-siswa-nasional-2026-2026-smk",
+    benefitsMd: "- LKS diselenggarakan secara bertingkat mulai dari daerah hingga nasional untuk menjaring peserta terbaik dari 38 provinsi.\n- LKS Dikmen Tingkat Nasional 2026 melombakan 37 bidang lomba dan 1 bidang lomba Ekshibisi, merujuk Bidang Keahlian SMK dan bidang lomba WorldSkills Competition.\n- Penghargaan tingkat nasional: medali emas/perak/perunggu per bidang lomba, Certificate for Excellence (ambang batas 700, Standar CIS), Piala Juara Umum, Piala Bergilir, serta hadiah apresiasi pembinaan untuk juara 1, 2, dan 3 setiap bidang lomba.\n- Pemenang I, II, dan III ditetapkan satu orang/satu tim per bidang lomba.",
+    requirementsMd: "- LKS Dikmen Tingkat Nasional dapat diikuti murid jenjang Pendidikan Menengah (SMK/SMA sederajat).\n- Peserta adalah siswa aktif SMK/SMA/MA/MAK/Sederajat yang sudah mengikuti seleksi dan dinyatakan juara pada LKS tingkat Provinsi, dibuktikan scan sertifikat/piagam dan SK penetapan.\n- Peserta yang pernah mengikuti LKS Dikmen Tingkat Nasional tidak diijinkan mengikuti kembali pada LKS Dikmen Tingkat Nasional 2026.\n- Memiliki NISN dan terdaftar di Dapodik.\n- Berkas administrasi dikirim daring melalui https://smk-pusatprestasinasional.kemendikdasmen.go.id/ dan mengisi formulir pendaftaran.",
   },
   {
     slug: "opsi",
@@ -235,6 +249,8 @@ Pendaftaran gratis melalui sekolah dan portal ajang talenta Puspresnas.`,
     feeAmountIdr: 0,
     registrationUrl: "https://daftar-bpti.kemendikdasmen.go.id/",
     sourceUrl: "https://pusatprestasinasional.kemendikdasmen.go.id/event/riset-dan-inovasi/smp/olimpiade-penelitian-siswa-indonesia-opsi-jenjang-pendidikan-dasar-smpmtssederajat-2026-2026-smp",
+    benefitsMd: "- OPSI dilaksanakan langsung pada Tingkat Nasional dan tidak bertingkat (tidak ada seleksi di tingkat Kabupaten/Kota/Provinsi).\n- Penghargaan: Peraihan Emas, Perak, dan Perunggu — tim juara berhak mendapatkan medali, sertifikat dan uang pembinaan.\n- Penghargaan Khusus bagi peserta yang memiliki keunikan pada topik penelitiannya (berhak sertifikat); seluruh finalis berhak mendapatkan sertifikat.\n- Puspresnas menanggung biaya akomodasi, konsumsi dan transportasi peserta dan ketua kontingen (1 orang per provinsi) selama OPSI tingkat nasional.",
+    requirementsMd: "- Warga Negara Indonesia; murid SMP/MTs/Sederajat kelas VII dan/atau VIII pada saat pendaftaran dan pengunggahan proposal penelitian.\n- Setiap peserta hanya boleh terdaftar dalam 1 judul penelitian; satu tim wajib terdiri atas 2 murid dari sekolah yang sama.\n- Setiap sekolah dibatasi mengirimkan paling banyak 10 tim per bidang.\n- Setiap tim wajib didampingi 1 guru pembimbing dari sekolah yang sama; satu guru pembimbing maksimal mendampingi 5 tim.\n- Ide/gagasan penelitian orisinal, bukan plagiarisme, dan belum pernah diikutkan lomba sejenis.",
   },
   {
     slug: "fiksi",
@@ -264,6 +280,8 @@ Pendaftaran gratis lewat sekolah dan portal ajang talenta Puspresnas.`,
     feeAmountIdr: 0,
     registrationUrl: "https://daftar-bpti.kemendikdasmen.go.id/",
     sourceUrl: "https://pusatprestasinasional.kemendikdasmen.go.id/event/riset-dan-inovasi/sma/festival-inovasi-dan-kewirausahaan-siswa-nasional-2026-2026-sma",
+    benefitsMd: "- Penghargaan untuk Juara I, II, dan III pada kategori Rencana Usaha dan Pengembangan Usaha di 11 cabang ajang (Agribisnis/Agroteknologi/Kemaritiman, Kesehatan/Kecantikan/Perawatan Diri, Kewirausahaan Sosial, Wisata dan Budaya, Teknologi Digital, Bisnis Kuliner, Fashion, Game, Kriya, Video/Animasi/Film, Seni Rupa & Desain).\n- FIKSI 2026 menekankan integrasi tiga pilar: Ekonomi Hijau (Green Economy), Ekonomi Kreatif, dan Ekonomi Digital.\n- Puspresnas mengumumkan para pemenang untuk membuka peluang kolaborasi dengan stakeholder, industri atau Kementerian/Lembaga lain.\n- Biaya pelaksanaan FIKSI 2026 dibebankan pada APBN Puspresnas tahun 2026.",
+    requirementsMd: "- Murid aktif maksimal kelas 11 pada saat mendaftar.\n- Memiliki NISN dan terdaftar di Dapodik.\n- Kategori Rencana Usaha dan Pengembangan Usaha: perorangan atau kelompok maksimal 2 orang; setiap murid hanya boleh ada dalam 1 kelompok di sekolah yang sama.\n- Mengunggah Surat Rekomendasi Kepala Sekolah, Surat Persetujuan Orang Tua/Wali, dan Surat Orisinalitas Karya (ditandatangani di atas materai oleh Ketua Tim).\n- Tidak diperbolehkan mengajukan produk sekolah/teaching factory, usaha keluarga/orang lain, atau karya yang pernah menjuarai perlombaan lain pada tingkat/jenjang yang sama.",
   },
   {
     slug: "ldi",
@@ -293,6 +311,8 @@ Pendaftaran gratis melalui sekolah dan portal ajang talenta Puspresnas; peserta 
     feeAmountIdr: 0,
     registrationUrl: "https://daftar-bpti.kemendikdasmen.go.id/",
     sourceUrl: "https://pusatprestasinasional.kemendikdasmen.go.id/event/seni-budaya/sma/lomba-debat-indonesia-2026-2026-sma",
+    benefitsMd: "- Ajang unjuk kemampuan dan kreativitas berdebat tentang isu-isu global masa kini dengan dukungan kemampuan berpikir kritis, analitis, logis.\n- Peserta berkesempatan untuk tampil menunjukkan kemampuannya di tingkat nasional dan internasional.",
+    requirementsMd: "- Lomba debat bagi peserta didik jenjang pendidikan menengah.\n- Peserta mempunyai bakat dan minat dalam bidang debat.",
   },
   {
     slug: "olimpiade-madrasah-indonesia",
@@ -322,6 +342,8 @@ Pada 2026 pendaftaran tingkat kabupaten/kota dibuka 27 Agustus–2 September 202
     feeAmountIdr: 0,
     registrationUrl: "https://omi.kemenag.go.id/",
     sourceUrl: "https://omi.kemenag.go.id/",
+    benefitsMd: "- Ajang talenta sains resmi Kementerian Agama RI bagi siswa Madrasah dan Sekolah Umum untuk mewujudkan Talenta Sains 2045 menuju Indonesia Emas.\n- Pemerebutan 330 Medali Nasional (Emas, Perak & Perunggu) yang ditetapkan resmi melalui Keputusan Dirjen Pendidikan Islam Kemenag RI.\n- Pengembangan bakat sains standar internasional dan penjaringan delegasi sains ke kancah internasional.\n- Integrasi penguasaan Matematika, Sains Murni, dan Ilmu Sosial berakar pada nilai-nilai keagamaan.",
+    requirementsMd: "- Madrasah (MI, MTs, MA) berizin operasional Kemenag dan terdaftar di EMIS; Sekolah Umum (SD, SMP, SMA) memiliki NPSN aktif dan terdata di Dapodik.\n- Satuan pendidikan memiliki akun resmi operator sekolah pada Portal OMI 2026.\n- Peserta WNI dan berstatus siswa aktif pada TP 2026/2027 dengan NISN valid terverifikasi dalam database EMIS/Dapodik.\n- Peserta didelegasikan resmi oleh Kepala Madrasah/Sekolah asal.\n- Setiap peserta didik hanya diperbolehkan mengikuti 1 (satu) bidang lomba dan wajib mematuhi tata tertib CBT OMI.",
   },
   {
     slug: "ikmc",
@@ -351,6 +373,8 @@ Edisi 2026 digelar pada April 2026 dengan pendaftaran lewat sekolah/koordinator 
     feeAmountIdr: null,
     registrationUrl: "https://read1kpmseikhlasnya.com/lomba",
     sourceUrl: "https://simt.kemendikdasmen.go.id/kurasi/detail?organizer=Klinik%20Pendidikan%20MIPA%20",
+    benefitsMd: "- Sertifikat partisipasi AKSF (Association Kangourou Sans Frontières) untuk seluruh peserta dari 110+ negara peserta.\n- Medali dan penghargaan bagi peserta berprestasi tinggi.\n- Soal matematika unik yang dirancang untuk melatih nalar, kreativitas, dan minat matematika.\n- Biaya cetak dan kirim soal ditanggung KPM sebagai pemegang lisensi resmi IKMC Indonesia.",
+    requirementsMd: "- Terbuka bagi pelajar kelas 1 hingga kelas 12 (siswa TK/prasekolah dapat mengikuti pada level kelas 1).\n- IKMC Indonesia dikoordinasikan oleh Klinik Pendidikan MIPA (KPM) sebagai satu-satunya pemegang lisensi resmi di Indonesia.\n- Pendaftaran melalui sekolah; pelaksanaan luring di sekolah masing-masing (di luar Pulau Jawa dapat dilaksanakan secara daring).\n- Lembar jawaban dikumpulkan kembali ke KPM melalui paket atau scan via email yang ditentukan panitia.\n- Soal pilihan ganda tiga seksi; durasi 75 menit (Pre Ecolier & Ecolier) atau 90 menit (Benjamin ke atas).",
   },
   {
     slug: "amc",
@@ -380,6 +404,8 @@ Edisi berikutnya dijadwalkan 3–5 Agustus 2027. Penghargaannya berjenjang: Part
     feeAmountIdr: null,
     registrationUrl: "https://amt.edu.au/amc",
     sourceUrl: "https://amt.edu.au/amc",
+    benefitsMd: "- Semua peserta menerima penghargaan sesuai kriteria: Participation, Proficiency, Credit, Distinction, High Distinction, dan Prize.\n- Pemenang Prize mendapatkan lapel pin dan voucher untuk online shop AMT (umumnya tidak lebih dari 1 dari 300 siswa per region dan year group).\n- Penghargaan Best in School, Cheryl Praeger Medal, AMC Medals, dan Peter O'Halloran Award (skor sempurna) tersedia sesuai kriteria.\n- Kompetisi berisi soal unik yang dirancang tiap tahun untuk melatih problem-solving skills.",
+    requirementsMd: "- Terbuka bagi school students dalam divisi Middle Primary (Years 3-4), Upper Primary (Years 5-6), Junior (Years 7-8), Intermediate (Years 9-10), dan Senior (Years 11-12).\n- Format 30 soal (25 multiple-choice, 5 integer); pengerjaan 60 menit untuk primary dan 75 menit untuk secondary divisions.\n- Pendaftaran dilakukan melalui admin portal AMT (registrasi oleh pihak sekolah/teacher).\n- Biaya partisipasi AUD $9,70 per siswa (online/self-print) atau AUD $10,20 per siswa (printed paper), tersedia bundle discounts.",
   },
   {
     slug: "iymc",
@@ -409,6 +435,8 @@ Total hadiah uang USD 1.400 untuk juara 1–3 tiap kategori, plus sertifikat unt
     feeAmountIdr: 0,
     registrationUrl: "https://iymc.info/",
     sourceUrl: "https://iymc.info/",
+    benefitsMd: "- Semua peserta Qualification Round menerima sertifikat.\n- Pemenang Final Round menerima sertifikat dan hadiah senilai lebih dari 1.400 USD.\n- Bantuan biaya (financial aid) tersedia bagi peserta dari latar ekonomi kurang mampu.\n- Penghargaan khusus bagi guru dan sekolah dengan partisipasi/performa terbaik (school & teacher awards).",
+    requirementsMd: "- Terbuka untuk pelajar SMA dan mahasiswa dari seluruh dunia (kategori Junior, Youth, Senior sesuai jenjang).\n- Qualification Round: kerjakan 5 soal dan unggah penyelesaian sebagai satu file PDF/gambar (maks 10 MB) via formulir submission resmi sebelum tenggat (27 September 2026 untuk edisi berjalan).\n- Pre-Final Round: ujian terjadwal 60 menit berbasis makalah riset, dengan biaya pendaftaran 13 EUR (tersedia financial aid).\n- Final Round: ujian daring diawasi berbentuk soal jawaban pendek.",
   },
   {
     slug: "omi-matematika",
@@ -437,7 +465,9 @@ Pendaftaran dilakukan lewat portal event ISS dan berbayar. Jadwal edisi berikutn
     isFree: false,
     feeAmountIdr: null,
     registrationUrl: "https://iss.or.id/event",
-    sourceUrl: "https://iss.or.id/",
+    sourceUrl: "https://omi.kemenag.go.id/",
+    benefitsMd: "- Ajang talenta sains resmi Kementerian Agama RI bagi siswa Madrasah dan Sekolah Umum untuk mewujudkan Talenta Sains 2045 menuju Indonesia Emas.\n- Perebutan 330 medali nasional (Emas, Perak & Perunggu) yang ditetapkan resmi melalui Keputusan Dirjen Pendidikan Islam Kemenag RI.\n- Pengembangan bakat sains standar internasional dan penjaringan delegasi sains ke kancah internasional.\n- Integrasi penguasaan Matematika, Sains Murni, dan Ilmu Sosial berakar pada nilai-nilai keagamaan.",
+    requirementsMd: "- Madrasah (MI, MTs, MA) berizin operasional Kemenag dan terdaftar di EMIS; Sekolah Umum (SD, SMP, SMA) memiliki NPSN aktif dan terdata di Dapodik.\n- Satuan pendidikan memiliki akun resmi operator sekolah pada Portal OMI.\n- Peserta WNI dan berstatus siswa aktif dengan NISN valid terverifikasi dalam database EMIS/Dapodik.\n- Peserta didelegasikan resmi oleh Kepala Madrasah/Sekolah asal.\n- Setiap peserta didik hanya diperbolehkan mengikuti 1 (satu) bidang lomba dan wajib mematuhi tata tertib CBT OMI.",
   },
   {
     slug: "bebras",
@@ -467,6 +497,8 @@ Tantangan Bebras Indonesia 2026 berlangsung 13–20 November 2026 melalui tantan
     feeAmountIdr: 0,
     registrationUrl: "https://bebras.or.id/v4/kegiatan/2026",
     sourceUrl: "https://bebras.or.id/v4/kegiatan/2026",
+    benefitsMd: "- National Board Organization (NBO) Bebras memberikan sertifikat kepada semua peserta.\n- Ada 2 jenis sertifikat: sertifikat dengan nilai tantangan (nilai >= 50) dan sertifikat tanda keikutsertaan (nilai < 50), dikirim sebagai e-certificate.\n- Bebras Biro dapat memberikan penghargaan kepada peserta dengan kriteria yang ditetapkan.\n- Peserta mendapat 3 kali kesempatan Coba-Akun/latihan sebelum tantangan, dan terdapat situs latihan bebas di latihan.bebras.or.id.\n- Pendaftaran tidak dikenakan biaya.",
+    requirementsMd: "- Pendaftaran dilakukan lewat sekolah yang menginduk pada Biro Bebras; Panitia Pusat tidak menerima pendaftaran individual maupun pendaftaran sekolah langsung.\n- Peserta dapat berasal dari homeschooling melalui Biro Bebras yang bersedia menerimanya.\n- Sekolah mengisi daftar siswa dalam template file (excel), kirim ke Biro; Biro mengunggah ke situs registrasi paling lambat 8 November 2026 pukul 23:59.\n- Setiap peserta hanya boleh mendaftar pada satu Biro, memilih satu kategori (SiKecil SD kelas s.d. 3, Siaga kelas 4-6, Penggalang SMP, Penegak SMA/SMK) dan satu bahasa (Indonesia atau Inggris).\n- Tantangan hanya 1 kali kesempatan (attempt) sesuai jadwal/sesi yang ditentukan; peserta harus menyetujui Pakta Integritas sebelum mengerjakan.",
   },
   {
     slug: "isef",
@@ -497,6 +529,8 @@ Edisi 2027 berlangsung 9–14 Mei 2027 di Los Angeles, Amerika Serikat. Finalis 
     feeAmountIdr: 0,
     registrationUrl: "https://findafair.societyforscience.org/",
     sourceUrl: "https://www.societyforscience.org/isef/",
+    benefitsMd: "- ISEF adalah kompetisi sains pre-college internasional terbesar di dunia; finalis berkompetisi untuk lebih dari $9 juta penghargaan.\n- Finalis menampilkan karya di panggung internasional dan dinilai (judged) oleh ilmuwan level doktoral.\n- Finalis Regeneron ISEF berkompetisi untuk over $7 juta dalam awards, prizes, dan scholarships.",
+    requirementsMd: "- Kompetisi dimulai dari science fair yang berafiliasi dengan Society (Society-affiliated fair); peserta harus menang di fair lokal/regional/negara bagian/nasional berafiliasi untuk lolos menjadi finalis.\n- Terbuka bagi high-school students; lebih dari 1.600 siswa dari hampir semua negara bagian AS dan lebih dari 60 negara/region/teritori berkompetisi.\n- Proyek harus mengikuti International Rules and Guidelines serta Project Material Guidelines resmi.",
   },
   {
     slug: "world-scholars-cup",
@@ -527,6 +561,8 @@ Jakarta Round musim 2026–27 digelar 1–3 Mei 2027 di Gandhi Memorial Intercon
     feeAmountIdr: null,
     registrationUrl: "https://registration.scholarscup.org/?round=2027-jakarta",
     sourceUrl: "https://www.scholarscup.org/calendar/2027-jakarta/",
+    requirementsMd: "- Jakarta Round terbuka untuk divisi Junior dan Senior (Regional Round, musim 2027).\n- Peserta berkompetisi dalam tim beranggotakan 2–3 orang; tim lintas sekolah/negara diperbolehkan, dan pendaftaran individu dipasangkan dengan scholar lain.\n- Divisi Junior: peserta hingga usia 13 tahun; Divisi Senior: 14 tahun ke atas — batas usia ditentukan per musim (peserta yang berusia 14 sebelum 1 Januari musim berjalan masuk divisi Senior).\n- Batas atas divisi Senior: tahun terakhir jenjang pra-universitas (SMA, A-Level, IB, dll.); kelayakan bertahan hingga Global Round dan Tournament of Champions selama masih terdaftar di satuan pendidikan tersebut per 1 Januari tahun berjalan.\n- Satu tim hanya boleh mengikuti satu Regional Round per musim, lalu dapat memilih Global Round yang diikuti.",
+    benefitsMd: "- Medali dan penghargaan individual maupun tim dari empat event: Team Debate, Scholar's Bowl, Collaborative Writing, dan Scholar's Challenge.\n- Tim terbaik regional round mendapatkan kualifikasi (berth) ke Global Round, dan selanjutnya ke Tournament of Champions di Yale University.\n- Bahan belajar (materials) gratis untuk semua peserta; biaya turnamen kecil per putaran sudah mencakup makan.\n- Sertifikat partisipasi dan surat undangan (termasuk surat visa) dikirim ke kontak delegasi setelah setiap putaran.\n- Program non-akademik: Scholar's Ball, Scholar's Fair, dan keynote dengan pembicara dari universitas dan perusahaan terkemuka.",
   },
   {
     slug: "sayembara-cerdik",
@@ -556,6 +592,8 @@ Pada 2026 pendaftaran dibuka 4 Maret–5 April 2026 melalui tautan resmi panitia
     feeAmountIdr: 0,
     registrationUrl: "https://s.id/daftar-sayembaracerdik2026",
     sourceUrl: "https://www.kompas.com/edu/read/2026/03/15/090100671/kemendikdasmen-buka-sayembara-cerdik-peringati-hari-kartini",
+    benefitsMd: "- Total hadiah senilai Rp 40 juta bagi para pemenang.\n- 10 karya terbaik tiap jenjang pendidikan mendapatkan hadiah Rp 1 juta dan sertifikat penghargaan.\n- Sayembara tidak dipungut biaya/gratis.\n- Menyediakan ruang berekspresi sesuai minat dan bakat: video puisi/monolog dan esai refleksi tentang makna perjuangan Ibu Kartini.",
+    requirementsMd: "- Terbuka bagi peserta didik jenjang PAUD/TKLB/RA/SILN PAUD sederajat hingga SMA/SMK/SMALB/SMKLB/MA/SILN SMA sederajat.\n- Warga Negara Indonesia (WNI) dibuktikan dengan NIK.\n- Berstatus peserta didik aktif dibuktikan NISN, kartu pelajar, atau surat keterangan sekolah/satuan pendidikan.\n- Masing-masing peserta hanya dapat mengirimkan satu karya atas nama individu.\n- Kategori PAUD/SD: memilih salah satu bentuk karya (video puisi atau video monolog); karya dapat dibuat sederhana dengan alat seperti telepon genggam.",
   },
   {
     slug: "ofi-fisika",
@@ -585,5 +623,7 @@ Pendaftaran dan informasi rinci tersedia di portal event ISS; peserta memperoleh
     feeAmountIdr: 125000,
     registrationUrl: "https://iss.or.id/event",
     sourceUrl: "https://iss.or.id/event",
+    benefitsMd: "- Tiga babak seleksi berjenjang: Kualifikasi (daring, 30 soal, 120 menit), Semi Final (daring, 30 soal, 90 menit), dan Final luring di Kota Bandung berupa Study Case Presentation yang menentukan juara OFI 2027.\n- Tujuan: menumbuhkan sikap berpikir kritis dan ilmiah, melahirkan siswa terbaik fisika yang siap berkompetisi internasional, dan menjaring tim Indonesia untuk ajang fisika internasional 2027.\n- Biaya babak Final sudah termasuk penginapan, konsumsi, kaos peserta, seminar kit, dan ballroom.",
+    requirementsMd: "- Siswa kelas IX, X, XI, dan XII (SMP/SMA/sederajat); seluruh jenjang mengerjakan soal yang sama (satu kategori).\n- Peserta dapat mewakili sekolah atau mendaftar secara individu.\n- Wajib menyediakan perangkat dan jaringan internet yang stabil.\n- Wajib memiliki guru pembimbing dari sekolah atau lembaga bimbingan.\n- Wajib memiliki nomor WhatsApp aktif untuk komunikasi dengan panitia.\n- Biaya penyisihan hingga semifinal Rp125.000 per peserta (bayar transfer BNI dan unggah bukti transfer pada formulir registrasi); biaya babak Final luring Rp3.000.000 per peserta.",
   },
 ];

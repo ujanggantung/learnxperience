@@ -1,5 +1,5 @@
 {
- "id": "4a5356a1-c1bc-4be9-b6d1-afedbdc7d749",
+ "id": "bc8b68fe-7b66-4004-ac74-cde96e42a45e",
  "slug": "olimpiade-madrasah-indonesia",
  "type": "lomba",
  "title": "Olimpiade Madrasah Indonesia (OMI) — Bidang Sains",
@@ -30,8 +30,8 @@
  "isFree": true,
  "feeAmountIdr": 0,
  "fundingType": null,
- "benefitsMd": null,
- "requirementsMd": null,
+ "benefitsMd": "- Ajang talenta sains resmi Kementerian Agama RI bagi siswa Madrasah dan Sekolah Umum untuk mewujudkan Talenta Sains 2045 menuju Indonesia Emas.\n- Pemerebutan 330 Medali Nasional (Emas, Perak & Perunggu) yang ditetapkan resmi melalui Keputusan Dirjen Pendidikan Islam Kemenag RI.\n- Pengembangan bakat sains standar internasional dan penjaringan delegasi sains ke kancah internasional.\n- Integrasi penguasaan Matematika, Sains Murni, dan Ilmu Sosial berakar pada nilai-nilai keagamaan.",
+ "requirementsMd": "- Madrasah (MI, MTs, MA) berizin operasional Kemenag dan terdaftar di EMIS; Sekolah Umum (SD, SMP, SMA) memiliki NPSN aktif dan terdata di Dapodik.\n- Satuan pendidikan memiliki akun resmi operator sekolah pada Portal OMI 2026.\n- Peserta WNI dan berstatus siswa aktif pada TP 2026/2027 dengan NISN valid terverifikasi dalam database EMIS/Dapodik.\n- Peserta didelegasikan resmi oleh Kepala Madrasah/Sekolah asal.\n- Setiap peserta didik hanya diperbolehkan mengikuti 1 (satu) bidang lomba dan wajib mematuhi tata tertib CBT OMI.",
  "eligibility": null,
  "registrationUrl": "https://omi.kemenag.go.id/",
  "sourceUrl": "https://omi.kemenag.go.id/",
@@ -39,11 +39,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:18:08.648Z",
- "createdAt": "2026-12-03T23:34:31.771Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.862Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/olimpiade-madrasah-indonesia.json"
 }

@@ -1,5 +1,5 @@
 {
- "id": "4fa147c2-be9b-4beb-89dd-ab5ccef6977a",
+ "id": "675c7202-d5ad-47e6-ad56-36ba766746f4",
  "slug": "csc-chinese-government-scholarship",
  "type": "beasiswa",
  "title": "Chinese Government Scholarship (CSC)",
@@ -38,11 +38,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": "2026-12-04T15:17:43.478Z",
- "createdAt": "2026-12-03T23:34:31.708Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.792Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/csc-chinese-government-scholarship.json"
 }

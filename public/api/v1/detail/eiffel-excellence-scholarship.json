@@ -1,5 +1,5 @@
 {
- "id": "3ccd3030-e5b3-442a-b69e-8adac3fc741c",
+ "id": "892d3624-a62b-4359-9569-91175132a170",
  "slug": "eiffel-excellence-scholarship",
  "type": "beasiswa",
  "title": "France Excellence Eiffel Scholarship",
@@ -38,11 +38,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:17:50.510Z",
- "createdAt": "2026-12-03T23:34:31.719Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.805Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/eiffel-excellence-scholarship.json"
 }

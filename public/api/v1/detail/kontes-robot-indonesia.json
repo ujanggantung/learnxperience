@@ -1,5 +1,5 @@
 {
- "id": "154edb04-2306-45d8-a970-68e4ec1e500f",
+ "id": "6bf77922-7893-4b60-bf3a-7be22d9f3548",
  "slug": "kontes-robot-indonesia",
  "type": "lomba",
  "title": "Kontes Robot Indonesia (KRI/KRAI)",
@@ -29,7 +29,7 @@
  "isFree": true,
  "feeAmountIdr": null,
  "fundingType": null,
- "benefitsMd": null,
+ "benefitsMd": "- Meningkatkan kemampuan, kreativitas, serta inovasi mahasiswa dalam bidang rancang bangun dan rekayasa robotika.",
  "requirementsMd": "- Mahasiswa aktif PT Kemdiktisaintek yang terdaftar pada PDDIKTI\n- Satu tim per perguruan tinggi, maksimal 6 mahasiswa dan 1 dosen pembimbing\n- Proposal maksimal 30 halaman dan video demonstrasi maksimal 8 menit\n- Surat pengantar dari pimpinan perguruan tinggi\n- Lolos seleksi dokumen dan visitasi daring",
  "eligibility": null,
  "registrationUrl": "https://krai.unej.ac.id/",
@@ -38,11 +38,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:18:15.195Z",
- "createdAt": "2026-12-03T23:34:31.814Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.911Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/kontes-robot-indonesia.json"
 }

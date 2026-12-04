@@ -1,5 +1,5 @@
 {
- "id": "77cac46f-0008-4339-b985-0ade4e1c4ebf",
+ "id": "7b4a544c-0744-47d0-baf4-3d1851ef1157",
  "slug": "ofi-fisika",
  "type": "lomba",
  "title": "Olimpiade Fisika Indonesia (OFI) 2027",
@@ -27,8 +27,8 @@
  "isFree": false,
  "feeAmountIdr": 125000,
  "fundingType": null,
- "benefitsMd": null,
- "requirementsMd": null,
+ "benefitsMd": "- Tiga babak seleksi berjenjang: Kualifikasi (daring, 30 soal, 120 menit), Semi Final (daring, 30 soal, 90 menit), dan Final luring di Kota Bandung berupa Study Case Presentation yang menentukan juara OFI 2027.\n- Tujuan: menumbuhkan sikap berpikir kritis dan ilmiah, melahirkan siswa terbaik fisika yang siap berkompetisi internasional, dan menjaring tim Indonesia untuk ajang fisika internasional 2027.\n- Biaya babak Final sudah termasuk penginapan, konsumsi, kaos peserta, seminar kit, dan ballroom.",
+ "requirementsMd": "- Siswa kelas IX, X, XI, dan XII (SMP/SMA/sederajat); seluruh jenjang mengerjakan soal yang sama (satu kategori).\n- Peserta dapat mewakili sekolah atau mendaftar secara individu.\n- Wajib menyediakan perangkat dan jaringan internet yang stabil.\n- Wajib memiliki guru pembimbing dari sekolah atau lembaga bimbingan.\n- Wajib memiliki nomor WhatsApp aktif untuk komunikasi dengan panitia.\n- Biaya penyisihan hingga semifinal Rp125.000 per peserta (bayar transfer BNI dan unggah bukti transfer pada formulir registrasi); biaya babak Final luring Rp3.000.000 per peserta.",
  "eligibility": null,
  "registrationUrl": "https://iss.or.id/event",
  "sourceUrl": "https://iss.or.id/event",
@@ -36,11 +36,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:18:14.193Z",
- "createdAt": "2026-12-03T23:34:31.798Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.897Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/ofi-fisika.json"
 }

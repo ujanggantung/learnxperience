@@ -74,14 +74,11 @@ Peksiminas XVIII Tahun 2026 berlangsung 8–12 September 2026 di Universitas Jem
     isFree: true,
     feeAmountIdr: null,
     fundingType: null,
-    requirementsMd: `- Mahasiswa aktif program diploma dan sarjana, terdaftar pada PDDIKTI
-- Berusia tidak lebih dari 25 tahun pada 8 September 2026
-- Merupakan hasil seleksi daerah (Peksimida) oleh BPSMI provinsi
-- Didaftarkan operator BPSMI provinsi dengan SK, surat rekomendasi, dan berita acara seleksi
-- Juara pertama tangkai lomba yang sama pada Peksiminas sebelumnya tidak boleh ikut lagi`,
     registrationUrl: "https://simbelmawa.kemdiktisaintek.go.id/peksiminas",
     sourceUrl:
       "https://simbelmawa.kemdiktisaintek.go.id/portal/panduan-pekan-seni-mahasiswa-nasional-peksiminas-xviii-tahun-2026",
+    benefitsMd: "- Mengembangkan minat, bakat, prestasi, dan penguatan karakter mahasiswa di bidang seni.\n- Seleksi daerah (Peksimida) menjadi bagian dari tahapan seleksi dan penjaringan peserta tingkat nasional.",
+    requirementsMd: "- Mahasiswa Program Diploma dan Sarjana di lingkungan Kemdiktisaintek yang aktif terdaftar pada PDDikti.\n- Berusia tidak lebih dari 25 tahun pada tanggal 8 September 2026.\n- Setiap BPSMI Provinsi hanya diperkenankan mengirimkan satu peserta atau kelompok untuk tiap tangkai lomba.\n- Pada tangkai lomba putra dan putri, setiap BPSMI Provinsi dapat mengirimkan satu putra dan satu putri.\n- Mahasiswa yang pernah menjadi juara pertama Peksiminas tahun sebelumnya tidak diperkenankan mengikuti tangkai lomba yang sama.\n- Peserta harus didaftarkan oleh operator BPSMI Provinsi dengan melampirkan SK pengurus BPSMI Provinsi yang masih berlaku, surat rekomendasi Ketua Umum BPSMI Provinsi, dan berita acara seleksi BPSMI Provinsi.",
   },
   {
     slug: "satria-data",
@@ -112,13 +109,10 @@ Pada 2026 pendaftaran peserta dibuka 2–31 Mei 2026, pengerjaan karya berlangsu
     isFree: true,
     feeAmountIdr: null,
     fundingType: null,
-    requirementsMd: `- Mahasiswa aktif program sarjana (S1) atau diploma (D3/D4) di perguruan tinggi Kemdiktisaintek
-- Terdaftar dan berstatus aktif pada PDDIKTI
-- Surat pengantar resmi dari pimpinan perguruan tinggi bidang kemahasiswaan
-- NSC bersifat individu; SEC, SIC, dan BDC berupa tim tiga orang
-- Kuota peserta per perguruan tinggi mengikuti ketentuan panduan`,
     registrationUrl: "https://kompetisicerdas.kemdiktisaintek.go.id/",
     sourceUrl: "https://lldikti16.kemdiktisaintek.go.id/wp-content/uploads/2026/05/Panduan-SATRIA-DATA-2026.pdf",
+    benefitsMd: "- Kegiatan mencakup pengembangan wawasan, pengayaan keterampilan, serta peningkatan softskill.\n- Program credit earning dapat disetarakan dengan SKS mata kuliah dan diakui perguruan tinggi asal.\n- Kompetisi mengukur kemampuan bidang Statistika, Sains Data, penerapannya, serta softskill seperti komunikasi, visualisasi, kerjasama, dan kreativitas.\n- Meningkatkan pengetahuan dan keahlian sebagai statistisi dan data scientist agar siap memasuki dunia kerja.\n- Menghadirkan kegiatan pengembangan wawasan melalui seminar nasional.",
+    requirementsMd: "- Mahasiswa Program Sarjana (S1) atau Diploma (D3/D4) dari perguruan tinggi di lingkungan Kemdiktisaintek.\n- Berstatus mahasiswa aktif dengan KTM berlaku atau surat keterangan mahasiswa aktif dan surat pengantar resmi perguruan tinggi.\n- Terdaftar dan berstatus aktif pada PDDikti.\n- Kategori NSC diikuti perorangan; kategori SEC, SIC, dan BDC diikuti tim tiga orang dengan satu ketua dan dua anggota.\n- Setiap peserta boleh mengikuti maksimum dua kategori lomba yang berbeda.\n- Setiap perguruan tinggi boleh mengirim maksimal 20 perwakilan atau tim untuk masing-masing kategori lomba.",
   },
   {
     slug: "gemastik",
@@ -196,6 +190,7 @@ Batas pendaftaran, proposal, dan video kemajuan KRAI 2026 adalah 5 Juni 2026. KR
 - Lolos seleksi dokumen dan visitasi daring`,
     registrationUrl: "https://krai.unej.ac.id/",
     sourceUrl: "https://www.dikti.go.id/announcement/article/penawaran-krai-2026",
+    benefitsMd: "- Meningkatkan kemampuan, kreativitas, serta inovasi mahasiswa dalam bidang rancang bangun dan rekayasa robotika.",
   },
   {
     slug: "kontes-robot-terbang-indonesia",
@@ -234,6 +229,7 @@ KRTI 2026 diikuti 169 tim pada tahap seleksi dan menyisakan 94 tim dari 43 pergu
     registrationUrl: "https://kompetisicerdas.kemdiktisaintek.go.id/",
     sourceUrl:
       "https://simbelmawa.kemdiktisaintek.go.id/portal/krti-2026-siap-digelar-di-ikn-94-tim-mahasiswa-adu-inovasi-teknologi-pesawat-nirawak",
+    benefitsMd: "- Menjadi ruang pengembangan talenta mahasiswa di bidang teknologi pesawat udara tanpa awak (UAV).\n- Mengembangkan kompetensi, kreativitas, kemampuan rekayasa, dan semangat kolaborasi.\n- Mengembangkan kemampuan berpikir kritis, memecahkan masalah, bekerja dalam tim, mengambil keputusan, serta beradaptasi.\n- Membuka ruang bagi mahasiswa untuk menerapkan pengetahuan dan teknologi serta mengembangkan solusi bermanfaat bagi masyarakat.",
   },
   {
     slug: "kontes-mobil-hemat-energi",
@@ -272,6 +268,7 @@ KMHE 2026 berlangsung 1–4 Oktober 2026 di Universitas Jember dengan 64 kendara
     registrationUrl: "https://kompetisicerdas.kemdiktisaintek.go.id/",
     sourceUrl:
       "https://simbelmawa.kemdiktisaintek.go.id/portal/kmhe-2026-resmi-ditutup-undip-dan-its-raih-empat-gelar-juara-di-universitas-jember",
+    benefitsMd: "- Peserta membawa kendaraan hasil pengembangan dan riset masing-masing.\n- Kompetisi diarahkan pada penciptaan kendaraan yang mampu menempuh jarak secara optimal dengan penggunaan energi seefisien mungkin.",
   },
   {
     slug: "kontes-kapal-indonesia",
@@ -309,6 +306,7 @@ Pendaftaran dan unggah dokumen KKI 2026 dibuka 2 Mei 2026 dan diperpanjang hingg
 - Karya asli, belum dipublikasikan dan belum diikutkan kompetisi sejenis`,
     registrationUrl: "https://kompetisicerdas.kemdiktisaintek.go.id/",
     sourceUrl: "https://www.kemdiktisaintek.go.id/announcement/article/penawaran-kki-2026",
+    benefitsMd: "- Meningkatkan kemampuan, kreativitas, serta inovasi mahasiswa dalam bidang maritim dan desain kapal.",
   },
   {
     slug: "kompetisi-jembatan-indonesia",
@@ -343,10 +341,12 @@ Dari seleksi proposal dipilih 18 tim finalis: 8 tim jembatan rangka baja berskal
 - Berasal dari program studi teknik sipil atau bidang terkait
 - Tim jembatan rangka baja maksimal 4 orang dan pelengkung maksimal 3 orang, termasuk dosen pembimbing
 - Proposal teknis dengan surat pengantar pimpinan perguruan tinggi
+- Proposal diusulkan melalui operator kemahasiswaan perguruan tinggi di bawah naungan Kemdiktisaintek
 - Finalis membangun model di arena lomba dengan material dalam negeri`,
     registrationUrl: "https://kjikbgi.kemdiktisaintek.go.id/",
     sourceUrl:
       "https://dikti.kemdiktisaintek.go.id/publikasi/pengumuman/kompetisi-jembatan-indonesia-kji-tahun-2026",
+    benefitsMd: "- Mendukung pengembangan prestasi mahasiswa dan implementasi program Kampus Berdampak.\n- Mendorong dan menumbuhkembangkan kreativitas serta talenta mahasiswa dalam bidang perencanaan, perancangan, pelaksanaan konstruksi, dan aspek perawatan jembatan.",
   },
   {
     slug: "onmipa-pt",
@@ -377,13 +377,10 @@ Pada 2026 pendaftaran dibuka 10 Maret–17 April 2026 melalui portal kompetisi. 
     isFree: true,
     feeAmountIdr: null,
     fundingType: null,
-    requirementsMd: `- Mahasiswa aktif S1/D4, maksimal semester 8 saat pendaftaran, terdaftar PDDIKTI
-- Berasal dari bidang ilmu MIPA atau bidang yang relevan
-- Mendapat persetujuan pimpinan perguruan tinggi
-- Maksimal lima peserta per bidang per perguruan tinggi pada seleksi wilayah
-- Belum pernah meraih medali emas ON MIPA-PT pada bidang yang sama`,
     registrationUrl: "https://kompetisicerdas.kemdiktisaintek.go.id/",
     sourceUrl: "https://kompetisicerdas.kemdiktisaintek.go.id/wp-content/uploads/2026/03/Panduan-ONMIPA-2026-FINAL.pdf",
+    benefitsMd: "- Meningkatkan minat, kemampuan akademis, serta keluasan wawasan mahasiswa dalam bidang MIPA.\n- Meningkatkan motivasi belajar mahasiswa di bidang MIPA.\n- Mengapresiasi mahasiswa yang berprestasi di bidang MIPA.\n- Peserta terbaik per bidang mendapat medali emas, perak, perunggu, honorable mention, atau affirmation honorable mention.\n- Peserta seleksi Tingkat Nasional mendapat sertifikat.",
+    requirementsMd: "- Berasal dari perguruan tinggi di lingkungan Kemdiktisaintek dan terdaftar pada PDDikti.\n- Berstatus mahasiswa S1/D4 aktif dengan Kartu Tanda Mahasiswa yang masih berlaku.\n- Mendapat persetujuan dari pimpinan perguruan tinggi.\n- Terdaftar sebagai mahasiswa aktif maksimal semester 8 saat pendaftaran.\n- Berasal dari bidang Ilmu MIPA atau yang relevan.\n- Belum pernah mendapatkan medali emas ONMIPA-PT pada bidang yang sama; untuk matematika, belum pernah medali emas International Mathematics Competition.\n- Peserta seleksi wilayah adalah peserta terbaik seleksi tingkat perguruan tinggi dengan rekomendasi pimpinan perguruan tinggi.",
   },
   {
     slug: "pilmapres",
@@ -414,13 +411,10 @@ Komponen Seleksi Awal Nasional 2026: capaian unggulan 35 persen, gagasan kreatif
     isFree: true,
     feeAmountIdr: null,
     fundingType: null,
-    requirementsMd: `- Mahasiswa aktif program sarjana maksimal semester VII atau program diploma, terdaftar PDDIKTI
-- Berusia tidak lebih dari 22 tahun pada 1 September tahun berjalan
-- Belum pernah menjadi finalis Pilmapres Tingkat Nasional
-- Surat pengantar pimpinan perguruan tinggi bidang kemahasiswaan
-- Satu peserta per program studi per perguruan tinggi`,
     registrationUrl: "https://simbelmawa.kemdiktisaintek.go.id/pilmapres",
     sourceUrl: "https://lldikti15.kemdiktisaintek.go.id/wp-content/uploads/2026/03/2-Panduan-Pilmapres-Sarjana-2026.pdf",
+    benefitsMd: "- Mendorong mahasiswa untuk mencapai prestasi tertinggi dalam bidang hard skills maupun soft skills.\n- Diharapkan menghasilkan role model mahasiswa unggul yang menginspirasi dan memotivasi rekan-rekannya.\n- Berfokus pada penguatan kapasitas dan peningkatan kompetensi mahasiswa dalam menghasilkan inovasi berdampak positif bagi masyarakat.\n- Menumbuhkan kreativitas dan inovasi mahasiswa dalam menghasilkan karya berdampak positif bagi masyarakat dan lingkungan.\n- Membangun budaya kompetisi sehat dan sportsmanship di kalangan mahasiswa.",
+    requirementsMd: "- Terdaftar pada PDDikti sebagai mahasiswa aktif Program Sarjana maksimal Semester VII pada waktu mendaftar Seleksi Awal Nasional.\n- Berusia tidak lebih dari 22 tahun pada tanggal 1 September 2026, dibuktikan dengan KTP atau setara.\n- Belum pernah menjadi finalis Pilmapres Tingkat Nasional.\n- Melampirkan surat pengantar dari pimpinan perguruan tinggi bidang kemahasiswaan sebagai wakil resmi mahasiswa berprestasi Program Sarjana.\n- Setiap perguruan tinggi hanya dapat mengirimkan satu peserta Program Sarjana.",
   },
   {
     slug: "nudc",
@@ -459,6 +453,7 @@ NUDC 2025 digelar 20–25 Oktober 2025 di Universitas Jenderal Soedirman, Purwok
     registrationUrl: "https://simbelmawa.kemdiktisaintek.go.id/",
     sourceUrl:
       "https://www.kemdiktisaintek.go.id/news/article/nudc-dan-kdmi-2025-jalur-cepat-mahasiswa-asah-nalar-kritis-dan-keterampilan-komunikasi",
+    benefitsMd: "- Mengasah nalar kritis dan keterampilan komunikasi.\n- Menjadi ruang bagi mahasiswa untuk meletakkan argumentasi dengan nalar yang teratur dan tidak bias.\n- Mendorong mahasiswa berpikir kritis, sistematis, konstruktif, kreatif, komunikatif, dan mampu menjadi agen perubahan.\n- Menjadi wadah pembelajaran untuk memahami perbedaan perspektif, menumbuhkan toleransi, dan memperkuat kemampuan berpikir reflektif terhadap isu aktual.",
   },
   {
     slug: "icpc-asia-jakarta",
@@ -654,8 +649,10 @@ Arkavidia 11.0 membuka registrasi batch 1 pada 1–31 Oktober 2026 dan batch 2 p
 - Tim dua sampai empat orang, boleh lintas kampus
 - Bukan anggota kepanitiaan Arkavidia
 - Lolos penyisihan daring untuk maju ke final luring
+- Terbuka untuk pelajar sekolah menengah dan mahasiswa di seluruh Indonesia (tergantung cabang kompetisi)
 - Mengikuti ketentuan teknis masing-masing kompetisi`,
     registrationUrl: "https://arkavidia.com",
     sourceUrl: "https://arkavidia.com",
+    benefitsMd: "- Dikenal oleh perusahaan teknologi dan startup.\n- Terhubung dengan mahasiswa lain.\n- Belajar dari profesional berpengalaman.",
   },
 ];

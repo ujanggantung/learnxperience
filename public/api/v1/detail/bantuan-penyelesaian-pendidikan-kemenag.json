@@ -1,5 +1,5 @@
 {
- "id": "1cd6ed64-75ea-4e0a-a894-3fd80f7aab02",
+ "id": "22fe731d-6cc5-45ae-ab78-870eaf2cefa1",
  "slug": "bantuan-penyelesaian-pendidikan-kemenag",
  "type": "beasiswa",
  "title": "Bantuan Penyelesaian Pendidikan (BPP) Kemenag",
@@ -38,11 +38,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:17:17.199Z",
- "createdAt": "2026-12-03T23:34:31.621Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.702Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/bantuan-penyelesaian-pendidikan-kemenag.json"
 }

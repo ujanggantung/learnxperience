@@ -1,5 +1,5 @@
 {
- "id": "078ec0d9-fcb6-445d-9b43-113a9bfcb75c",
+ "id": "cb6787e7-785e-42ee-a72c-7c7a7f4d3438",
  "slug": "osn-astronomi",
  "type": "lomba",
  "title": "OSN Bidang Astronomi (SMA/MA/SMK)",
@@ -29,8 +29,8 @@
  "isFree": true,
  "feeAmountIdr": 0,
  "fundingType": null,
- "benefitsMd": null,
- "requirementsMd": null,
+ "benefitsMd": "- Astronomi adalah salah satu cabang ajang OSN jenjang SMA/MA/SMK/MAK/Sederajat dengan seleksi berjenjang hingga tingkat nasional (Semifinal dan Final).\n- Penghargaan tingkat nasional dari Puspresnas: medali emas/perak/perunggu + sertifikat digital + uang pembinaan sesuai peringkat, dan sertifikat digital juara harapan (Peringkat 31 s.d. 40).\n- Penghargaan Khusus disampaikan pada saat pengumuman pemenang peserta.",
+ "requirementsMd": "- Peserta peserta didik SMP/MTs/Sederajat kelas IX dan SMA/MA/SMK/MAK/sederajat kelas X dan XI.\n- Tidak buta warna untuk cabang astronomi, kimia, geografi dan kebumian.\n- Mampu melakukan kegiatan praktik lapangan untuk cabang geografi, kebumian dan astronomi.\n- Peserta hanya dapat mendaftar satu cabang ajang.\n- Pendaftaran oleh operator satuan pendidikan dengan NISN dan Surat Keterangan Kepala satuan pendidikan.",
  "eligibility": null,
  "registrationUrl": "https://daftar-bpti.kemendikdasmen.go.id/",
  "sourceUrl": "https://pusatprestasinasional.kemendikdasmen.go.id/event/riset-dan-inovasi/sma/olimpiade-sains-nasional-2026-2026-sma",
@@ -38,11 +38,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:17:57.075Z",
- "createdAt": "2026-12-03T23:34:31.748Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.835Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/osn-astronomi.json"
 }

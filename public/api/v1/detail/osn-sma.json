@@ -1,5 +1,5 @@
 {
- "id": "1c72bb60-acda-483d-9c96-91d91a2f8fcd",
+ "id": "54d75abf-fd5f-4e6b-8b09-65662786f198",
  "slug": "osn-sma",
  "type": "lomba",
  "title": "Olimpiade Sains Nasional (OSN) SMA/MA/SMK",
@@ -31,8 +31,8 @@
  "isFree": true,
  "feeAmountIdr": 0,
  "fundingType": null,
- "benefitsMd": null,
- "requirementsMd": null,
+ "benefitsMd": "- Seleksi berjenjang dari tingkat satuan pendidikan, kabupaten/kota, provinsi, serta nasional dengan tahap Semifinal dan Final.\n- Penghargaan tingkat nasional dari Puspresnas: Peringkat 1 s.d. 5 medali emas + sertifikat digital + uang pembinaan; Peringkat 6 s.d. 15 medali perak + sertifikat digital + uang pembinaan; Peringkat 16 s.d. 30 medali perunggu + sertifikat digital + uang pembinaan; Peringkat 31 s.d. 40 sertifikat digital juara harapan.\n- Penghargaan Khusus peserta OSN tingkat SMA/MA/SMK/MAK/Sederajat disampaikan saat pengumuman pemenang.",
+ "requirementsMd": "- Peserta peserta didik SMP/MTs/Sederajat kelas IX dan SMA/MA/SMK/MAK/sederajat kelas X dan XI.\n- Pendaftaran oleh operator satuan pendidikan: NISN dan Surat Keterangan Kepala satuan pendidikan (hasil seleksi OSN-S).\n- Peserta hanya dapat mendaftar satu cabang ajang.\n- Peserta mampu mengikuti seluruh rangkaian tes OSN secara mandiri.\n- Tidak buta warna untuk cabang astronomi, kimia, geografi dan kebumian; mampu melakukan kegiatan praktik lapangan untuk cabang geografi, kebumian dan astronomi.",
  "eligibility": null,
  "registrationUrl": "https://daftar-bpti.kemendikdasmen.go.id/",
  "sourceUrl": "https://pusatprestasinasional.kemendikdasmen.go.id/event/riset-dan-inovasi/sma/olimpiade-sains-nasional-2026-2026-sma",
@@ -40,11 +40,11 @@
  "language": "id",
  "status": "published",
  "featured": true,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:17:18.541Z",
- "createdAt": "2026-12-03T23:34:31.744Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.831Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/osn-sma.json"
 }

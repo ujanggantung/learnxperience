@@ -1,5 +1,5 @@
 {
- "id": "dc287c6e-4f46-492a-9434-95580aa38758",
+ "id": "db7a1c55-7149-469c-a4a7-b42157a22746",
  "slug": "australia-awards-scholarships",
  "type": "beasiswa",
  "title": "Australia Awards Scholarships (Indonesia)",
@@ -38,11 +38,11 @@
  "language": "id",
  "status": "published",
  "featured": true,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:17:26.859Z",
- "createdAt": "2026-12-03T23:34:31.674Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.764Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/australia-awards-scholarships.json"
 }

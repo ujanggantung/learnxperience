@@ -1,5 +1,5 @@
 {
- "id": "67f53b89-c960-4415-94d7-80719ae9ecb7",
+ "id": "c1b30b8b-e632-4bec-84b3-d031fed40438",
  "slug": "icpc-asia-jakarta",
  "type": "lomba",
  "title": "ICPC Asia Jakarta Regional Contest",
@@ -36,11 +36,11 @@
  "language": "id",
  "status": "published",
  "featured": true,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:18:24.573Z",
- "createdAt": "2026-12-03T23:34:31.834Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.936Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/icpc-asia-jakarta.json"
 }

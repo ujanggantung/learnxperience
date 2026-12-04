@@ -1,5 +1,5 @@
 {
- "id": "6216ae42-c494-4fa0-a0aa-167d71f51bad",
+ "id": "4700f874-8b4f-46c7-9a70-8cd3175595b7",
  "slug": "ldi",
  "type": "lomba",
  "title": "Lomba Debat Indonesia (LDI)",
@@ -28,8 +28,8 @@
  "isFree": true,
  "feeAmountIdr": 0,
  "fundingType": null,
- "benefitsMd": null,
- "requirementsMd": null,
+ "benefitsMd": "- Ajang unjuk kemampuan dan kreativitas berdebat tentang isu-isu global masa kini dengan dukungan kemampuan berpikir kritis, analitis, logis.\n- Peserta berkesempatan untuk tampil menunjukkan kemampuannya di tingkat nasional dan internasional.",
+ "requirementsMd": "- Lomba debat bagi peserta didik jenjang pendidikan menengah.\n- Peserta mempunyai bakat dan minat dalam bidang debat.",
  "eligibility": null,
  "registrationUrl": "https://daftar-bpti.kemendikdasmen.go.id/",
  "sourceUrl": "https://pusatprestasinasional.kemendikdasmen.go.id/event/seni-budaya/sma/lomba-debat-indonesia-2026-2026-sma",
@@ -37,11 +37,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:18:08.111Z",
- "createdAt": "2026-12-03T23:34:31.767Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.858Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/ldi.json"
 }

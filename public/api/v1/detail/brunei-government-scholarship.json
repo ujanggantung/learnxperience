@@ -1,5 +1,5 @@
 {
- "id": "700870d1-98bf-425b-971d-7eb38b1eca08",
+ "id": "2b2041f6-3d60-4164-a484-a38089d0ea34",
  "slug": "brunei-government-scholarship",
  "type": "beasiswa",
  "title": "Brunei Darussalam Government Scholarship (BDGS)",
@@ -38,11 +38,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:17:55.030Z",
- "createdAt": "2026-12-03T23:34:31.727Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.815Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/brunei-government-scholarship.json"
 }

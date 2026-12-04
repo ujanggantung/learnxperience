@@ -1,5 +1,5 @@
 {
- "id": "c4e7d459-d2ef-4fa7-a1ca-686135a9677a",
+ "id": "791f4a23-a6d1-4852-9d50-74913fb3037b",
  "slug": "kip-kuliah",
  "type": "beasiswa",
  "title": "KIP Kuliah (Kartu Indonesia Pintar Kuliah)",
@@ -37,11 +37,11 @@
  "language": "id",
  "status": "published",
  "featured": true,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:17:00.168Z",
- "createdAt": "2026-12-03T23:34:31.480Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.544Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/kip-kuliah.json"
 }

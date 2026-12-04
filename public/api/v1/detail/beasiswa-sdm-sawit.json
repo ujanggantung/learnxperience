@@ -1,5 +1,5 @@
 {
- "id": "6b7a78a3-f437-42ca-a61b-01fd2552dcf8",
+ "id": "8fac2c45-0af8-4858-8b4f-fab634b7e12f",
  "slug": "beasiswa-sdm-sawit",
  "type": "beasiswa",
  "title": "Beasiswa SDM Perkebunan Kelapa Sawit (BPDP)",
@@ -37,11 +37,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:17:16.163Z",
- "createdAt": "2026-12-03T23:34:31.616Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.698Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/beasiswa-sdm-sawit.json"
 }

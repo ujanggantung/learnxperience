@@ -1,5 +1,5 @@
 {
- "id": "c5df3cb6-5aab-4fd1-aeb9-36d311cfc348",
+ "id": "a43d01a7-118b-4867-bfd6-cb7577f70254",
  "slug": "iymc",
  "type": "lomba",
  "title": "International Youth Math Challenge (IYMC)",
@@ -28,8 +28,8 @@
  "isFree": true,
  "feeAmountIdr": 0,
  "fundingType": null,
- "benefitsMd": null,
- "requirementsMd": null,
+ "benefitsMd": "- Semua peserta Qualification Round menerima sertifikat.\n- Pemenang Final Round menerima sertifikat dan hadiah senilai lebih dari 1.400 USD.\n- Bantuan biaya (financial aid) tersedia bagi peserta dari latar ekonomi kurang mampu.\n- Penghargaan khusus bagi guru dan sekolah dengan partisipasi/performa terbaik (school & teacher awards).",
+ "requirementsMd": "- Terbuka untuk pelajar SMA dan mahasiswa dari seluruh dunia (kategori Junior, Youth, Senior sesuai jenjang).\n- Qualification Round: kerjakan 5 soal dan unggah penyelesaian sebagai satu file PDF/gambar (maks 10 MB) via formulir submission resmi sebelum tenggat (27 September 2026 untuk edisi berjalan).\n- Pre-Final Round: ujian terjadwal 60 menit berbasis makalah riset, dengan biaya pendaftaran 13 EUR (tersedia financial aid).\n- Final Round: ujian daring diawasi berbentuk soal jawaban pendek.",
  "eligibility": null,
  "registrationUrl": "https://iymc.info/",
  "sourceUrl": "https://iymc.info/",
@@ -37,11 +37,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:18:10.994Z",
- "createdAt": "2026-12-03T23:34:31.781Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.875Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/iymc.json"
 }

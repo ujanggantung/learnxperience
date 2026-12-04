@@ -1,5 +1,5 @@
 {
- "id": "51707d2e-7c73-4ced-8f98-ab51167e12b2",
+ "id": "431a3572-1105-45ae-84f9-2116a59a66a3",
  "slug": "kontes-kapal-indonesia",
  "type": "lomba",
  "title": "Kontes Kapal Indonesia (KKI)",
@@ -29,7 +29,7 @@
  "isFree": true,
  "feeAmountIdr": null,
  "fundingType": null,
- "benefitsMd": null,
+ "benefitsMd": "- Meningkatkan kemampuan, kreativitas, serta inovasi mahasiswa dalam bidang maritim dan desain kapal.",
  "requirementsMd": "- Mahasiswa aktif program diploma atau sarjana di PT Kemdiktisaintek, terdaftar PDDIKTI\n- Tim 3–5 mahasiswa dari perguruan tinggi yang sama plus satu dosen pembimbing\n- Maksimal satu tim per PT untuk setiap sub-kategori\n- Surat tugas atau persetujuan resmi pimpinan perguruan tinggi\n- Karya asli, belum dipublikasikan dan belum diikutkan kompetisi sejenis",
  "eligibility": null,
  "registrationUrl": "https://kompetisicerdas.kemdiktisaintek.go.id/",
@@ -38,11 +38,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:18:15.691Z",
- "createdAt": "2026-12-03T23:34:31.821Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.920Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/kontes-kapal-indonesia.json"
 }

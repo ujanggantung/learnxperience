@@ -1,5 +1,5 @@
 {
- "id": "cb023f7a-38ff-4989-b2fe-87bccf23a616",
+ "id": "061a8921-3a98-4986-91b6-1f61faae4ced",
  "slug": "pkm-pimnas",
  "type": "lomba",
  "title": "Program Kreativitas Mahasiswa (PKM) & PIMNAS",
@@ -39,11 +39,11 @@
  "language": "id",
  "status": "published",
  "featured": true,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": "2026-12-04T15:18:14.277Z",
- "createdAt": "2026-12-03T23:34:31.800Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.899Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/pkm-pimnas.json"
 }

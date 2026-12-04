@@ -1,5 +1,5 @@
 {
- "id": "70ea7ec3-184c-406d-aa0b-cc233f4421ab",
+ "id": "21da197d-dbe0-4497-becf-caf81d3365b4",
  "slug": "ikmc",
  "type": "lomba",
  "title": "International Kangaroo Mathematics Contest (IKMC)",
@@ -29,8 +29,8 @@
  "isFree": false,
  "feeAmountIdr": null,
  "fundingType": null,
- "benefitsMd": null,
- "requirementsMd": null,
+ "benefitsMd": "- Sertifikat partisipasi AKSF (Association Kangourou Sans Frontières) untuk seluruh peserta dari 110+ negara peserta.\n- Medali dan penghargaan bagi peserta berprestasi tinggi.\n- Soal matematika unik yang dirancang untuk melatih nalar, kreativitas, dan minat matematika.\n- Biaya cetak dan kirim soal ditanggung KPM sebagai pemegang lisensi resmi IKMC Indonesia.",
+ "requirementsMd": "- Terbuka bagi pelajar kelas 1 hingga kelas 12 (siswa TK/prasekolah dapat mengikuti pada level kelas 1).\n- IKMC Indonesia dikoordinasikan oleh Klinik Pendidikan MIPA (KPM) sebagai satu-satunya pemegang lisensi resmi di Indonesia.\n- Pendaftaran melalui sekolah; pelaksanaan luring di sekolah masing-masing (di luar Pulau Jawa dapat dilaksanakan secara daring).\n- Lembar jawaban dikumpulkan kembali ke KPM melalui paket atau scan via email yang ditentukan panitia.\n- Soal pilihan ganda tiga seksi; durasi 75 menit (Pre Ecolier & Ecolier) atau 90 menit (Benjamin ke atas).",
  "eligibility": null,
  "registrationUrl": "https://read1kpmseikhlasnya.com/lomba",
  "sourceUrl": "https://simt.kemendikdasmen.go.id/kurasi/detail?organizer=Klinik%20Pendidikan%20MIPA%20",
@@ -38,11 +38,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:18:09.118Z",
- "createdAt": "2026-12-03T23:34:31.774Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.866Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/ikmc.json"
 }

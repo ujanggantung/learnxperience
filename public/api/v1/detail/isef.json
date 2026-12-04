@@ -1,5 +1,5 @@
 {
- "id": "6ae59227-b723-44d4-bdfe-52b61644612b",
+ "id": "1f218577-56c6-47e7-ab87-90bbc5c1d40f",
  "slug": "isef",
  "type": "lomba",
  "title": "Regeneron International Science and Engineering Fair (ISEF)",
@@ -28,8 +28,8 @@
  "isFree": true,
  "feeAmountIdr": 0,
  "fundingType": null,
- "benefitsMd": null,
- "requirementsMd": null,
+ "benefitsMd": "- ISEF adalah kompetisi sains pre-college internasional terbesar di dunia; finalis berkompetisi untuk lebih dari $9 juta penghargaan.\n- Finalis menampilkan karya di panggung internasional dan dinilai (judged) oleh ilmuwan level doktoral.\n- Finalis Regeneron ISEF berkompetisi untuk over $7 juta dalam awards, prizes, dan scholarships.",
+ "requirementsMd": "- Kompetisi dimulai dari science fair yang berafiliasi dengan Society (Society-affiliated fair); peserta harus menang di fair lokal/regional/negara bagian/nasional berafiliasi untuk lolos menjadi finalis.\n- Terbuka bagi high-school students; lebih dari 1.600 siswa dari hampir semua negara bagian AS dan lebih dari 60 negara/region/teritori berkompetisi.\n- Proyek harus mengikuti International Rules and Guidelines serta Project Material Guidelines resmi.",
  "eligibility": null,
  "registrationUrl": "https://findafair.societyforscience.org/",
  "sourceUrl": "https://www.societyforscience.org/isef/",
@@ -37,11 +37,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:18:11.113Z",
- "createdAt": "2026-12-03T23:34:31.789Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.884Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/isef.json"
 }

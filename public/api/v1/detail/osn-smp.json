@@ -1,5 +1,5 @@
 {
- "id": "339cd861-5da8-4999-893d-e554407d17a6",
+ "id": "3a382473-3467-4348-b499-5a30b77abf47",
  "slug": "osn-smp",
  "type": "lomba",
  "title": "Olimpiade Sains Nasional (OSN) SMP/MTs",
@@ -28,8 +28,8 @@
  "isFree": true,
  "feeAmountIdr": 0,
  "fundingType": null,
- "benefitsMd": null,
- "requirementsMd": null,
+ "benefitsMd": "- Seleksi berjenjang dari tingkat sekolah (OSN-S), kabupaten/kota (OSN-K), provinsi (OSN-P), hingga nasional.\n- Penghargaan jenjang nasional dari Puspresnas: Peringkat 1 s.d. 5 medali emas + sertifikat digital + uang pembinaan; Peringkat 6 s.d. 15 medali perak + sertifikat digital + uang pembinaan; Peringkat 31 s.d. 50 medali perunggu + sertifikat digital + uang pembinaan; sertifikat digital Honorable Mention.\n- Peserta terbaik per bidang (Matematika, IPA, IPS) ditetapkan Tim Juri.\n- Juara OSN-SMP 2026 ditetapkan melalui SK Kepala Puspresnas dan diumumkan.",
+ "requirementsMd": "- Peserta warga negara Indonesia (WNI) yang mewakili sekolahnya.\n- Peserta didik kelas VII atau VIII SMP/MTs/Sederajat Tahun Ajaran 2025/2026.\n- Peserta memiliki kompetensi pada bidang Matematika, IPA, atau IPS.\n- Pendaftaran oleh sekolah: NISN dan Surat Keterangan Kepala Sekolah, serta unggah Pakta Integritas yang ditandatangani peserta di portal registrasi.\n- Maksimal 5 peserta terbaik per cabang ajang dari hasil seleksi OSN-S.",
  "eligibility": null,
  "registrationUrl": "https://daftar-bpti.kemendikdasmen.go.id/",
  "sourceUrl": "https://pusatprestasinasional.kemendikdasmen.go.id/event/riset-dan-inovasi/smp/olimpiade-sains-nasional-2026-2026-smp",
@@ -37,11 +37,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:17:06.578Z",
- "createdAt": "2026-12-03T23:34:31.740Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.828Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/osn-smp.json"
 }

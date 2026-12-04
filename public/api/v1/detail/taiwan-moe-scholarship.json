@@ -1,5 +1,5 @@
 {
- "id": "54f28351-2da1-49b8-b79e-dfa7858351f1",
+ "id": "2213bbc2-a7a2-4669-9566-ee3aed0e7a86",
  "slug": "taiwan-moe-scholarship",
  "type": "beasiswa",
  "title": "Taiwan Scholarship (MOE Taiwan)",
@@ -38,11 +38,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:17:46.588Z",
- "createdAt": "2026-12-03T23:34:31.712Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.796Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/taiwan-moe-scholarship.json"
 }

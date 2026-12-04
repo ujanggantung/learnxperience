@@ -1,5 +1,5 @@
 {
- "id": "d95875f4-8b0c-4afe-b8e0-457d66aba00a",
+ "id": "5fac23ce-6fa0-4f50-a927-73d2ab7f5573",
  "slug": "shell-eco-marathon",
  "type": "lomba",
  "title": "Shell Eco-marathon",
@@ -38,11 +38,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:18:24.859Z",
- "createdAt": "2026-12-03T23:34:31.837Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.939Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/shell-eco-marathon.json"
 }

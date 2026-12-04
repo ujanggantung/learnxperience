@@ -1,5 +1,5 @@
 {
- "id": "21d6d283-d9e8-42c1-9a28-6692e895fbdd",
+ "id": "d82dfa18-edcc-424a-9981-1c1d3d1b7105",
  "slug": "gates-cambridge-scholarship",
  "type": "beasiswa",
  "title": "Gates Cambridge Scholarship",
@@ -38,11 +38,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:17:56.904Z",
- "createdAt": "2026-12-03T23:34:31.731Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.818Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/gates-cambridge-scholarship.json"
 }

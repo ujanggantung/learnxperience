@@ -1,5 +1,5 @@
 {
- "id": "ac937830-acd3-4dc8-b177-cafe1d45a957",
+ "id": "b342de4a-a794-428e-8993-ae7cbf97aca5",
  "slug": "arkavidia",
  "type": "lomba",
  "title": "Arkavidia",
@@ -30,8 +30,8 @@
  "isFree": false,
  "feeAmountIdr": null,
  "fundingType": null,
- "benefitsMd": null,
- "requirementsMd": "- Mahasiswa aktif D3, D4, atau S1 dari perguruan tinggi di Indonesia\n- Tim dua sampai empat orang, boleh lintas kampus\n- Bukan anggota kepanitiaan Arkavidia\n- Lolos penyisihan daring untuk maju ke final luring\n- Mengikuti ketentuan teknis masing-masing kompetisi",
+ "benefitsMd": "- Dikenal oleh perusahaan teknologi dan startup.\n- Terhubung dengan mahasiswa lain.\n- Belajar dari profesional berpengalaman.",
+ "requirementsMd": "- Mahasiswa aktif D3, D4, atau S1 dari perguruan tinggi di Indonesia\n- Tim dua sampai empat orang, boleh lintas kampus\n- Bukan anggota kepanitiaan Arkavidia\n- Lolos penyisihan daring untuk maju ke final luring\n- Terbuka untuk pelajar sekolah menengah dan mahasiswa di seluruh Indonesia (tergantung cabang kompetisi)\n- Mengikuti ketentuan teknis masing-masing kompetisi",
  "eligibility": null,
  "registrationUrl": "https://arkavidia.com",
  "sourceUrl": "https://arkavidia.com",
@@ -39,11 +39,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:18:26.582Z",
- "createdAt": "2026-12-03T23:34:31.849Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.947Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/arkavidia.json"
 }

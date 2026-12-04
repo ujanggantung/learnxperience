@@ -1,5 +1,5 @@
 {
- "id": "f0487e98-0f41-42ba-86e1-a7dee4e739d5",
+ "id": "f2eb6623-c999-4b9a-b8a0-4235c6f8f377",
  "slug": "sayembara-cerdik",
  "type": "lomba",
  "title": "Sayembara Cerdik — Cerita Anak Indonesia tentang Ibu Kartini",
@@ -31,8 +31,8 @@
  "isFree": true,
  "feeAmountIdr": 0,
  "fundingType": null,
- "benefitsMd": null,
- "requirementsMd": null,
+ "benefitsMd": "- Total hadiah senilai Rp 40 juta bagi para pemenang.\n- 10 karya terbaik tiap jenjang pendidikan mendapatkan hadiah Rp 1 juta dan sertifikat penghargaan.\n- Sayembara tidak dipungut biaya/gratis.\n- Menyediakan ruang berekspresi sesuai minat dan bakat: video puisi/monolog dan esai refleksi tentang makna perjuangan Ibu Kartini.",
+ "requirementsMd": "- Terbuka bagi peserta didik jenjang PAUD/TKLB/RA/SILN PAUD sederajat hingga SMA/SMK/SMALB/SMKLB/MA/SILN SMA sederajat.\n- Warga Negara Indonesia (WNI) dibuktikan dengan NIK.\n- Berstatus peserta didik aktif dibuktikan NISN, kartu pelajar, atau surat keterangan sekolah/satuan pendidikan.\n- Masing-masing peserta hanya dapat mengirimkan satu karya atas nama individu.\n- Kategori PAUD/SD: memilih salah satu bentuk karya (video puisi atau video monolog); karya dapat dibuat sederhana dengan alat seperti telepon genggam.",
  "eligibility": null,
  "registrationUrl": "https://s.id/daftar-sayembaracerdik2026",
  "sourceUrl": "https://www.kompas.com/edu/read/2026/03/15/090100671/kemendikdasmen-buka-sayembara-cerdik-peringati-hari-kartini",
@@ -40,11 +40,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": "2026-12-04T15:18:13.506Z",
- "createdAt": "2026-12-03T23:34:31.795Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.891Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/sayembara-cerdik.json"
 }

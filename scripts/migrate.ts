@@ -7,8 +7,9 @@ async function main() {
   const remote = !!url && /^postgres(ql)?:\/\//.test(url) && !/localhost|127\.0\.0\.1/.test(url);
 
   if (reset) {
-    if (fs.existsSync(".data/pg")) fs.rmSync(".data/pg", { recursive: true, force: true });
-    console.log("• Data lokal dihapus (.data/pg)");
+    const dir = process.env.PGLITE_PATH ?? ".data/pg";
+    if (fs.existsSync(dir)) fs.rmSync(dir, { recursive: true, force: true });
+    console.log(`• Data lokal dihapus (${dir})`);
   }
 
   if (remote) {

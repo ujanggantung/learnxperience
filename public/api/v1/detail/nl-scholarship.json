@@ -1,5 +1,5 @@
 {
- "id": "d9068689-8f0d-4685-a96a-30877c37fd29",
+ "id": "08b05abf-5d4e-4626-84e0-9a3c6d769154",
  "slug": "nl-scholarship",
  "type": "beasiswa",
  "title": "NL Scholarship (sebelumnya Holland Scholarship)",
@@ -37,11 +37,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:17:49.228Z",
- "createdAt": "2026-12-03T23:34:31.717Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.803Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/nl-scholarship.json"
 }

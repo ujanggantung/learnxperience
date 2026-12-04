@@ -1,5 +1,5 @@
 {
- "id": "29f6ecdf-59bd-4ee7-a613-94458836ce27",
+ "id": "9b7797fb-4fa4-4f02-bbed-25601fcbf085",
  "slug": "beasiswa-ppbp-ppti-bca",
  "type": "beasiswa",
  "title": "Beasiswa PPBP dan PPTI BCA",
@@ -37,11 +37,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:17:09.392Z",
- "createdAt": "2026-12-03T23:34:31.589Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.672Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/beasiswa-ppbp-ppti-bca.json"
 }

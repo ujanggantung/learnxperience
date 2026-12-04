@@ -1,5 +1,5 @@
 {
- "id": "a0d561fe-c21d-4b15-9be9-852f43f7e694",
+ "id": "7f89bf0d-cdae-46b0-abf8-23ec81ccc2e7",
  "slug": "beasiswa-talenta-digital-ubsi",
  "type": "beasiswa",
  "title": "Beasiswa Talenta Digital Universitas BSI",
@@ -37,11 +37,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:17:10.470Z",
- "createdAt": "2026-12-03T23:34:31.600Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.683Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/beasiswa-talenta-digital-ubsi.json"
 }

@@ -1,5 +1,5 @@
 {
- "id": "b0a36938-db1e-4a51-8d4f-8bdfa0a1f8b8",
+ "id": "8d729047-18f5-4bfa-b64e-5a7676a72b30",
  "slug": "opsi",
  "type": "lomba",
  "title": "Olimpiade Penelitian Siswa Indonesia (OPSI)",
@@ -30,8 +30,8 @@
  "isFree": true,
  "feeAmountIdr": 0,
  "fundingType": null,
- "benefitsMd": null,
- "requirementsMd": null,
+ "benefitsMd": "- OPSI dilaksanakan langsung pada Tingkat Nasional dan tidak bertingkat (tidak ada seleksi di tingkat Kabupaten/Kota/Provinsi).\n- Penghargaan: Peraihan Emas, Perak, dan Perunggu — tim juara berhak mendapatkan medali, sertifikat dan uang pembinaan.\n- Penghargaan Khusus bagi peserta yang memiliki keunikan pada topik penelitiannya (berhak sertifikat); seluruh finalis berhak mendapatkan sertifikat.\n- Puspresnas menanggung biaya akomodasi, konsumsi dan transportasi peserta dan ketua kontingen (1 orang per provinsi) selama OPSI tingkat nasional.",
+ "requirementsMd": "- Warga Negara Indonesia; murid SMP/MTs/Sederajat kelas VII dan/atau VIII pada saat pendaftaran dan pengunggahan proposal penelitian.\n- Setiap peserta hanya boleh terdaftar dalam 1 judul penelitian; satu tim wajib terdiri atas 2 murid dari sekolah yang sama.\n- Setiap sekolah dibatasi mengirimkan paling banyak 10 tim per bidang.\n- Setiap tim wajib didampingi 1 guru pembimbing dari sekolah yang sama; satu guru pembimbing maksimal mendampingi 5 tim.\n- Ide/gagasan penelitian orisinal, bukan plagiarisme, dan belum pernah diikutkan lomba sejenis.",
  "eligibility": null,
  "registrationUrl": "https://daftar-bpti.kemendikdasmen.go.id/",
  "sourceUrl": "https://pusatprestasinasional.kemendikdasmen.go.id/event/riset-dan-inovasi/smp/olimpiade-penelitian-siswa-indonesia-opsi-jenjang-pendidikan-dasar-smpmtssederajat-2026-2026-smp",
@@ -39,11 +39,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:18:00.676Z",
- "createdAt": "2026-12-03T23:34:31.759Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.849Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/opsi.json"
 }

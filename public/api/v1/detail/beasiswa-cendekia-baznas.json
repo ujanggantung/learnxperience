@@ -1,5 +1,5 @@
 {
- "id": "123ea899-f885-4f3c-9212-6b4b04df58e0",
+ "id": "630a169e-a02a-4fec-a3f8-6bd3a5d3a3e5",
  "slug": "beasiswa-cendekia-baznas",
  "type": "beasiswa",
  "title": "Beasiswa Cendekia BAZNAS",
@@ -36,11 +36,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:17:06.063Z",
- "createdAt": "2026-12-03T23:34:31.571Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.649Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/beasiswa-cendekia-baznas.json"
 }

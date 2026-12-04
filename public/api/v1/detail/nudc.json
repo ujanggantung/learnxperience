@@ -1,5 +1,5 @@
 {
- "id": "60e96196-1bb1-4896-871e-40e828b41d7d",
+ "id": "532d6c07-fc3c-4a0e-ad65-65a6213a194e",
  "slug": "nudc",
  "type": "lomba",
  "title": "NUDC (National University Debating Championship)",
@@ -29,7 +29,7 @@
  "isFree": true,
  "feeAmountIdr": null,
  "fundingType": null,
- "benefitsMd": null,
+ "benefitsMd": "- Mengasah nalar kritis dan keterampilan komunikasi.\n- Menjadi ruang bagi mahasiswa untuk meletakkan argumentasi dengan nalar yang teratur dan tidak bias.\n- Mendorong mahasiswa berpikir kritis, sistematis, konstruktif, kreatif, komunikatif, dan mampu menjadi agen perubahan.\n- Menjadi wadah pembelajaran untuk memahami perbedaan perspektif, menumbuhkan toleransi, dan memperkuat kemampuan berpikir reflektif terhadap isu aktual.",
  "requirementsMd": "- Mahasiswa aktif perguruan tinggi di bawah Kemdiktisaintek\n- Tim dua orang: pembicara utama dan pembicara kedua\n- Lolos seleksi tingkat universitas dan wilayah\n- Diusulkan oleh perguruan tinggi sesuai kuota delegasi\n- Mengikuti panduan NUDC yang diterbitkan Belmawa",
  "eligibility": null,
  "registrationUrl": "https://simbelmawa.kemdiktisaintek.go.id/",
@@ -38,11 +38,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:18:23.769Z",
- "createdAt": "2026-12-03T23:34:31.832Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.934Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/nudc.json"
 }

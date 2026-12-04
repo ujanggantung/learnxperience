@@ -1,5 +1,5 @@
 {
- "id": "2522ba62-7e6b-4b8d-86fb-6fccb1dd4d4f",
+ "id": "fcde5c45-d09c-48b0-a3ae-af0e0f962e96",
  "slug": "kontes-mobil-hemat-energi",
  "type": "lomba",
  "title": "Kontes Mobil Hemat Energi (KMHE)",
@@ -29,7 +29,7 @@
  "isFree": true,
  "feeAmountIdr": null,
  "fundingType": null,
- "benefitsMd": null,
+ "benefitsMd": "- Peserta membawa kendaraan hasil pengembangan dan riset masing-masing.\n- Kompetisi diarahkan pada penciptaan kendaraan yang mampu menempuh jarak secara optimal dengan penggunaan energi seefisien mungkin.",
  "requirementsMd": "- Mahasiswa aktif PT Kemdiktisaintek\n- Tim maksimal tujuh mahasiswa dengan dosen pembimbing\n- Technical Report dan desain kendaraan sesuai regulasi KMHE\n- Lolos evaluasi rancang bangun dan Virtual Technical Inspection\n- Kendaraan memenuhi standar keselamatan panitia",
  "eligibility": null,
  "registrationUrl": "https://kompetisicerdas.kemdiktisaintek.go.id/",
@@ -38,11 +38,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": "2026-12-04T15:18:15.300Z",
- "createdAt": "2026-12-03T23:34:31.819Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.918Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/kontes-mobil-hemat-energi.json"
 }

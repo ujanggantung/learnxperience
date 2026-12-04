@@ -1,5 +1,5 @@
 {
- "id": "4d145a14-1701-42b0-a46e-54d684bb0f69",
+ "id": "45832875-0c4a-4442-a650-ac1e962ae93f",
  "slug": "pilmapres",
  "type": "lomba",
  "title": "PILMAPRES (Pemilihan Mahasiswa Berprestasi)",
@@ -29,8 +29,8 @@
  "isFree": true,
  "feeAmountIdr": null,
  "fundingType": null,
- "benefitsMd": null,
- "requirementsMd": "- Mahasiswa aktif program sarjana maksimal semester VII atau program diploma, terdaftar PDDIKTI\n- Berusia tidak lebih dari 22 tahun pada 1 September tahun berjalan\n- Belum pernah menjadi finalis Pilmapres Tingkat Nasional\n- Surat pengantar pimpinan perguruan tinggi bidang kemahasiswaan\n- Satu peserta per program studi per perguruan tinggi",
+ "benefitsMd": "- Mendorong mahasiswa untuk mencapai prestasi tertinggi dalam bidang hard skills maupun soft skills.\n- Diharapkan menghasilkan role model mahasiswa unggul yang menginspirasi dan memotivasi rekan-rekannya.\n- Berfokus pada penguatan kapasitas dan peningkatan kompetensi mahasiswa dalam menghasilkan inovasi berdampak positif bagi masyarakat.\n- Menumbuhkan kreativitas dan inovasi mahasiswa dalam menghasilkan karya berdampak positif bagi masyarakat dan lingkungan.\n- Membangun budaya kompetisi sehat dan sportsmanship di kalangan mahasiswa.",
+ "requirementsMd": "- Terdaftar pada PDDikti sebagai mahasiswa aktif Program Sarjana maksimal Semester VII pada waktu mendaftar Seleksi Awal Nasional.\n- Berusia tidak lebih dari 22 tahun pada tanggal 1 September 2026, dibuktikan dengan KTP atau setara.\n- Belum pernah menjadi finalis Pilmapres Tingkat Nasional.\n- Melampirkan surat pengantar dari pimpinan perguruan tinggi bidang kemahasiswaan sebagai wakil resmi mahasiswa berprestasi Program Sarjana.\n- Setiap perguruan tinggi hanya dapat mengirimkan satu peserta Program Sarjana.",
  "eligibility": null,
  "registrationUrl": "https://simbelmawa.kemdiktisaintek.go.id/pilmapres",
  "sourceUrl": "https://lldikti15.kemdiktisaintek.go.id/wp-content/uploads/2026/03/2-Panduan-Pilmapres-Sarjana-2026.pdf",
@@ -38,11 +38,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:18:23.399Z",
- "createdAt": "2026-12-03T23:34:31.829Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.931Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/pilmapres.json"
 }

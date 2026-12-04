@@ -1,5 +1,5 @@
 {
- "id": "f71b68f7-3613-4486-8732-ca22e3e74f96",
+ "id": "1da4e32f-2a41-4b10-b32a-3b7fa9c9977e",
  "slug": "fiksi",
  "type": "lomba",
  "title": "Festival Inovasi dan Kewirausahaan Siswa Nasional (FIKSI)",
@@ -28,8 +28,8 @@
  "isFree": true,
  "feeAmountIdr": 0,
  "fundingType": null,
- "benefitsMd": null,
- "requirementsMd": null,
+ "benefitsMd": "- Penghargaan untuk Juara I, II, dan III pada kategori Rencana Usaha dan Pengembangan Usaha di 11 cabang ajang (Agribisnis/Agroteknologi/Kemaritiman, Kesehatan/Kecantikan/Perawatan Diri, Kewirausahaan Sosial, Wisata dan Budaya, Teknologi Digital, Bisnis Kuliner, Fashion, Game, Kriya, Video/Animasi/Film, Seni Rupa & Desain).\n- FIKSI 2026 menekankan integrasi tiga pilar: Ekonomi Hijau (Green Economy), Ekonomi Kreatif, dan Ekonomi Digital.\n- Puspresnas mengumumkan para pemenang untuk membuka peluang kolaborasi dengan stakeholder, industri atau Kementerian/Lembaga lain.\n- Biaya pelaksanaan FIKSI 2026 dibebankan pada APBN Puspresnas tahun 2026.",
+ "requirementsMd": "- Murid aktif maksimal kelas 11 pada saat mendaftar.\n- Memiliki NISN dan terdaftar di Dapodik.\n- Kategori Rencana Usaha dan Pengembangan Usaha: perorangan atau kelompok maksimal 2 orang; setiap murid hanya boleh ada dalam 1 kelompok di sekolah yang sama.\n- Mengunggah Surat Rekomendasi Kepala Sekolah, Surat Persetujuan Orang Tua/Wali, dan Surat Orisinalitas Karya (ditandatangani di atas materai oleh Ketua Tim).\n- Tidak diperbolehkan mengajukan produk sekolah/teaching factory, usaha keluarga/orang lain, atau karya yang pernah menjuarai perlombaan lain pada tingkat/jenjang yang sama.",
  "eligibility": null,
  "registrationUrl": "https://daftar-bpti.kemendikdasmen.go.id/",
  "sourceUrl": "https://pusatprestasinasional.kemendikdasmen.go.id/event/riset-dan-inovasi/sma/festival-inovasi-dan-kewirausahaan-siswa-nasional-2026-2026-sma",
@@ -37,11 +37,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:18:00.763Z",
- "createdAt": "2026-12-03T23:34:31.764Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.853Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/fiksi.json"
 }

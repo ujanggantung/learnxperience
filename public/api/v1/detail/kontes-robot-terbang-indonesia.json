@@ -1,5 +1,5 @@
 {
- "id": "b8f8afb7-7b13-4003-950c-9f693f3079b1",
+ "id": "cfd56101-79da-4d7d-b3ea-32525bedaeb1",
  "slug": "kontes-robot-terbang-indonesia",
  "type": "lomba",
  "title": "Kontes Robot Terbang Indonesia (KRTI)",
@@ -29,7 +29,7 @@
  "isFree": true,
  "feeAmountIdr": null,
  "fundingType": null,
- "benefitsMd": null,
+ "benefitsMd": "- Menjadi ruang pengembangan talenta mahasiswa di bidang teknologi pesawat udara tanpa awak (UAV).\n- Mengembangkan kompetensi, kreativitas, kemampuan rekayasa, dan semangat kolaborasi.\n- Mengembangkan kemampuan berpikir kritis, memecahkan masalah, bekerja dalam tim, mengambil keputusan, serta beradaptasi.\n- Membuka ruang bagi mahasiswa untuk menerapkan pengetahuan dan teknologi serta mengembangkan solusi bermanfaat bagi masyarakat.",
  "requirementsMd": "- Mahasiswa aktif PT Kemdiktisaintek yang terdaftar pada PDDIKTI\n- Tim per divisi dengan dosen pembimbing\n- Proposal teknis dan video kemajuan wahana\n- Lolos seleksi tahap 1 serta Penilaian Kemajuan dan Wilayah\n- Wahana memenuhi regulasi teknis dan keselamatan panitia",
  "eligibility": null,
  "registrationUrl": "https://kompetisicerdas.kemdiktisaintek.go.id/",
@@ -38,11 +38,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "unknown",
  "linkCheckedAt": "2026-12-04T15:18:15.242Z",
- "createdAt": "2026-12-03T23:34:31.816Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.914Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/kontes-robot-terbang-indonesia.json"
 }

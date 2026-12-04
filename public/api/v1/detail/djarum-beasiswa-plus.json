@@ -1,5 +1,5 @@
 {
- "id": "373445e2-125d-4062-8682-71f3aa09a4db",
+ "id": "0fea4724-dc3e-4885-9085-c9008b3a7911",
  "slug": "djarum-beasiswa-plus",
  "type": "beasiswa",
  "title": "Djarum Beasiswa Plus",
@@ -36,11 +36,11 @@
  "language": "id",
  "status": "published",
  "featured": true,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:17:03.698Z",
- "createdAt": "2026-12-03T23:34:31.548Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.629Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/djarum-beasiswa-plus.json"
 }

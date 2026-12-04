@@ -1,5 +1,5 @@
 {
- "id": "4e7a56f0-cc6e-454c-adb2-4124794d545f",
+ "id": "369f5e4a-e2a7-4b59-92c9-d92c6d73022f",
  "slug": "global-korea-scholarship",
  "type": "beasiswa",
  "title": "Global Korea Scholarship (GKS)",
@@ -38,11 +38,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:17:28.899Z",
- "createdAt": "2026-12-03T23:34:31.694Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.773Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/global-korea-scholarship.json"
 }

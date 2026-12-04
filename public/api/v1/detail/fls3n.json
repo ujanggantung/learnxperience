@@ -1,5 +1,5 @@
 {
- "id": "72012d60-972b-47f0-9580-1a053b6d7ff2",
+ "id": "0e29ba28-68a0-4d89-aabc-a3628722c569",
  "slug": "fls3n",
  "type": "lomba",
  "title": "Festival Lomba Seni dan Sastra Siswa Nasional (FLS3N)",
@@ -32,8 +32,8 @@
  "isFree": true,
  "feeAmountIdr": 0,
  "fundingType": null,
- "benefitsMd": null,
- "requirementsMd": null,
+ "benefitsMd": "- Penghargaan tingkat nasional: Juara 1 medali emas, e-sertifikat, dan uang pembinaan; Juara 2 medali perak, e-sertifikat, dan uang pembinaan; Juara 3 medali perunggu, e-sertifikat, dan uang pembinaan.\n- Juara Harapan 1, 2, 3: e-sertifikat dan uang pembinaan.\n- Finalis nasional non-juara memperoleh e-sertifikat partisipasi FLS3N dari Puspresnas.\n- Penghargaan tingkat Kabupaten/Kota dan Provinsi sesuai kebijakan daerah masing-masing.",
+ "requirementsMd": "- Murid WNI (termasuk Sekolah Indonesia Luar Negeri) berstatus murid aktif jenjang SD/MI/Sederajat kelas 3, 4, dan 5 saat pendaftaran.\n- Berasal dari satuan pendidikan terakreditasi (atau sekolah luar negeri yang diakui Kementerian).\n- Memiliki NISN dan NIK valid serta tersinkronisasi pada Dapodik dan PD Data.\n- Setiap sekolah maksimal 2 orang peserta/tim pada cabang lomba yang sama.\n- Belum pernah menjadi Juara 1 FLS3N tingkat nasional pada cabang lomba dan jenjang yang sama di tahun-tahun sebelumnya.\n- Wajib membuat Surat Pernyataan Keaslian Karya dan Surat Keterangan Kebenaran Dokumen bermeterai Rp10.000.",
  "eligibility": null,
  "registrationUrl": "https://daftar-bpti.kemendikdasmen.go.id/",
  "sourceUrl": "https://pusatprestasinasional.kemendikdasmen.go.id/event/seni-budaya/sd/festival-lomba-seni-dan-sastra-siswa-nasional-fls3n-jenjang-pendidikan-dasar-sdmisederajat-2026-2026-sd",
@@ -41,11 +41,11 @@
  "language": "id",
  "status": "published",
  "featured": true,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:17:57.264Z",
- "createdAt": "2026-12-03T23:34:31.754Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.842Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/fls3n.json"
 }

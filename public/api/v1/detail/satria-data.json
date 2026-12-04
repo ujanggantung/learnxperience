@@ -1,5 +1,5 @@
 {
- "id": "96ba5070-32c3-49f4-b2d5-87bd4c18003b",
+ "id": "addf41a7-7a94-4ecb-8961-19d0495dd275",
  "slug": "satria-data",
  "type": "lomba",
  "title": "Satria Data (Statistika Ria dan Festival Sains Data)",
@@ -30,8 +30,8 @@
  "isFree": true,
  "feeAmountIdr": null,
  "fundingType": null,
- "benefitsMd": null,
- "requirementsMd": "- Mahasiswa aktif program sarjana (S1) atau diploma (D3/D4) di perguruan tinggi Kemdiktisaintek\n- Terdaftar dan berstatus aktif pada PDDIKTI\n- Surat pengantar resmi dari pimpinan perguruan tinggi bidang kemahasiswaan\n- NSC bersifat individu; SEC, SIC, dan BDC berupa tim tiga orang\n- Kuota peserta per perguruan tinggi mengikuti ketentuan panduan",
+ "benefitsMd": "- Kegiatan mencakup pengembangan wawasan, pengayaan keterampilan, serta peningkatan softskill.\n- Program credit earning dapat disetarakan dengan SKS mata kuliah dan diakui perguruan tinggi asal.\n- Kompetisi mengukur kemampuan bidang Statistika, Sains Data, penerapannya, serta softskill seperti komunikasi, visualisasi, kerjasama, dan kreativitas.\n- Meningkatkan pengetahuan dan keahlian sebagai statistisi dan data scientist agar siap memasuki dunia kerja.\n- Menghadirkan kegiatan pengembangan wawasan melalui seminar nasional.",
+ "requirementsMd": "- Mahasiswa Program Sarjana (S1) atau Diploma (D3/D4) dari perguruan tinggi di lingkungan Kemdiktisaintek.\n- Berstatus mahasiswa aktif dengan KTM berlaku atau surat keterangan mahasiswa aktif dan surat pengantar resmi perguruan tinggi.\n- Terdaftar dan berstatus aktif pada PDDikti.\n- Kategori NSC diikuti perorangan; kategori SEC, SIC, dan BDC diikuti tim tiga orang dengan satu ketua dan dua anggota.\n- Setiap peserta boleh mengikuti maksimum dua kategori lomba yang berbeda.\n- Setiap perguruan tinggi boleh mengirim maksimal 20 perwakilan atau tim untuk masing-masing kategori lomba.",
  "eligibility": null,
  "registrationUrl": "https://kompetisicerdas.kemdiktisaintek.go.id/",
  "sourceUrl": "https://lldikti16.kemdiktisaintek.go.id/wp-content/uploads/2026/05/Panduan-SATRIA-DATA-2026.pdf",
@@ -39,11 +39,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:18:14.427Z",
- "createdAt": "2026-12-03T23:34:31.808Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.905Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/satria-data.json"
 }

@@ -1,5 +1,5 @@
 {
- "id": "0a5a6eae-6285-4aca-90fb-c34010854448",
+ "id": "377f0452-ce21-426e-ad37-f5576c7ca16e",
  "slug": "amc",
  "type": "lomba",
  "title": "Australian Mathematics Competition (AMC)",
@@ -29,8 +29,8 @@
  "isFree": false,
  "feeAmountIdr": null,
  "fundingType": null,
- "benefitsMd": null,
- "requirementsMd": null,
+ "benefitsMd": "- Semua peserta menerima penghargaan sesuai kriteria: Participation, Proficiency, Credit, Distinction, High Distinction, dan Prize.\n- Pemenang Prize mendapatkan lapel pin dan voucher untuk online shop AMT (umumnya tidak lebih dari 1 dari 300 siswa per region dan year group).\n- Penghargaan Best in School, Cheryl Praeger Medal, AMC Medals, dan Peter O'Halloran Award (skor sempurna) tersedia sesuai kriteria.\n- Kompetisi berisi soal unik yang dirancang tiap tahun untuk melatih problem-solving skills.",
+ "requirementsMd": "- Terbuka bagi school students dalam divisi Middle Primary (Years 3-4), Upper Primary (Years 5-6), Junior (Years 7-8), Intermediate (Years 9-10), dan Senior (Years 11-12).\n- Format 30 soal (25 multiple-choice, 5 integer); pengerjaan 60 menit untuk primary dan 75 menit untuk secondary divisions.\n- Pendaftaran dilakukan melalui admin portal AMT (registrasi oleh pihak sekolah/teacher).\n- Biaya partisipasi AUD $9,70 per siswa (online/self-print) atau AUD $10,20 per siswa (printed paper), tersedia bundle discounts.",
  "eligibility": null,
  "registrationUrl": "https://amt.edu.au/amc",
  "sourceUrl": "https://amt.edu.au/amc",
@@ -38,11 +38,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:18:09.458Z",
- "createdAt": "2026-12-03T23:34:31.776Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.870Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/amc.json"
 }

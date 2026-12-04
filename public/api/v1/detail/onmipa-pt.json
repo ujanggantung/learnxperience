@@ -1,5 +1,5 @@
 {
- "id": "89e2ce97-67f8-4a23-9f1f-0a080d7b88a0",
+ "id": "07c641bd-56c6-432e-a5da-a71c5612de35",
  "slug": "onmipa-pt",
  "type": "lomba",
  "title": "ON MIPA-PT (Olimpiade Nasional Matematika dan IPA Perguruan Tinggi)",
@@ -31,8 +31,8 @@
  "isFree": true,
  "feeAmountIdr": null,
  "fundingType": null,
- "benefitsMd": null,
- "requirementsMd": "- Mahasiswa aktif S1/D4, maksimal semester 8 saat pendaftaran, terdaftar PDDIKTI\n- Berasal dari bidang ilmu MIPA atau bidang yang relevan\n- Mendapat persetujuan pimpinan perguruan tinggi\n- Maksimal lima peserta per bidang per perguruan tinggi pada seleksi wilayah\n- Belum pernah meraih medali emas ON MIPA-PT pada bidang yang sama",
+ "benefitsMd": "- Meningkatkan minat, kemampuan akademis, serta keluasan wawasan mahasiswa dalam bidang MIPA.\n- Meningkatkan motivasi belajar mahasiswa di bidang MIPA.\n- Mengapresiasi mahasiswa yang berprestasi di bidang MIPA.\n- Peserta terbaik per bidang mendapat medali emas, perak, perunggu, honorable mention, atau affirmation honorable mention.\n- Peserta seleksi Tingkat Nasional mendapat sertifikat.",
+ "requirementsMd": "- Berasal dari perguruan tinggi di lingkungan Kemdiktisaintek dan terdaftar pada PDDikti.\n- Berstatus mahasiswa S1/D4 aktif dengan Kartu Tanda Mahasiswa yang masih berlaku.\n- Mendapat persetujuan dari pimpinan perguruan tinggi.\n- Terdaftar sebagai mahasiswa aktif maksimal semester 8 saat pendaftaran.\n- Berasal dari bidang Ilmu MIPA atau yang relevan.\n- Belum pernah mendapatkan medali emas ONMIPA-PT pada bidang yang sama; untuk matematika, belum pernah medali emas International Mathematics Competition.\n- Peserta seleksi wilayah adalah peserta terbaik seleksi tingkat perguruan tinggi dengan rekomendasi pimpinan perguruan tinggi.",
  "eligibility": null,
  "registrationUrl": "https://kompetisicerdas.kemdiktisaintek.go.id/",
  "sourceUrl": "https://kompetisicerdas.kemdiktisaintek.go.id/wp-content/uploads/2026/03/Panduan-ONMIPA-2026-FINAL.pdf",
@@ -40,11 +40,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:18:16.282Z",
- "createdAt": "2026-12-03T23:34:31.826Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.927Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/onmipa-pt.json"
 }

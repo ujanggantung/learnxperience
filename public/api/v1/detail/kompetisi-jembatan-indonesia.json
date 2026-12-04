@@ -1,5 +1,5 @@
 {
- "id": "216741b1-14c7-4816-9b77-80831eaa6324",
+ "id": "4341380c-e38c-41a2-a6bd-de5bc9a59199",
  "slug": "kompetisi-jembatan-indonesia",
  "type": "lomba",
  "title": "Kompetisi Jembatan Indonesia (KJI)",
@@ -29,8 +29,8 @@
  "isFree": true,
  "feeAmountIdr": null,
  "fundingType": null,
- "benefitsMd": null,
- "requirementsMd": "- Mahasiswa aktif S1, D4, atau D3 di PT Kemdiktisaintek, terdaftar PDDIKTI\n- Berasal dari program studi teknik sipil atau bidang terkait\n- Tim jembatan rangka baja maksimal 4 orang dan pelengkung maksimal 3 orang, termasuk dosen pembimbing\n- Proposal teknis dengan surat pengantar pimpinan perguruan tinggi\n- Finalis membangun model di arena lomba dengan material dalam negeri",
+ "benefitsMd": "- Mendukung pengembangan prestasi mahasiswa dan implementasi program Kampus Berdampak.\n- Mendorong dan menumbuhkembangkan kreativitas serta talenta mahasiswa dalam bidang perencanaan, perancangan, pelaksanaan konstruksi, dan aspek perawatan jembatan.",
+ "requirementsMd": "- Mahasiswa aktif S1, D4, atau D3 di PT Kemdiktisaintek, terdaftar PDDIKTI\n- Berasal dari program studi teknik sipil atau bidang terkait\n- Tim jembatan rangka baja maksimal 4 orang dan pelengkung maksimal 3 orang, termasuk dosen pembimbing\n- Proposal teknis dengan surat pengantar pimpinan perguruan tinggi\n- Proposal diusulkan melalui operator kemahasiswaan perguruan tinggi di bawah naungan Kemdiktisaintek\n- Finalis membangun model di arena lomba dengan material dalam negeri",
  "eligibility": null,
  "registrationUrl": "https://kjikbgi.kemdiktisaintek.go.id/",
  "sourceUrl": "https://dikti.kemdiktisaintek.go.id/publikasi/pengumuman/kompetisi-jembatan-indonesia-kji-tahun-2026",
@@ -38,11 +38,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:18:16.104Z",
- "createdAt": "2026-12-03T23:34:31.823Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.923Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/kompetisi-jembatan-indonesia.json"
 }

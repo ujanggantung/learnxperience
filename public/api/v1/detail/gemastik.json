@@ -1,5 +1,5 @@
 {
- "id": "a068d0a6-48a7-4efd-9e75-f89169336198",
+ "id": "71bfea01-0f01-48e5-88ab-c8125b801fab",
  "slug": "gemastik",
  "type": "lomba",
  "title": "GEMASTIK (Pagelaran Mahasiswa Nasional Bidang TIK)",
@@ -40,11 +40,11 @@
  "language": "id",
  "status": "published",
  "featured": true,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:18:14.900Z",
- "createdAt": "2026-12-03T23:34:31.811Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.908Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/gemastik.json"
 }

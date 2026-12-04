@@ -1,5 +1,5 @@
 {
- "id": "a3d6c434-4c8c-41d2-ac1d-8987455316c8",
+ "id": "9b8a573e-2322-421f-970a-1664bca4d8ed",
  "slug": "beasiswa-prestasi-telkom-university",
  "type": "beasiswa",
  "title": "Jalur Beasiswa Prestasi Telkom University",
@@ -37,11 +37,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:17:20.476Z",
- "createdAt": "2026-12-03T23:34:31.641Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.728Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/beasiswa-prestasi-telkom-university.json"
 }

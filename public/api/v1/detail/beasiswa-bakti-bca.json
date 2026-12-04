@@ -1,5 +1,5 @@
 {
- "id": "85db1bca-1036-4f8d-8c67-7964ec42cf85",
+ "id": "c0ec71af-0fde-4f75-bd22-916a29959cc7",
  "slug": "beasiswa-bakti-bca",
  "type": "beasiswa",
  "title": "Beasiswa Bakti BCA",
@@ -36,11 +36,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:17:09.200Z",
- "createdAt": "2026-12-03T23:34:31.584Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.667Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/beasiswa-bakti-bca.json"
 }

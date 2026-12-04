@@ -1,5 +1,5 @@
 {
- "id": "393545e5-2f83-4ba3-bafe-58dc8909513c",
+ "id": "6d9e1f79-d61e-4a9c-a00b-39596c2ca302",
  "slug": "beasiswa-unggulan-keagamaan-magister-doktor",
  "type": "beasiswa",
  "title": "Beasiswa Unggulan Keagamaan Magister dan Doktor",
@@ -37,11 +37,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:17:18.453Z",
- "createdAt": "2026-12-03T23:34:31.631Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.711Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/beasiswa-unggulan-keagamaan-magister-doktor.json"
 }

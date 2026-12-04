@@ -1,5 +1,5 @@
 {
- "id": "3fa61d38-f505-4c3c-841d-254039c899cd",
+ "id": "dc6d2e28-c5d7-4d0d-af2f-b6566c47b0cf",
  "slug": "bebras",
  "type": "lomba",
  "title": "Tantangan Bebras Indonesia (Bebras Challenge)",
@@ -30,8 +30,8 @@
  "isFree": true,
  "feeAmountIdr": 0,
  "fundingType": null,
- "benefitsMd": null,
- "requirementsMd": null,
+ "benefitsMd": "- National Board Organization (NBO) Bebras memberikan sertifikat kepada semua peserta.\n- Ada 2 jenis sertifikat: sertifikat dengan nilai tantangan (nilai >= 50) dan sertifikat tanda keikutsertaan (nilai < 50), dikirim sebagai e-certificate.\n- Bebras Biro dapat memberikan penghargaan kepada peserta dengan kriteria yang ditetapkan.\n- Peserta mendapat 3 kali kesempatan Coba-Akun/latihan sebelum tantangan, dan terdapat situs latihan bebas di latihan.bebras.or.id.\n- Pendaftaran tidak dikenakan biaya.",
+ "requirementsMd": "- Pendaftaran dilakukan lewat sekolah yang menginduk pada Biro Bebras; Panitia Pusat tidak menerima pendaftaran individual maupun pendaftaran sekolah langsung.\n- Peserta dapat berasal dari homeschooling melalui Biro Bebras yang bersedia menerimanya.\n- Sekolah mengisi daftar siswa dalam template file (excel), kirim ke Biro; Biro mengunggah ke situs registrasi paling lambat 8 November 2026 pukul 23:59.\n- Setiap peserta hanya boleh mendaftar pada satu Biro, memilih satu kategori (SiKecil SD kelas s.d. 3, Siaga kelas 4-6, Penggalang SMP, Penegak SMA/SMK) dan satu bahasa (Indonesia atau Inggris).\n- Tantangan hanya 1 kali kesempatan (attempt) sesuai jadwal/sesi yang ditentukan; peserta harus menyetujui Pakta Integritas sebelum mengerjakan.",
  "eligibility": null,
  "registrationUrl": "https://bebras.or.id/v4/kegiatan/2026",
  "sourceUrl": "https://bebras.or.id/v4/kegiatan/2026",
@@ -39,11 +39,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:17:04.646Z",
- "createdAt": "2026-12-03T23:34:31.787Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.881Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/bebras.json"
 }

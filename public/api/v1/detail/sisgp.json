@@ -1,5 +1,5 @@
 {
- "id": "7cdd9f93-5bab-4b97-97bc-53a3a2766c02",
+ "id": "28c919f8-9e35-4a46-849b-50bd19effd6d",
  "slug": "sisgp",
  "type": "beasiswa",
  "title": "SISGP — SI Scholarship for Global Professionals (Swedia)",
@@ -37,11 +37,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:17:51.282Z",
- "createdAt": "2026-12-03T23:34:31.721Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.808Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/sisgp.json"
 }

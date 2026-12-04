@@ -1,5 +1,5 @@
 {
- "id": "bec19a18-f554-403f-8db8-a9bc12175742",
+ "id": "b2fa01d6-17ea-4394-b13b-d2e5b1ef6ffd",
  "slug": "o2sn",
  "type": "lomba",
  "title": "Olimpiade Olahraga Siswa Nasional (O2SN)",
@@ -30,8 +30,8 @@
  "isFree": true,
  "feeAmountIdr": 0,
  "fundingType": null,
- "benefitsMd": null,
- "requirementsMd": null,
+ "benefitsMd": "- Penghargaan tingkat nasional dari PUSPRESNAS berupa sertifikat, medali, dan uang pembinaan.\n- Juara I/II/III tiap nomor cabang (Atletik, Renang, Bulu Tangkis, Pencak Silat, Panjat Tebing): medali emas/perak/perunggu, piagam penghargaan, dan uang pembinaan; Peringkat IV s.d. VIII besar: piagam penghargaan (honorable mention).\n- Ada Juara Fair Play (piala fair play) dan Juara Umum (piala bergilir dan piagam juara umum).\n- Puspresnas menanggung biaya transportasi pergi pulang (PP), akomodasi dan konsumsi bagi peserta putra, putri dan ketua kontingen selama pelaksanaan O2SN-SMA/SMK tingkat nasional.",
+ "requirementsMd": "- Berkewarganegaraan Indonesia (WNI) dan terdaftar sebagai murid SMA/MA/SMK/MAK Negeri/Swasta atau sederajat.\n- Juara terbaik pada tingkat perlombaan yang diikuti, dibuktikan hasil seleksi dan SK dari pejabat yang berwenang.\n- Pada saat pendaftaran terdaftar di kelas 10 atau 11 tahun pelajaran 2025/2026 dan dilahirkan 1 Januari 2008 atau sesudahnya.\n- Memiliki NISN dan terdaftar pada Pusat Data VervalPD; bukan peraih juara 1-3 O2SN-SMA/SMK nasional tahun sebelumnya; bukan peraih juara 1-3 Popnas/Pospenas 2025 atau Kejurnas/kejuaraan internasional sesuai ketentuan; bukan binaan PPLP/SLOMPN/CYATC/PPLPD/PPOP/DIKLAT/SKO.\n- Berkelakuan baik (surat keterangan kepala sekolah), hanya mengikuti satu cabang olahraga, terdaftar BPJS Ketenagakerjaan, sehat jasmani (surat dokter maksimal 7 hari sebelum pelaksanaan), wajib mendaftar daring mulai tingkat kecamatan.",
  "eligibility": null,
  "registrationUrl": "https://daftar-bpti.kemendikdasmen.go.id/",
  "sourceUrl": "https://pusatprestasinasional.kemendikdasmen.go.id/event/olahraga/sma/olimpiade-olahraga-siswa-nasional-o2sn-jenjang-pendidikan-menengah-smamasmkmaksederajat-2026-2026-sma",
@@ -39,11 +39,11 @@
  "language": "id",
  "status": "published",
  "featured": false,
- "verifiedAt": "2026-12-03T23:34:30.866Z",
+ "verifiedAt": "2026-12-04T19:03:00.780Z",
  "staleAfterDays": 30,
  "linkStatus": "ok",
  "linkCheckedAt": "2026-12-04T15:17:57.166Z",
- "createdAt": "2026-12-03T23:34:31.751Z",
- "updatedAt": "2026-12-03T23:34:30.866Z",
+ "createdAt": "2026-12-04T19:03:01.839Z",
+ "updatedAt": "2026-12-04T19:03:00.780Z",
  "api_url": "https://ujanggantung.github.io/learnxperience/api/v1/detail/o2sn.json"
 }
