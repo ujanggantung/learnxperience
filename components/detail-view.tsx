@@ -156,6 +156,18 @@ export function DetailView({
                 Laporkan info usang
               </Link>
             </div>
+            {opp.linkStatus === "ok" && (
+              <p className="mt-2.5 text-xs text-muted">
+                Tautan sumber terakhir diperiksa otomatis: <span className="font-semibold text-emerald-600">aktif</span>.
+              </p>
+            )}
+            {opp.linkStatus === "broken" && (
+              <p className="mt-2.5 rounded-lg bg-amber-50 px-3 py-2 text-xs leading-relaxed text-amber-800">
+                Tautan sumber terakhir diperiksa otomatis dan tidak bisa dibuka. Kalau halaman resmi pindah alamat,
+                tolong{" "}
+                <Link href={`/laporkan?opp=${opp.slug}`} className="font-semibold underline">laporkan di sini</Link>.
+              </p>
+            )}
           </section>
         </div>
 

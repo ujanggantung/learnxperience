@@ -1,4 +1,5 @@
 import "dotenv/config";
+import fs from "node:fs";
 import { eq, isNotNull } from "drizzle-orm";
 import { db, opportunities } from "../lib/db";
 
@@ -66,6 +67,7 @@ async function main() {
 
   console.log(`Checking ${rows.length} items...\n`);
   const broken: string[] = [];
+  const statusMap: Record<string, { status: CheckResult; checkedAt: string }> = {};
 
   for (const row of rows) {
     const target = row.sourceUrl || row.registrationUrl;
@@ -79,10 +81,16 @@ async function main() {
       .where(eq(opportunities.id, row.id));
 
     const icon = res.status === "ok" ? "OK " : res.status === "broken" ? "BAD" : "?? ";
+    statusMap[row.slug] = { status: res.status, checkedAt: new Date().toISOString() };
     console.log(`${icon} ${row.slug} ${res.code ?? res.note ?? ""}`);
   }
 
   console.log(`\nDone. ${broken.length} broken link(s).`);
+
+  // Simpan hasil ke file persisten supaya `db:reset` tidak menghapusnya.
+  fs.writeFileSync("lib/seed/link-status.json", JSON.stringify(statusMap, null, 1));
+  console.log("link-status.json ditulis.");
+
   if (broken.length) {
     console.log(broken.join("\n"));
     process.exit(1);

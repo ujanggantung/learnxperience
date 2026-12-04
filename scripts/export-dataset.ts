@@ -68,6 +68,24 @@ async function main() {
   const db = drizzle(client, { schema });
 
   const rows = await db.select().from(schema.opportunities);
+
+  // Gabungkan hasil cek tautan terakhir (persisten, selamat dari db:reset).
+  const linkStatusPath = path.join("lib", "seed", "link-status.json");
+  let linkStatus: Record<string, { status: "ok" | "broken" | "unknown"; checkedAt: string }> = {};
+  if (fs.existsSync(linkStatusPath)) {
+    try {
+      linkStatus = JSON.parse(fs.readFileSync(linkStatusPath, "utf8"));
+    } catch {
+      linkStatus = {};
+    }
+  }
+  for (const r of rows) {
+    const saved = linkStatus[r.slug];
+    if (saved) {
+      r.linkStatus = saved.status;
+      r.linkCheckedAt = new Date(saved.checkedAt);
+    }
+  }
   const published = rows
     .filter((r) => r.status === "published")
     .sort((a, b) => {
