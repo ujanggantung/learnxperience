@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { allCards, allTopics, filterCards } from "@/lib/cards";
 import { OpportunityCard } from "@/components/opportunity-card";
@@ -11,11 +11,17 @@ const SUGGESTIONS = ["beasiswa s2", "olimpiade matematika", "lomba desain", "hac
 export default function CariPage() {
   const [q, setQ] = useState("");
   const [input, setInput] = useState("");
+  const inputRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
-    const fromUrl = new URLSearchParams(window.location.search).get("q") ?? "";
+    const params = new URLSearchParams(window.location.search);
+    const fromUrl = params.get("q") ?? "";
     setQ(fromUrl);
     setInput(fromUrl);
+    // ?focus=1 dari shortcut ⌘K — langsung taruh kursor di kolom cari.
+    if (params.get("focus") === "1") {
+      requestAnimationFrame(() => inputRef.current?.focus());
+    }
   }, []);
 
   const results = useMemo(
@@ -39,6 +45,7 @@ export default function CariPage() {
       <form onSubmit={submit} className="mt-5 flex items-center gap-2 rounded-2xl border bg-[var(--surface)] p-2">
         <IconSearch className="ml-2 h-5 w-5 shrink-0 text-muted" />
         <input
+          ref={inputRef}
           type="search"
           value={input}
           onChange={(e) => setInput(e.target.value)}

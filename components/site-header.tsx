@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { site } from "@/lib/site";
 import { IconBookmark, IconSearch } from "@/components/icons";
+import { CmdKHandler } from "@/components/cmdk";
 
 const nav = [
   { href: "/lomba", label: "Lomba" },
@@ -12,6 +13,7 @@ const nav = [
 export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b bg-[var(--background)]/85 backdrop-blur-md">
+      <CmdKHandler />
       <div className="container-xl flex h-16 items-center gap-3">
         <Link href="/" className="focus-ring flex shrink-0 items-center gap-2 rounded-lg" aria-label={`${site.name} — beranda`}>
           <span className="grid h-9 w-9 place-items-center rounded-xl bg-gradient-to-br from-brand-500 to-brand-700 text-sm font-extrabold text-white shadow-sm">
