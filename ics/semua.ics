@@ -1,0 +1,441 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Learn Xperience//Lomba & Beasiswa//ID
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Learn Xperience — Semua deadline
+X-WR-TIMEZONE:Asia/Jakarta
+BEGIN:VEVENT
+UID:djarum-beasiswa-plus@learnxperience
+DTSTAMP:20261204T190617Z
+DTSTART;VALUE=DATE:20260610
+DTEND;VALUE=DATE:20260611
+SUMMARY:[Beasiswa] Djarum Beasiswa Plus
+DESCRIPTION:Beasiswa satu tahun plus pelatihan soft skill bagi mahasiswa 
+ semester IV S1/D4 di perguruan tinggi mitra Djarum Foundation.\n\nSumber
+ : https://djarumbeasiswaplus.org/our-program/regulation-djarum-beasiswa-
+ plus\nInfo: https://ujanggantung.github.io/learnxperience/beasiswa/djaru
+ m-beasiswa-plus
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/djarum-beasisw
+ a-plus
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:beasiswa-prestasi-telkom-university@learnxperience
+DTSTAMP:20261204T190617Z
+DTSTART;VALUE=DATE:20260612
+DTEND;VALUE=DATE:20260613
+SUMMARY:[Beasiswa] Jalur Beasiswa Prestasi Telkom University
+DESCRIPTION:Jalur masuk Telkom University dengan bebas biaya pendidikan s
+ ampai lulus atau potongan biaya tahun pertama bagi siswa berprestasi.\n\
+ nSumber: https://smb.telkomuniversity.ac.id/jalur-seleksi/jalur-beasiswa
+ -prestasi\nInfo: https://ujanggantung.github.io/learnxperience/beasiswa/
+ beasiswa-prestasi-telkom-university
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/beasiswa-prest
+ asi-telkom-university
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:beasiswa-sdm-sawit@learnxperience
+DTSTAMP:20261204T190617Z
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260621
+SUMMARY:[Beasiswa] Beasiswa SDM Perkebunan Kelapa Sawit (BPDP)
+DESCRIPTION:Beasiswa pendidikan tinggi dari BPDP Kementerian Keuangan bag
+ i putra daerah\, pekebun\, dan keluarga pekerja sawit usia maksimal 23 t
+ ahun.\n\nSumber: https://ditjenbun.pertanian.go.id/pembukaan-pendaftaran
+ -seleksi-beasiswa-pengembangan-sumber-daya-manusia-perkebunan-sdmp-kelap
+ a-sawit-tahun-2026\nInfo: https://ujanggantung.github.io/learnxperience/
+ beasiswa/beasiswa-sdm-sawit
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/beasiswa-sdm-s
+ awit
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bpddi-beasiswa-program-doktor-dosen@learnxperience
+DTSTAMP:20261204T190617Z
+DTSTART;VALUE=DATE:20260709
+DTEND;VALUE=DATE:20260710
+SUMMARY:[Beasiswa] Beasiswa Program Doktor untuk Dosen Indonesia (BPDDI)
+DESCRIPTION:Beasiswa studi doktor di perguruan tinggi dalam negeri bagi d
+ osen\, dengan pendaftaran daring lewat portal beasiswa Kemdiktisaintek.\
+ n\nSumber: https://beasiswa.kemdiktisaintek.go.id/\nInfo: https://ujangg
+ antung.github.io/learnxperience/beasiswa/bpddi-beasiswa-program-doktor-d
+ osen
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/bpddi-beasiswa
+ -program-doktor-dosen
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lpdp-dalam-negeri@learnxperience
+DTSTAMP:20261204T190617Z
+DTSTART;VALUE=DATE:20260731
+DTEND;VALUE=DATE:20260801
+SUMMARY:[Beasiswa] Beasiswa LPDP Dalam Negeri
+DESCRIPTION:Beasiswa magister dan doktor di perguruan tinggi dalam negeri
+  dengan pembiayaan penuh dari LPDP Kementerian Keuangan.\n\nSumber: http
+ s://lpdp.kemenkeu.go.id/beasiswa/kebijakan-umum/\nInfo: https://ujanggan
+ tung.github.io/learnxperience/beasiswa/lpdp-dalam-negeri
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/lpdp-dalam-neg
+ eri
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bright-scholarship-ybm-brilian@learnxperience
+DTSTAMP:20261204T190617Z
+DTSTART;VALUE=DATE:20260731
+DTEND;VALUE=DATE:20260801
+SUMMARY:[Beasiswa] Bright Scholarship YBM BRILiaN
+DESCRIPTION:Beasiswa fully funded untuk mahasiswa baru S1/D4 di PTN mitra
+  BRI: UKT penuh\, uang saku\, asrama\, dan pembinaan karakter.\n\nSumber
+ : https://ybmbrilian.id/ybm-brilian-resmi-buka-pendaftaran-bright-schola
+ rship-2026-untuk-mahasiswa-s1-d4-kuliah-fully-funded-plus-pembinaan\nInf
+ o: https://ujanggantung.github.io/learnxperience/beasiswa/bright-scholar
+ ship-ybm-brilian
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/bright-scholar
+ ship-ybm-brilian
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bpi-gtk-guru-calon-guru@learnxperience
+DTSTAMP:20261204T190617Z
+DTSTART;VALUE=DATE:20260817
+DTEND;VALUE=DATE:20260818
+SUMMARY:[Beasiswa] BPI GTK untuk Guru dan Calon Guru
+DESCRIPTION:Beasiswa pemenuhan kualifikasi D4/S1 bagi guru yang sudah men
+ gajar dan calon guru di LPTK terakreditasi minimal B.\n\nSumber: https:/
+ /puslapdik.kemendikdasmen.go.id/bpi-gtk-beasiswa-untuk-tingkatkan-kompet
+ ensi-guru-dan-calon-guru/\nInfo: https://ujanggantung.github.io/learnxpe
+ rience/beasiswa/bpi-gtk-guru-calon-guru
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/bpi-gtk-guru-c
+ alon-guru
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:beasiswa-unggulan@learnxperience
+DTSTAMP:20261204T190617Z
+DTSTART;VALUE=DATE:20260824
+DTEND;VALUE=DATE:20260825
+SUMMARY:[Beasiswa] Beasiswa Unggulan Kemendikdasmen
+DESCRIPTION:Beasiswa biaya pendidikan untuk masyarakat berprestasi dan pe
+ nyandang disabilitas jenjang D4/S1\, S2\, dan S3 di perguruan tinggi ter
+ akreditasi.\n\nSumber: https://beasiswaunggulan.kemendikdasmen.go.id/faq
+ /\nInfo: https://ujanggantung.github.io/learnxperience/beasiswa/beasiswa
+ -unggulan
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/beasiswa-unggu
+ lan
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:teladan-tanoto-foundation@learnxperience
+DTSTAMP:20261204T190617Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:[Beasiswa] Beasiswa TELADAN Tanoto Foundation
+DESCRIPTION:Beasiswa penuh plus tunjangan hidup dan pembinaan kepemimpina
+ n 3\,5 tahun bagi mahasiswa semester satu di 10 kampus mitra.\n\nSumber:
+  https://www.tanotofoundation.org/wp-content/uploads/2026/06/TELADAN-FAQ
+ .pdf\nInfo: https://ujanggantung.github.io/learnxperience/beasiswa/telad
+ an-tanoto-foundation
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/teladan-tanoto
+ -foundation
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:beasiswa-cendekia-baznas@learnxperience
+DTSTAMP:20261204T190617Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:[Beasiswa] Beasiswa Cendekia BAZNAS
+DESCRIPTION:Bantuan biaya kuliah dan pembinaan bagi mahasiswa D4/S1 dari 
+ keluarga prasejahtera di 246 perguruan tinggi mitra BAZNAS.\n\nSumber: h
+ ttps://baznas.go.id/news-show/BAZNAS_RI_Bersama_Kemendiktisaintek_Resmi_
+ Buka_Beasiswa_Cendekia_2026_di_246_Perguruan_Tinggi/4303\nInfo: https://
+ ujanggantung.github.io/learnxperience/beasiswa/beasiswa-cendekia-baznas
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/beasiswa-cende
+ kia-baznas
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:beasiswa-bakti-bca@learnxperience
+DTSTAMP:20261204T190617Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:[Beasiswa] Beasiswa Bakti BCA
+DESCRIPTION:Uang saku Rp500 ribu per bulan plus subsidi UKT minimal Rp2 j
+ uta per semester untuk mahasiswa semester 3 di PTN dan PTS mitra.\n\nSum
+ ber: https://pustaka.bca.co.id/tentang-bca/CSR/bakti-bca/beasiswa-bakti-
+ bca/20260730-faq-beasiswa-bakti-bca.pdf\nInfo: https://ujanggantung.gith
+ ub.io/learnxperience/beasiswa/beasiswa-bakti-bca
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/beasiswa-bakti
+ -bca
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:beasiswa-ppbp-ppti-bca@learnxperience
+DTSTAMP:20261204T190617Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:[Beasiswa] Beasiswa PPBP dan PPTI BCA
+DESCRIPTION:Pendidikan 2\,5 tahun gratis di BCA Learning Institute untuk 
+ lulusan SMA/SMK yang ingin berkarier di perbankan atau teknologi informa
+ si.\n\nSumber: https://www.bca.co.id/id/tentang-bca/media-riset/pressroo
+ m/siaran-pers/2026/06/09/08/56/beasiswa-ppbp-dan-ppti-bca-tahun-ajaran-2
+ 027-telah-dibuka-hingga-oktober\nInfo: https://ujanggantung.github.io/le
+ arnxperience/beasiswa/beasiswa-ppbp-ppti-bca
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/beasiswa-ppbp-
+ ppti-bca
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:beasiswa-pendidikan-indonesia-doktor@learnxperience
+DTSTAMP:20261204T190617Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:[Beasiswa] BPI Program Doktor Penyelesaian Studi
+DESCRIPTION:Bantuan pembiayaan lumsum bagi dosen yang sedang menuntaskan 
+ studi doktor di perguruan tinggi dalam atau luar negeri.\n\nSumber: http
+ s://beasiswa.kemdiktisaintek.go.id/informasi/\nInfo: https://ujanggantun
+ g.github.io/learnxperience/beasiswa/beasiswa-pendidikan-indonesia-doktor
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/beasiswa-pendi
+ dikan-indonesia-doktor
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:beasiswa-riset-baznas@learnxperience
+DTSTAMP:20261204T190617Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:[Beasiswa] Beasiswa Riset BAZNAS
+DESCRIPTION:Dana riset Rp4–10 juta untuk mahasiswa D4/S1\, S2\, dan S3\, 
+ plus pembiayaan publikasi ilmiah dan pembinaan penulisan.\n\nSumber: htt
+ ps://baznas.go.id/pendistribusian-show/telah-dibuka-beasiswa-riset-bazna
+ s-tahun-2026/7472\nInfo: https://ujanggantung.github.io/learnxperience/b
+ easiswa/beasiswa-riset-baznas
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/beasiswa-riset
+ -baznas
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:beasiswa-jakarta-unggul-s2@learnxperience
+DTSTAMP:20261204T190617Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:[Beasiswa] Beasiswa Jakarta Unggul S2 Dalam Negeri
+DESCRIPTION:Beasiswa magister dalam negeri untuk warga Jakarta berprestas
+ i\, dengan dukungan biaya pendidikan penuh dan ikatan pengabdian.\n\nSum
+ ber: https://p4op.jakarta.go.id/kjmu/beasiswa\nInfo: https://ujanggantun
+ g.github.io/learnxperience/beasiswa/beasiswa-jakarta-unggul-s2
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/beasiswa-jakar
+ ta-unggul-s2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ofi-fisika@learnxperience
+DTSTAMP:20261204T190617Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:[Lomba] Olimpiade Fisika Indonesia (OFI) 2027
+DESCRIPTION:Olimpiade fisika Indonesia Scientific Society: kualifikasi da
+ n semifinal daring\, grand final luring Januari 2027.\n\nSumber: https:/
+ /iss.or.id/event\nInfo: https://ujanggantung.github.io/learnxperience/lo
+ mba/ofi-fisika
+URL:https://ujanggantung.github.io/learnxperience/lomba/ofi-fisika
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:beasiswa-politeknik-astra@learnxperience
+DTSTAMP:20261204T190617Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:[Beasiswa] Beasiswa Politeknik Astra (ASTRAtech)
+DESCRIPTION:Kuliah gratis D3/D4 di Politeknik Astra plus uang saku\, baha
+ n praktik\, dan asrama selama satu tahun pertama.\n\nSumber: https://pmb
+ .polytechnic.astra.ac.id/Page_Jadwal_Seleksi.aspx\nInfo: https://ujangga
+ ntung.github.io/learnxperience/beasiswa/beasiswa-politeknik-astra
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/beasiswa-polit
+ eknik-astra
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kaust-fellowship@learnxperience
+DTSTAMP:20261204T190617Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:[Beasiswa] KAUST Fellowship (MS & PhD)
+DESCRIPTION:Beasiswa penuh KAUST Arab Saudi untuk S2 dan S3 bidang sains 
+ dan teknik: kuliah gratis\, tunjangan bulanan\, perumahan\, dan asuransi
+ .\n\nSumber: https://admissions.kaust.edu.sa/how-to-apply/admission-time
+ lines\nInfo: https://ujanggantung.github.io/learnxperience/beasiswa/kaus
+ t-fellowship
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/kaust-fellowsh
+ ip
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:beasiswa-garuda-s1-luar-negeri@learnxperience
+DTSTAMP:20261204T190617Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:[Beasiswa] Beasiswa Garuda Sarjana (S1) Luar Negeri
+DESCRIPTION:Beasiswa penuh Kemdiktisaintek-LPDP untuk lulusan SMA/SMK/MA 
+ kelas XII kuliah S1/D4 di luar negeri\, bisa daftar tanpa LoA kampus.\n\
+ nSumber: https://lpdp.kemenkeu.go.id/beasiswa/pendaftaran-beasiswa\nInfo
+ : https://ujanggantung.github.io/learnxperience/beasiswa/beasiswa-garuda
+ -s1-luar-negeri
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/beasiswa-garud
+ a-s1-luar-negeri
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eiffel-excellence-scholarship@learnxperience
+DTSTAMP:20261204T190617Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:[Beasiswa] France Excellence Eiffel Scholarship
+DESCRIPTION:Beasiswa pemerintah Prancis untuk S2 dan S3 di universitas Pr
+ ancis\, dengan tunjangan bulanan\, tiket\, asuransi\, dan bantuan akomod
+ asi.\n\nSumber: https://www.campusfrance.org/en/eiffel-scholarship-progr
+ am-of-excellence\nInfo: https://ujanggantung.github.io/learnxperience/be
+ asiswa/eiffel-excellence-scholarship
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/eiffel-excelle
+ nce-scholarship
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:beasiswa-talenta-digital-ubsi@learnxperience
+DTSTAMP:20261204T190617Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:[Beasiswa] Beasiswa Talenta Digital Universitas BSI
+DESCRIPTION:Potongan biaya kuliah hingga 100% untuk lulusan SMA/sederajat
+  berusia maksimal 25 tahun yang punya talenta digital terpublikasi.\n\nS
+ umber: https://bsi.today/beasiswa/talenta-digital\nInfo: https://ujangga
+ ntung.github.io/learnxperience/beasiswa/beasiswa-talenta-digital-ubsi
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/beasiswa-talen
+ ta-digital-ubsi
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sisgp@learnxperience
+DTSTAMP:20261204T190617Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:[Beasiswa] SISGP — SI Scholarship for Global Professionals (Swedi
+ a)
+DESCRIPTION:Beasiswa penuh Swedish Institute untuk magister di Swedia: bi
+ aya kuliah\, tunjangan SEK 12.000 per bulan\, dan travel grant.\n\nSumbe
+ r: https://si.se/en/apply/scholarships/swedish-institute-scholarships-fo
+ r-global-professionals/\nInfo: https://ujanggantung.github.io/learnxperi
+ ence/beasiswa/sisgp
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/sisgp
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:australia-awards-scholarships@learnxperience
+DTSTAMP:20261204T190617Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:[Beasiswa] Australia Awards Scholarships (Indonesia)
+DESCRIPTION:Beasiswa penuh pemerintah Australia untuk magister dan riset 
+ doktoral di universitas Australia\, dengan fokus kepemimpinan dan pemban
+ gunan.\n\nSumber: https://www.australiaawardsindonesia.org/id/Howtoapply
+ \nInfo: https://ujanggantung.github.io/learnxperience/beasiswa/australia
+ -awards-scholarships
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/australia-awar
+ ds-scholarships
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

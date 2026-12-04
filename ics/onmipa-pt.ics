@@ -1,0 +1,9 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Learn Xperience//Lomba & Beasiswa//ID
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ON MIPA-PT (Olimpiade Nasional Matematika dan IPA Perguruan 
+ Tinggi)
+X-WR-TIMEZONE:Asia/Jakarta
+END:VCALENDAR

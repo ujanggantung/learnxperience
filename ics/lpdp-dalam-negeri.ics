@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Learn Xperience//Lomba & Beasiswa//ID
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Beasiswa LPDP Dalam Negeri
+X-WR-TIMEZONE:Asia/Jakarta
+BEGIN:VEVENT
+UID:lpdp-dalam-negeri@learnxperience
+DTSTAMP:20261204T190617Z
+DTSTART;VALUE=DATE:20260731
+DTEND;VALUE=DATE:20260801
+SUMMARY:[Beasiswa] Beasiswa LPDP Dalam Negeri
+DESCRIPTION:Beasiswa magister dan doktor di perguruan tinggi dalam negeri
+  dengan pembiayaan penuh dari LPDP Kementerian Keuangan.\n\nSumber: http
+ s://lpdp.kemenkeu.go.id/beasiswa/kebijakan-umum/\nInfo: https://ujanggan
+ tung.github.io/learnxperience/beasiswa/lpdp-dalam-negeri
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/lpdp-dalam-neg
+ eri
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

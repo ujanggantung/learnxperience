@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Learn Xperience//Lomba & Beasiswa//ID
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Beasiswa Riset BAZNAS
+X-WR-TIMEZONE:Asia/Jakarta
+BEGIN:VEVENT
+UID:beasiswa-riset-baznas@learnxperience
+DTSTAMP:20261204T190617Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:[Beasiswa] Beasiswa Riset BAZNAS
+DESCRIPTION:Dana riset Rp4–10 juta untuk mahasiswa D4/S1\, S2\, dan S3\, 
+ plus pembiayaan publikasi ilmiah dan pembinaan penulisan.\n\nSumber: htt
+ ps://baznas.go.id/pendistribusian-show/telah-dibuka-beasiswa-riset-bazna
+ s-tahun-2026/7472\nInfo: https://ujanggantung.github.io/learnxperience/b
+ easiswa/beasiswa-riset-baznas
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/beasiswa-riset
+ -baznas
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

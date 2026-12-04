@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /tersimpan
+
+Sitemap: https://ujanggantung.github.io/learnxperience/sitemap.xml

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Learn Xperience//Lomba & Beasiswa//ID
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BPI Program Doktor Penyelesaian Studi
+X-WR-TIMEZONE:Asia/Jakarta
+BEGIN:VEVENT
+UID:beasiswa-pendidikan-indonesia-doktor@learnxperience
+DTSTAMP:20261204T190617Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:[Beasiswa] BPI Program Doktor Penyelesaian Studi
+DESCRIPTION:Bantuan pembiayaan lumsum bagi dosen yang sedang menuntaskan 
+ studi doktor di perguruan tinggi dalam atau luar negeri.\n\nSumber: http
+ s://beasiswa.kemdiktisaintek.go.id/informasi/\nInfo: https://ujanggantun
+ g.github.io/learnxperience/beasiswa/beasiswa-pendidikan-indonesia-doktor
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/beasiswa-pendi
+ dikan-indonesia-doktor
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Learn Xperience//Lomba & Beasiswa//ID
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jalur Beasiswa Prestasi Telkom University
+X-WR-TIMEZONE:Asia/Jakarta
+BEGIN:VEVENT
+UID:beasiswa-prestasi-telkom-university@learnxperience
+DTSTAMP:20261204T190617Z
+DTSTART;VALUE=DATE:20260612
+DTEND;VALUE=DATE:20260613
+SUMMARY:[Beasiswa] Jalur Beasiswa Prestasi Telkom University
+DESCRIPTION:Jalur masuk Telkom University dengan bebas biaya pendidikan s
+ ampai lulus atau potongan biaya tahun pertama bagi siswa berprestasi.\n\
+ nSumber: https://smb.telkomuniversity.ac.id/jalur-seleksi/jalur-beasiswa
+ -prestasi\nInfo: https://ujanggantung.github.io/learnxperience/beasiswa/
+ beasiswa-prestasi-telkom-university
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/beasiswa-prest
+ asi-telkom-university
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

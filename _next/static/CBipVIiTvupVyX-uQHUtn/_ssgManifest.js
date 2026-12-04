@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fbeasiswa\u002F[slug]","\u002Fjenjang\u002F[level]","\u002Flomba\u002F[slug]","\u002Ftopik\u002F[slug]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Learn Xperience//Lomba & Beasiswa//ID
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Beasiswa Bakti BCA
+X-WR-TIMEZONE:Asia/Jakarta
+BEGIN:VEVENT
+UID:beasiswa-bakti-bca@learnxperience
+DTSTAMP:20261204T190617Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:[Beasiswa] Beasiswa Bakti BCA
+DESCRIPTION:Uang saku Rp500 ribu per bulan plus subsidi UKT minimal Rp2 j
+ uta per semester untuk mahasiswa semester 3 di PTN dan PTS mitra.\n\nSum
+ ber: https://pustaka.bca.co.id/tentang-bca/CSR/bakti-bca/beasiswa-bakti-
+ bca/20260730-faq-beasiswa-bakti-bca.pdf\nInfo: https://ujanggantung.gith
+ ub.io/learnxperience/beasiswa/beasiswa-bakti-bca
+URL:https://ujanggantung.github.io/learnxperience/beasiswa/beasiswa-bakti
+ -bca
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline pendaftaran 3 hari lagi
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
