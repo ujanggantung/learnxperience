@@ -16,6 +16,10 @@ WORKDIR="${LX_DEPLOY_DIR:-$LOCALAPPDATA/Temp/lx-deploy}"
 
 SRC="$(cd "$(dirname "$0")/.." && pwd)"
 
+# RAM di host build sering mepet (PGlite + 129 static page). Naikkan heap untuk SEMUA
+# langkah Node (seed, migrate, export, next build), bukan cuma build.
+export NODE_OPTIONS="${NODE_OPTIONS:-} --max-old-space-size=4096"
+
 echo "▸ Sumber : $SRC"
 echo "▸ Build  : $WORKDIR"
 
@@ -39,7 +43,6 @@ echo "▸ export dataset"
 npm run data:export
 
 echo "▸ next build (static export)"
-NODE_OPTIONS="--max-old-space-size=4096" \
 NEXT_PUBLIC_SITE_URL="$SITE_URL" \
 NEXT_PUBLIC_BASE_PATH="$BASE_PATH" \
 npx next build --webpack
