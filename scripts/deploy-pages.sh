@@ -39,6 +39,7 @@ echo "▸ export dataset"
 npm run data:export
 
 echo "▸ next build (static export)"
+NODE_OPTIONS="--max-old-space-size=4096" \
 NEXT_PUBLIC_SITE_URL="$SITE_URL" \
 NEXT_PUBLIC_BASE_PATH="$BASE_PATH" \
 npx next build --webpack
