@@ -4,32 +4,43 @@ import { db, opportunities } from "../lib/db";
 
 type CheckResult = "ok" | "broken" | "unknown";
 
+const BOT_UA = "LearnXperienceLinkChecker/1.0 (+https://learnxperience.vercel.app)";
+const BROWSER_UA =
+  "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
+
+// Hosts that block non-browser UAs but serve fine in a real browser.
+const BROWSER_UA_HOSTS = ["gatescambridge.org", "campuschina.org", "kompas.com"];
+
+function uaFor(url: string): string {
+  try {
+    const host = new URL(url).hostname.replace(/^www\./, "");
+    if (BROWSER_UA_HOSTS.some((h) => host === h || host.endsWith("." + h))) return BROWSER_UA;
+  } catch {}
+  return BOT_UA;
+}
+
 async function check(url: string): Promise<{ status: CheckResult; code?: number; note?: string }> {
   if (!url) return { status: "unknown", note: "no url" };
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), 15_000);
+  const ua = uaFor(url);
   try {
-    // Some hosts reject HEAD; fall back to GET with a range request.
     let res = await fetch(url, {
       method: "HEAD",
       redirect: "follow",
       signal: controller.signal,
-      headers: { "user-agent": "LearnXperienceLinkChecker/1.0 (+https://learnxperience.vercel.app)" },
+      headers: { "user-agent": ua },
     });
-    if (res.status === 405 || res.status === 403 || res.status === 501) {
+    if (res.status === 405 || res.status === 403 || res.status === 410 || res.status === 412 || res.status === 501) {
       res = await fetch(url, {
         method: "GET",
         redirect: "follow",
         signal: controller.signal,
-        headers: {
-          "user-agent": "LearnXperienceLinkChecker/1.0 (+https://learnxperience.vercel.app)",
-          range: "bytes=0-2048",
-        },
+        headers: { "user-agent": ua, range: "bytes=0-2048" },
       });
     }
     if (res.status >= 200 && res.status < 400) return { status: "ok", code: res.status };
-    // Many official sites (campuschina.org, kompas.com, etc.) return 403/412/500 to
-    // non-browser UAs but serve fine in a real browser. Treat as unknown, not broken.
+    // Many official sites return 403/412/500 to non-browser UAs but serve fine in a real browser.
     if (res.status === 403 || res.status === 412 || res.status === 429 || res.status === 500 || res.status === 501)
       return { status: "unknown", code: res.status };
     return { status: "broken", code: res.status };
