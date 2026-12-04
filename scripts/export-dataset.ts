@@ -54,7 +54,6 @@ function card(r: Row) {
     organizerName: r.organizerName,
     featured: r.featured,
     verifiedAt: iso(r.verifiedAt),
-    viewCount: r.viewCount,
   };
 }
 

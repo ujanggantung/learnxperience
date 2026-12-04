@@ -15,6 +15,7 @@
     "db:stats": "tsx scripts/stats.ts",
     "verify:links": "tsx scripts/verify-links.ts",
     "make:og": "node scripts/make-og.mjs",
+    "stats:traffic": "node scripts/traffic.mjs",
     "test": "vitest run",
     "db:server": "tsx scripts/db-server.ts",
     "data:export": "tsx scripts/export-dataset.ts"

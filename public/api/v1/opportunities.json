@@ -1,7 +1,7 @@
 {
  "meta": {
   "total": 84,
-  "generated_at": "2026-12-03T23:34:34.234Z",
+  "generated_at": "2026-12-04T15:54:08.121Z",
   "license": "CC BY 4.0"
  },
  "data": [
@@ -456,26 +456,6 @@
    "updated_at": "2026-12-03T23:34:30.866Z"
   },
   {
-   "slug": "kip-kuliah",
-   "type": "beasiswa",
-   "title": "KIP Kuliah (Kartu Indonesia Pintar Kuliah)",
-   "summary": "Bantuan biaya pendidikan penuh plus biaya hidup Rp800 ribu–Rp1,4 juta per bulan bagi mahasiswa baru dari keluarga tidak mampu.",
-   "levels": [
-    "d3",
-    "s1"
-   ],
-   "scope": "nasional",
-   "country": "Indonesia",
-   "deadline": null,
-   "is_free": true,
-   "funding_type": "full",
-   "organizer": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi (Kemendiktisaintek)",
-   "registration_url": "https://kip-kuliah.kemdiktisaintek.go.id/",
-   "source_url": "https://kip-kuliah.kemdiktisaintek.go.id/panduan",
-   "verified_at": "2026-12-03T23:34:30.866Z",
-   "updated_at": "2026-12-03T23:34:30.866Z"
-  },
-  {
    "slug": "omi-matematika",
    "type": "lomba",
    "title": "Olimpiade Matematika Indonesia (OMI)",
@@ -575,46 +555,6 @@
    "updated_at": "2026-12-03T23:34:30.866Z"
   },
   {
-   "slug": "bsi-scholarship",
-   "type": "beasiswa",
-   "title": "BSI Scholarship",
-   "summary": "Beasiswa berbasis zakat korporasi untuk pelajar SMA dan mahasiswa kampus mitra dari keluarga duafa, plus pembinaan karier.",
-   "levels": [
-    "sma",
-    "s1"
-   ],
-   "scope": "nasional",
-   "country": "Indonesia",
-   "deadline": null,
-   "is_free": true,
-   "funding_type": "full",
-   "organizer": "PT Bank Syariah Indonesia Tbk (BSI) bersama BSI Maslahat",
-   "registration_url": "https://linktr.ee/BSI_Scholarship",
-   "source_url": "https://www.bankbsi.co.id/news-update/berita/bsi-buka-kembali-scholarship-untuk-5250-mahasiswa-dan-pelajar",
-   "verified_at": "2026-12-03T23:34:30.866Z",
-   "updated_at": "2026-12-03T23:34:30.866Z"
-  },
-  {
-   "slug": "kjmu-kartu-jakarta-mahasiswa-unggul",
-   "type": "beasiswa",
-   "title": "Kartu Jakarta Mahasiswa Unggul (KJMU)",
-   "summary": "Bantuan biaya pendidikan dari Pemprov DKI bagi mahasiswa D3/S1 asal Jakarta dari keluarga tidak mampu hingga lulus tepat waktu.",
-   "levels": [
-    "d3",
-    "s1"
-   ],
-   "scope": "nasional",
-   "country": "Indonesia",
-   "deadline": null,
-   "is_free": true,
-   "funding_type": "partial",
-   "organizer": "Pemerintah Provinsi DKI Jakarta (Dinas Pendidikan)",
-   "registration_url": "https://p4op.jakarta.go.id/kjmu/beranda",
-   "source_url": "https://p4op.jakarta.go.id/kjmu/beranda",
-   "verified_at": "2026-12-03T23:34:30.866Z",
-   "updated_at": "2026-12-03T23:34:30.866Z"
-  },
-  {
    "slug": "bantuan-penyelesaian-pendidikan-kemenag",
    "type": "beasiswa",
    "title": "Bantuan Penyelesaian Pendidikan (BPP) Kemenag",
@@ -694,25 +634,6 @@
    "updated_at": "2026-12-03T23:34:30.866Z"
   },
   {
-   "slug": "beasiswa-kse",
-   "type": "beasiswa",
-   "title": "Beasiswa Karya Salemba Empat (KSE)",
-   "summary": "Tunjangan biaya hidup dan pembinaan kepemimpinan untuk mahasiswa S1 aktif dari keluarga prasejahtera, dengan rekomendasi kampus.",
-   "levels": [
-    "s1"
-   ],
-   "scope": "nasional",
-   "country": "Indonesia",
-   "deadline": null,
-   "is_free": true,
-   "funding_type": "partial",
-   "organizer": "Yayasan Karya Salemba Empat (KSE)",
-   "registration_url": "https://kse.or.id/beasiswa",
-   "source_url": "https://kse.or.id/beasiswa",
-   "verified_at": "2026-12-03T23:34:30.866Z",
-   "updated_at": "2026-12-03T23:34:30.866Z"
-  },
-  {
    "slug": "lpdp-beasiswa-luar-negeri",
    "type": "beasiswa",
    "title": "Beasiswa LPDP Luar Negeri (Magister & Doktor)",
@@ -733,27 +654,6 @@
    "updated_at": "2026-12-03T23:34:30.866Z"
   },
   {
-   "slug": "bpi-luar-negeri",
-   "type": "beasiswa",
-   "title": "Beasiswa Pendidikan Indonesia (BPI) Luar Negeri",
-   "summary": "Beasiswa pemerintah untuk studi S1, S2, dan S3 di dalam maupun luar negeri, dikelola Kemdiktisaintek dengan skema per kelompok sasaran.",
-   "levels": [
-    "s1",
-    "s2",
-    "s3"
-   ],
-   "scope": "internasional",
-   "country": "Berbagai negara",
-   "deadline": null,
-   "is_free": true,
-   "funding_type": "full",
-   "organizer": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi (Kemdiktisaintek)",
-   "registration_url": "https://beasiswa.kemdiktisaintek.go.id/",
-   "source_url": "https://beasiswa.kemdiktisaintek.go.id/",
-   "verified_at": "2026-12-03T23:34:30.866Z",
-   "updated_at": "2026-12-03T23:34:30.866Z"
-  },
-  {
    "slug": "daad-epos",
    "type": "beasiswa",
    "title": "DAAD EPOS — Development-Related Postgraduate Courses",
@@ -770,25 +670,6 @@
    "organizer": "Deutscher Akademischer Austauschdienst (DAAD)",
    "registration_url": "https://www.daad.de/epos",
    "source_url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=50076777",
-   "verified_at": "2026-12-03T23:34:30.866Z",
-   "updated_at": "2026-12-03T23:34:30.866Z"
-  },
-  {
-   "slug": "chevening-scholarship",
-   "type": "beasiswa",
-   "title": "Chevening Scholarship (Britania Raya)",
-   "summary": "Beasiswa penuh pemerintah Inggris untuk program magister satu tahun di universitas UK, terbuka bagi pemimpin muda dari Indonesia.",
-   "levels": [
-    "s2"
-   ],
-   "scope": "internasional",
-   "country": "Britania Raya",
-   "deadline": null,
-   "is_free": true,
-   "funding_type": "full",
-   "organizer": "Foreign, Commonwealth & Development Office (FCDO), Britania Raya",
-   "registration_url": "https://www.chevening.org/apply/",
-   "source_url": "https://www.chevening.org/scholarships/application-timeline/",
    "verified_at": "2026-12-03T23:34:30.866Z",
    "updated_at": "2026-12-03T23:34:30.866Z"
   },
@@ -875,25 +756,6 @@
    "updated_at": "2026-12-03T23:34:30.866Z"
   },
   {
-   "slug": "erasmus-mundus-joint-masters",
-   "type": "beasiswa",
-   "title": "Erasmus Mundus Joint Masters Scholarship",
-   "summary": "Beasiswa penuh Uni Eropa untuk program magister gabungan di beberapa universitas Eropa, termasuk biaya kuliah, perjalanan, dan tunjangan hidup.",
-   "levels": [
-    "s2"
-   ],
-   "scope": "internasional",
-   "country": "Eropa (multi-negara)",
-   "deadline": null,
-   "is_free": true,
-   "funding_type": "full",
-   "organizer": "European Education and Culture Executive Agency (EACEA), Uni Eropa",
-   "registration_url": "https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/erasmus-mundus-joint-masters-scholarships",
-   "source_url": "https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/erasmus-mundus-joint-masters-scholarships",
-   "verified_at": "2026-12-03T23:34:30.866Z",
-   "updated_at": "2026-12-03T23:34:30.866Z"
-  },
-  {
    "slug": "stipendium-hungaricum",
    "type": "beasiswa",
    "title": "Stipendium Hungaricum Scholarship",
@@ -911,27 +773,6 @@
    "organizer": "Tempus Public Foundation, Hungaria",
    "registration_url": "https://apply.stipendiumhungaricum.hu/",
    "source_url": "https://stipendiumhungaricum.hu/",
-   "verified_at": "2026-12-03T23:34:30.866Z",
-   "updated_at": "2026-12-03T23:34:30.866Z"
-  },
-  {
-   "slug": "csc-chinese-government-scholarship",
-   "type": "beasiswa",
-   "title": "Chinese Government Scholarship (CSC)",
-   "summary": "Beasiswa penuh pemerintah Tiongkok untuk S1, S2, dan S3 di universitas Tiongkok, meliputi kuliah, asrama, tunjangan, dan asuransi.",
-   "levels": [
-    "s1",
-    "s2",
-    "s3"
-   ],
-   "scope": "internasional",
-   "country": "Tiongkok",
-   "deadline": null,
-   "is_free": true,
-   "funding_type": "full",
-   "organizer": "China Scholarship Council (CSC), Kementerian Pendidikan Tiongkok",
-   "registration_url": "https://www.campuschina.org/",
-   "source_url": "https://campuschina.org/content/details3_74776.html",
    "verified_at": "2026-12-03T23:34:30.866Z",
    "updated_at": "2026-12-03T23:34:30.866Z"
   },
@@ -977,25 +818,6 @@
    "updated_at": "2026-12-03T23:34:30.866Z"
   },
   {
-   "slug": "swiss-government-excellence-scholarships",
-   "type": "beasiswa",
-   "title": "Swiss Government Excellence Scholarships",
-   "summary": "Beasiswa pemerintah Swiss untuk peneliti muda dan calon doktor, mencakup tunjangan bulanan, asuransi kesehatan, dan tunjangan perumahan.",
-   "levels": [
-    "s3"
-   ],
-   "scope": "internasional",
-   "country": "Swiss",
-   "deadline": null,
-   "is_free": true,
-   "funding_type": "full",
-   "organizer": "Federal Commission for Scholarships for Foreign Students (FCS), Swiss",
-   "registration_url": "https://www.sbfi.admin.ch/sbfi/en/home/education/scholarships-and-grants/swiss-government-excellence-scholarships.html",
-   "source_url": "https://www.sbfi.admin.ch/sbfi/en/home/education/scholarships-and-grants/swiss-government-excellence-scholarships.html",
-   "verified_at": "2026-12-03T23:34:30.866Z",
-   "updated_at": "2026-12-03T23:34:30.866Z"
-  },
-  {
    "slug": "brunei-government-scholarship",
    "type": "beasiswa",
    "title": "Brunei Darussalam Government Scholarship (BDGS)",
@@ -1013,26 +835,6 @@
    "organizer": "Department of Scholarship Management, Ministry of Education Brunei Darussalam",
    "registration_url": "https://www.moe.gov.bn/",
    "source_url": "https://www.moe.gov.bn/blog/2026/10/17/surat-pemberitahuan-ministry-of-education-for-his-majesty-the-sultan-and-yang-di-pertuan-negara-brunei-darussalam-governments-scholarship-scheme-general-for-the-academic-session-2027-2028/",
-   "verified_at": "2026-12-03T23:34:30.866Z",
-   "updated_at": "2026-12-03T23:34:30.866Z"
-  },
-  {
-   "slug": "gates-cambridge-scholarship",
-   "type": "beasiswa",
-   "title": "Gates Cambridge Scholarship",
-   "summary": "Beasiswa penuh untuk S2 dan S3 di University of Cambridge, mencakup biaya kuliah dan tunjangan hidup bagi mahasiswa internasional.",
-   "levels": [
-    "s2",
-    "s3"
-   ],
-   "scope": "internasional",
-   "country": "Britania Raya",
-   "deadline": null,
-   "is_free": true,
-   "funding_type": "full",
-   "organizer": "Gates Cambridge Trust, University of Cambridge",
-   "registration_url": "https://www.gatescambridge.org/apply/",
-   "source_url": "https://www.gatescambridge.org/apply/timeline",
    "verified_at": "2026-12-03T23:34:30.866Z",
    "updated_at": "2026-12-03T23:34:30.866Z"
   },
@@ -1056,26 +858,6 @@
    "updated_at": "2026-12-03T23:34:30.866Z"
   },
   {
-   "slug": "osn-astronomi",
-   "type": "lomba",
-   "title": "OSN Bidang Astronomi (SMA/MA/SMK)",
-   "summary": "Bidang astronomi OSN untuk siswa SMA: teori, analisis data, dan observasi; jalur pembinaan menuju IOAA.",
-   "levels": [
-    "sma",
-    "smk"
-   ],
-   "scope": "nasional",
-   "country": "Indonesia",
-   "deadline": null,
-   "is_free": true,
-   "funding_type": null,
-   "organizer": "Pusat Prestasi Nasional (Puspresnas), Kemendikdasmen",
-   "registration_url": "https://daftar-bpti.kemendikdasmen.go.id/",
-   "source_url": "https://pusatprestasinasional.kemendikdasmen.go.id/event/riset-dan-inovasi/sma/olimpiade-sains-nasional-2026-2026-sma",
-   "verified_at": "2026-12-03T23:34:30.866Z",
-   "updated_at": "2026-12-03T23:34:30.866Z"
-  },
-  {
    "slug": "o2sn",
    "type": "lomba",
    "title": "Olimpiade Olahraga Siswa Nasional (O2SN)",
@@ -1094,28 +876,6 @@
    "organizer": "Pusat Prestasi Nasional (Puspresnas), Kemendikdasmen",
    "registration_url": "https://daftar-bpti.kemendikdasmen.go.id/",
    "source_url": "https://pusatprestasinasional.kemendikdasmen.go.id/event/olahraga/sma/olimpiade-olahraga-siswa-nasional-o2sn-jenjang-pendidikan-menengah-smamasmkmaksederajat-2026-2026-sma",
-   "verified_at": "2026-12-03T23:34:30.866Z",
-   "updated_at": "2026-12-03T23:34:30.866Z"
-  },
-  {
-   "slug": "fls3n",
-   "type": "lomba",
-   "title": "Festival Lomba Seni dan Sastra Siswa Nasional (FLS3N)",
-   "summary": "Festival seni dan sastra Kemendikdasmen untuk siswa SD, SMP, dan SMA/SMK; penerus FLS2N dengan cabang sastra.",
-   "levels": [
-    "sd",
-    "smp",
-    "sma",
-    "smk"
-   ],
-   "scope": "nasional",
-   "country": "Indonesia",
-   "deadline": null,
-   "is_free": true,
-   "funding_type": null,
-   "organizer": "Pusat Prestasi Nasional (Puspresnas), Kemendikdasmen",
-   "registration_url": "https://daftar-bpti.kemendikdasmen.go.id/",
-   "source_url": "https://pusatprestasinasional.kemendikdasmen.go.id/event/seni-budaya/sd/festival-lomba-seni-dan-sastra-siswa-nasional-fls3n-jenjang-pendidikan-dasar-sdmisederajat-2026-2026-sd",
    "verified_at": "2026-12-03T23:34:30.866Z",
    "updated_at": "2026-12-03T23:34:30.866Z"
   },
@@ -1157,26 +917,6 @@
    "organizer": "Pusat Prestasi Nasional (Puspresnas), Kemendikdasmen",
    "registration_url": "https://daftar-bpti.kemendikdasmen.go.id/",
    "source_url": "https://pusatprestasinasional.kemendikdasmen.go.id/event/riset-dan-inovasi/smp/olimpiade-penelitian-siswa-indonesia-opsi-jenjang-pendidikan-dasar-smpmtssederajat-2026-2026-smp",
-   "verified_at": "2026-12-03T23:34:30.866Z",
-   "updated_at": "2026-12-03T23:34:30.866Z"
-  },
-  {
-   "slug": "fiksi",
-   "type": "lomba",
-   "title": "Festival Inovasi dan Kewirausahaan Siswa Nasional (FIKSI)",
-   "summary": "Kompetisi ide dan usaha siswa SMA/SMK bertema ekonomi hijau, ekonomi kreatif, dan ekonomi digital.",
-   "levels": [
-    "sma",
-    "smk"
-   ],
-   "scope": "nasional",
-   "country": "Indonesia",
-   "deadline": null,
-   "is_free": true,
-   "funding_type": null,
-   "organizer": "Pusat Prestasi Nasional (Puspresnas), Kemendikdasmen",
-   "registration_url": "https://daftar-bpti.kemendikdasmen.go.id/",
-   "source_url": "https://pusatprestasinasional.kemendikdasmen.go.id/event/riset-dan-inovasi/sma/festival-inovasi-dan-kewirausahaan-siswa-nasional-2026-2026-sma",
    "verified_at": "2026-12-03T23:34:30.866Z",
    "updated_at": "2026-12-03T23:34:30.866Z"
   },
@@ -1284,21 +1024,24 @@
    "updated_at": "2026-12-03T23:34:30.866Z"
   },
   {
-   "slug": "isef",
+   "slug": "fls3n",
    "type": "lomba",
-   "title": "Regeneron International Science and Engineering Fair (ISEF)",
-   "summary": "Pameran riset sains remaja terbesar dunia; siswa SMA lolos lewat fair afiliasi, bukan pendaftaran langsung.",
+   "title": "Festival Lomba Seni dan Sastra Siswa Nasional (FLS3N)",
+   "summary": "Festival seni dan sastra Kemendikdasmen untuk siswa SD, SMP, dan SMA/SMK; penerus FLS2N dengan cabang sastra.",
    "levels": [
-    "sma"
+    "sd",
+    "smp",
+    "sma",
+    "smk"
    ],
    "scope": "nasional",
-   "country": "Amerika Serikat",
+   "country": "Indonesia",
    "deadline": null,
    "is_free": true,
    "funding_type": null,
-   "organizer": "Society for Science",
-   "registration_url": "https://findafair.societyforscience.org/",
-   "source_url": "https://www.societyforscience.org/isef/",
+   "organizer": "Pusat Prestasi Nasional (Puspresnas), Kemendikdasmen",
+   "registration_url": "https://daftar-bpti.kemendikdasmen.go.id/",
+   "source_url": "https://pusatprestasinasional.kemendikdasmen.go.id/event/seni-budaya/sd/festival-lomba-seni-dan-sastra-siswa-nasional-fls3n-jenjang-pendidikan-dasar-sdmisederajat-2026-2026-sd",
    "verified_at": "2026-12-03T23:34:30.866Z",
    "updated_at": "2026-12-03T23:34:30.866Z"
   },
@@ -1365,26 +1108,6 @@
    "updated_at": "2026-12-03T23:34:30.866Z"
   },
   {
-   "slug": "peksiminas",
-   "type": "lomba",
-   "title": "Pekan Seni Mahasiswa Nasional (Peksiminas)",
-   "summary": "Pesta seni mahasiswa nasional dengan 15 tangkai lomba, dari musik dan tari hingga film pendek.",
-   "levels": [
-    "d3",
-    "s1"
-   ],
-   "scope": "nasional",
-   "country": "Indonesia",
-   "deadline": null,
-   "is_free": true,
-   "funding_type": null,
-   "organizer": "Direktorat Pembelajaran dan Kemahasiswaan (Belmawa) & Badan Pembina Seni Mahasiswa Indonesia (BPSMI)",
-   "registration_url": "https://simbelmawa.kemdiktisaintek.go.id/peksiminas",
-   "source_url": "https://simbelmawa.kemdiktisaintek.go.id/portal/panduan-pekan-seni-mahasiswa-nasional-peksiminas-xviii-tahun-2026",
-   "verified_at": "2026-12-03T23:34:30.866Z",
-   "updated_at": "2026-12-03T23:34:30.866Z"
-  },
-  {
    "slug": "satria-data",
    "type": "lomba",
    "title": "Satria Data (Statistika Ria dan Festival Sains Data)",
@@ -1401,26 +1124,6 @@
    "organizer": "Direktorat Pembelajaran dan Kemahasiswaan (Belmawa), Kemdiktisaintek",
    "registration_url": "https://kompetisicerdas.kemdiktisaintek.go.id/",
    "source_url": "https://lldikti16.kemdiktisaintek.go.id/wp-content/uploads/2026/05/Panduan-SATRIA-DATA-2026.pdf",
-   "verified_at": "2026-12-03T23:34:30.866Z",
-   "updated_at": "2026-12-03T23:34:30.866Z"
-  },
-  {
-   "slug": "gemastik",
-   "type": "lomba",
-   "title": "GEMASTIK (Pagelaran Mahasiswa Nasional Bidang TIK)",
-   "summary": "Pagelaran TIK nasional dengan 11 cabang, dari pemrograman dan keamanan siber hingga UX dan game.",
-   "levels": [
-    "d3",
-    "s1"
-   ],
-   "scope": "nasional",
-   "country": "Indonesia",
-   "deadline": null,
-   "is_free": true,
-   "funding_type": null,
-   "organizer": "Direktorat Pembelajaran dan Kemahasiswaan (Belmawa), Kemdiktisaintek",
-   "registration_url": "https://kompetisicerdas.kemdiktisaintek.go.id/gemastik/",
-   "source_url": "https://kemdiktisaintek.go.id/announcement/article/penawaran-gemastik-2026",
    "verified_at": "2026-12-03T23:34:30.866Z",
    "updated_at": "2026-12-03T23:34:30.866Z"
   },
@@ -1445,26 +1148,6 @@
    "updated_at": "2026-12-03T23:34:30.866Z"
   },
   {
-   "slug": "kontes-robot-terbang-indonesia",
-   "type": "lomba",
-   "title": "Kontes Robot Terbang Indonesia (KRTI)",
-   "summary": "Kompetisi wahana terbang nirawak (UAV) nasional dengan lima divisi, dari fixed-wing hingga VTOL.",
-   "levels": [
-    "d3",
-    "s1"
-   ],
-   "scope": "nasional",
-   "country": "Indonesia",
-   "deadline": null,
-   "is_free": true,
-   "funding_type": null,
-   "organizer": "Direktorat Pembelajaran dan Kemahasiswaan (Belmawa), Kemdiktisaintek",
-   "registration_url": "https://kompetisicerdas.kemdiktisaintek.go.id/",
-   "source_url": "https://simbelmawa.kemdiktisaintek.go.id/portal/krti-2026-siap-digelar-di-ikn-94-tim-mahasiswa-adu-inovasi-teknologi-pesawat-nirawak",
-   "verified_at": "2026-12-03T23:34:30.866Z",
-   "updated_at": "2026-12-03T23:34:30.866Z"
-  },
-  {
    "slug": "kontes-mobil-hemat-energi",
    "type": "lomba",
    "title": "Kontes Mobil Hemat Energi (KMHE)",
@@ -1481,26 +1164,6 @@
    "organizer": "Direktorat Pembelajaran dan Kemahasiswaan (Belmawa), Kemdiktisaintek",
    "registration_url": "https://kompetisicerdas.kemdiktisaintek.go.id/",
    "source_url": "https://simbelmawa.kemdiktisaintek.go.id/portal/kmhe-2026-resmi-ditutup-undip-dan-its-raih-empat-gelar-juara-di-universitas-jember",
-   "verified_at": "2026-12-03T23:34:30.866Z",
-   "updated_at": "2026-12-03T23:34:30.866Z"
-  },
-  {
-   "slug": "kontes-kapal-indonesia",
-   "type": "lomba",
-   "title": "Kontes Kapal Indonesia (KKI)",
-   "summary": "Kontes desain dan prototipe kapal coast guard untuk mahasiswa, digelar tahunan oleh Belmawa.",
-   "levels": [
-    "d3",
-    "s1"
-   ],
-   "scope": "nasional",
-   "country": "Indonesia",
-   "deadline": null,
-   "is_free": true,
-   "funding_type": null,
-   "organizer": "Direktorat Pembelajaran dan Kemahasiswaan (Belmawa), Kemdiktisaintek",
-   "registration_url": "https://kompetisicerdas.kemdiktisaintek.go.id/",
-   "source_url": "https://www.kemdiktisaintek.go.id/announcement/article/penawaran-kki-2026",
    "verified_at": "2026-12-03T23:34:30.866Z",
    "updated_at": "2026-12-03T23:34:30.866Z"
   },
@@ -1525,25 +1188,6 @@
    "updated_at": "2026-12-03T23:34:30.866Z"
   },
   {
-   "slug": "onmipa-pt",
-   "type": "lomba",
-   "title": "ON MIPA-PT (Olimpiade Nasional Matematika dan IPA Perguruan Tinggi)",
-   "summary": "Olimpiade matematika, fisika, kimia, dan biologi tingkat nasional untuk mahasiswa S1/D4.",
-   "levels": [
-    "s1"
-   ],
-   "scope": "nasional",
-   "country": "Indonesia",
-   "deadline": null,
-   "is_free": true,
-   "funding_type": null,
-   "organizer": "Direktorat Pembelajaran dan Kemahasiswaan (Belmawa), Kemdiktisaintek",
-   "registration_url": "https://kompetisicerdas.kemdiktisaintek.go.id/",
-   "source_url": "https://kompetisicerdas.kemdiktisaintek.go.id/wp-content/uploads/2026/03/Panduan-ONMIPA-2026-FINAL.pdf",
-   "verified_at": "2026-12-03T23:34:30.866Z",
-   "updated_at": "2026-12-03T23:34:30.866Z"
-  },
-  {
    "slug": "pilmapres",
    "type": "lomba",
    "title": "PILMAPRES (Pemilihan Mahasiswa Berprestasi)",
@@ -1564,26 +1208,6 @@
    "updated_at": "2026-12-03T23:34:30.866Z"
   },
   {
-   "slug": "nudc",
-   "type": "lomba",
-   "title": "NUDC (National University Debating Championship)",
-   "summary": "Kejuaraan debat mahasiswa berbahasa Inggris, berjenjang dari kampus hingga nasional.",
-   "levels": [
-    "d3",
-    "s1"
-   ],
-   "scope": "nasional",
-   "country": "Indonesia",
-   "deadline": null,
-   "is_free": true,
-   "funding_type": null,
-   "organizer": "Direktorat Jenderal Pendidikan Tinggi, Kemdiktisaintek",
-   "registration_url": "https://simbelmawa.kemdiktisaintek.go.id/",
-   "source_url": "https://www.kemdiktisaintek.go.id/news/article/nudc-dan-kdmi-2025-jalur-cepat-mahasiswa-asah-nalar-kritis-dan-keterampilan-komunikasi",
-   "verified_at": "2026-12-03T23:34:30.866Z",
-   "updated_at": "2026-12-03T23:34:30.866Z"
-  },
-  {
    "slug": "icpc-asia-jakarta",
    "type": "lomba",
    "title": "ICPC Asia Jakarta Regional Contest",
@@ -1599,26 +1223,6 @@
    "organizer": "ICPC Foundation, diselenggarakan di Jakarta oleh BINUS University",
    "registration_url": "https://competition.binus.ac.id/icpc2026/index/howtoregister",
    "source_url": "https://icpc.global/regionals/finder/Jakarta",
-   "verified_at": "2026-12-03T23:34:30.866Z",
-   "updated_at": "2026-12-03T23:34:30.866Z"
-  },
-  {
-   "slug": "shell-eco-marathon",
-   "type": "lomba",
-   "title": "Shell Eco-marathon",
-   "summary": "Kompetisi kendaraan super hemat energi mahasiswa; 2027 digelar di AS, Polandia, dan Brasil.",
-   "levels": [
-    "d3",
-    "s1"
-   ],
-   "scope": "internasional",
-   "country": "Amerika Serikat",
-   "deadline": null,
-   "is_free": true,
-   "funding_type": null,
-   "organizer": "Shell",
-   "registration_url": "https://register.makethefuture.shell/",
-   "source_url": "https://www.shellecomarathon.com/programme.html",
    "verified_at": "2026-12-03T23:34:30.866Z",
    "updated_at": "2026-12-03T23:34:30.866Z"
   },
@@ -1680,6 +1284,402 @@
    "organizer": "HMIF ITB (Himpunan Mahasiswa Informatika ITB)",
    "registration_url": "https://arkavidia.com",
    "source_url": "https://arkavidia.com",
+   "verified_at": "2026-12-03T23:34:30.866Z",
+   "updated_at": "2026-12-03T23:34:30.866Z"
+  },
+  {
+   "slug": "kip-kuliah",
+   "type": "beasiswa",
+   "title": "KIP Kuliah (Kartu Indonesia Pintar Kuliah)",
+   "summary": "Bantuan biaya pendidikan penuh plus biaya hidup Rp800 ribu–Rp1,4 juta per bulan bagi mahasiswa baru dari keluarga tidak mampu.",
+   "levels": [
+    "d3",
+    "s1"
+   ],
+   "scope": "nasional",
+   "country": "Indonesia",
+   "deadline": null,
+   "is_free": true,
+   "funding_type": "full",
+   "organizer": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi (Kemendiktisaintek)",
+   "registration_url": "https://kip-kuliah.kemdiktisaintek.go.id/",
+   "source_url": "https://kip-kuliah.kemdiktisaintek.go.id/panduan",
+   "verified_at": "2026-12-03T23:34:30.866Z",
+   "updated_at": "2026-12-03T23:34:30.866Z"
+  },
+  {
+   "slug": "bsi-scholarship",
+   "type": "beasiswa",
+   "title": "BSI Scholarship",
+   "summary": "Beasiswa berbasis zakat korporasi untuk pelajar SMA dan mahasiswa kampus mitra dari keluarga duafa, plus pembinaan karier.",
+   "levels": [
+    "sma",
+    "s1"
+   ],
+   "scope": "nasional",
+   "country": "Indonesia",
+   "deadline": null,
+   "is_free": true,
+   "funding_type": "full",
+   "organizer": "PT Bank Syariah Indonesia Tbk (BSI) bersama BSI Maslahat",
+   "registration_url": "https://linktr.ee/BSI_Scholarship",
+   "source_url": "https://www.bankbsi.co.id/news-update/berita/bsi-buka-kembali-scholarship-untuk-5250-mahasiswa-dan-pelajar",
+   "verified_at": "2026-12-03T23:34:30.866Z",
+   "updated_at": "2026-12-03T23:34:30.866Z"
+  },
+  {
+   "slug": "kjmu-kartu-jakarta-mahasiswa-unggul",
+   "type": "beasiswa",
+   "title": "Kartu Jakarta Mahasiswa Unggul (KJMU)",
+   "summary": "Bantuan biaya pendidikan dari Pemprov DKI bagi mahasiswa D3/S1 asal Jakarta dari keluarga tidak mampu hingga lulus tepat waktu.",
+   "levels": [
+    "d3",
+    "s1"
+   ],
+   "scope": "nasional",
+   "country": "Indonesia",
+   "deadline": null,
+   "is_free": true,
+   "funding_type": "partial",
+   "organizer": "Pemerintah Provinsi DKI Jakarta (Dinas Pendidikan)",
+   "registration_url": "https://p4op.jakarta.go.id/kjmu/beranda",
+   "source_url": "https://p4op.jakarta.go.id/kjmu/beranda",
+   "verified_at": "2026-12-03T23:34:30.866Z",
+   "updated_at": "2026-12-03T23:34:30.866Z"
+  },
+  {
+   "slug": "beasiswa-kse",
+   "type": "beasiswa",
+   "title": "Beasiswa Karya Salemba Empat (KSE)",
+   "summary": "Tunjangan biaya hidup dan pembinaan kepemimpinan untuk mahasiswa S1 aktif dari keluarga prasejahtera, dengan rekomendasi kampus.",
+   "levels": [
+    "s1"
+   ],
+   "scope": "nasional",
+   "country": "Indonesia",
+   "deadline": null,
+   "is_free": true,
+   "funding_type": "partial",
+   "organizer": "Yayasan Karya Salemba Empat (KSE)",
+   "registration_url": "https://kse.or.id/beasiswa",
+   "source_url": "https://kse.or.id/beasiswa",
+   "verified_at": "2026-12-03T23:34:30.866Z",
+   "updated_at": "2026-12-03T23:34:30.866Z"
+  },
+  {
+   "slug": "bpi-luar-negeri",
+   "type": "beasiswa",
+   "title": "Beasiswa Pendidikan Indonesia (BPI) Luar Negeri",
+   "summary": "Beasiswa pemerintah untuk studi S1, S2, dan S3 di dalam maupun luar negeri, dikelola Kemdiktisaintek dengan skema per kelompok sasaran.",
+   "levels": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "scope": "internasional",
+   "country": "Berbagai negara",
+   "deadline": null,
+   "is_free": true,
+   "funding_type": "full",
+   "organizer": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi (Kemdiktisaintek)",
+   "registration_url": "https://beasiswa.kemdiktisaintek.go.id/",
+   "source_url": "https://beasiswa.kemdiktisaintek.go.id/",
+   "verified_at": "2026-12-03T23:34:30.866Z",
+   "updated_at": "2026-12-03T23:34:30.866Z"
+  },
+  {
+   "slug": "chevening-scholarship",
+   "type": "beasiswa",
+   "title": "Chevening Scholarship (Britania Raya)",
+   "summary": "Beasiswa penuh pemerintah Inggris untuk program magister satu tahun di universitas UK, terbuka bagi pemimpin muda dari Indonesia.",
+   "levels": [
+    "s2"
+   ],
+   "scope": "internasional",
+   "country": "Britania Raya",
+   "deadline": null,
+   "is_free": true,
+   "funding_type": "full",
+   "organizer": "Foreign, Commonwealth & Development Office (FCDO), Britania Raya",
+   "registration_url": "https://www.chevening.org/apply/",
+   "source_url": "https://www.chevening.org/scholarships/application-timeline/",
+   "verified_at": "2026-12-03T23:34:30.866Z",
+   "updated_at": "2026-12-03T23:34:30.866Z"
+  },
+  {
+   "slug": "erasmus-mundus-joint-masters",
+   "type": "beasiswa",
+   "title": "Erasmus Mundus Joint Masters Scholarship",
+   "summary": "Beasiswa penuh Uni Eropa untuk program magister gabungan di beberapa universitas Eropa, termasuk biaya kuliah, perjalanan, dan tunjangan hidup.",
+   "levels": [
+    "s2"
+   ],
+   "scope": "internasional",
+   "country": "Eropa (multi-negara)",
+   "deadline": null,
+   "is_free": true,
+   "funding_type": "full",
+   "organizer": "European Education and Culture Executive Agency (EACEA), Uni Eropa",
+   "registration_url": "https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/erasmus-mundus-joint-masters-scholarships",
+   "source_url": "https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/erasmus-mundus-joint-masters-scholarships",
+   "verified_at": "2026-12-03T23:34:30.866Z",
+   "updated_at": "2026-12-03T23:34:30.866Z"
+  },
+  {
+   "slug": "csc-chinese-government-scholarship",
+   "type": "beasiswa",
+   "title": "Chinese Government Scholarship (CSC)",
+   "summary": "Beasiswa penuh pemerintah Tiongkok untuk S1, S2, dan S3 di universitas Tiongkok, meliputi kuliah, asrama, tunjangan, dan asuransi.",
+   "levels": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "scope": "internasional",
+   "country": "Tiongkok",
+   "deadline": null,
+   "is_free": true,
+   "funding_type": "full",
+   "organizer": "China Scholarship Council (CSC), Kementerian Pendidikan Tiongkok",
+   "registration_url": "https://www.campuschina.org/",
+   "source_url": "https://campuschina.org/content/details3_74776.html",
+   "verified_at": "2026-12-03T23:34:30.866Z",
+   "updated_at": "2026-12-03T23:34:30.866Z"
+  },
+  {
+   "slug": "swiss-government-excellence-scholarships",
+   "type": "beasiswa",
+   "title": "Swiss Government Excellence Scholarships",
+   "summary": "Beasiswa pemerintah Swiss untuk peneliti muda dan calon doktor, mencakup tunjangan bulanan, asuransi kesehatan, dan tunjangan perumahan.",
+   "levels": [
+    "s3"
+   ],
+   "scope": "internasional",
+   "country": "Swiss",
+   "deadline": null,
+   "is_free": true,
+   "funding_type": "full",
+   "organizer": "Federal Commission for Scholarships for Foreign Students (FCS), Swiss",
+   "registration_url": "https://www.sbfi.admin.ch/sbfi/en/home/education/scholarships-and-grants/swiss-government-excellence-scholarships.html",
+   "source_url": "https://www.sbfi.admin.ch/sbfi/en/home/education/scholarships-and-grants/swiss-government-excellence-scholarships.html",
+   "verified_at": "2026-12-03T23:34:30.866Z",
+   "updated_at": "2026-12-03T23:34:30.866Z"
+  },
+  {
+   "slug": "gates-cambridge-scholarship",
+   "type": "beasiswa",
+   "title": "Gates Cambridge Scholarship",
+   "summary": "Beasiswa penuh untuk S2 dan S3 di University of Cambridge, mencakup biaya kuliah dan tunjangan hidup bagi mahasiswa internasional.",
+   "levels": [
+    "s2",
+    "s3"
+   ],
+   "scope": "internasional",
+   "country": "Britania Raya",
+   "deadline": null,
+   "is_free": true,
+   "funding_type": "full",
+   "organizer": "Gates Cambridge Trust, University of Cambridge",
+   "registration_url": "https://www.gatescambridge.org/apply/",
+   "source_url": "https://www.gatescambridge.org/apply/timeline",
+   "verified_at": "2026-12-03T23:34:30.866Z",
+   "updated_at": "2026-12-03T23:34:30.866Z"
+  },
+  {
+   "slug": "osn-astronomi",
+   "type": "lomba",
+   "title": "OSN Bidang Astronomi (SMA/MA/SMK)",
+   "summary": "Bidang astronomi OSN untuk siswa SMA: teori, analisis data, dan observasi; jalur pembinaan menuju IOAA.",
+   "levels": [
+    "sma",
+    "smk"
+   ],
+   "scope": "nasional",
+   "country": "Indonesia",
+   "deadline": null,
+   "is_free": true,
+   "funding_type": null,
+   "organizer": "Pusat Prestasi Nasional (Puspresnas), Kemendikdasmen",
+   "registration_url": "https://daftar-bpti.kemendikdasmen.go.id/",
+   "source_url": "https://pusatprestasinasional.kemendikdasmen.go.id/event/riset-dan-inovasi/sma/olimpiade-sains-nasional-2026-2026-sma",
+   "verified_at": "2026-12-03T23:34:30.866Z",
+   "updated_at": "2026-12-03T23:34:30.866Z"
+  },
+  {
+   "slug": "fiksi",
+   "type": "lomba",
+   "title": "Festival Inovasi dan Kewirausahaan Siswa Nasional (FIKSI)",
+   "summary": "Kompetisi ide dan usaha siswa SMA/SMK bertema ekonomi hijau, ekonomi kreatif, dan ekonomi digital.",
+   "levels": [
+    "sma",
+    "smk"
+   ],
+   "scope": "nasional",
+   "country": "Indonesia",
+   "deadline": null,
+   "is_free": true,
+   "funding_type": null,
+   "organizer": "Pusat Prestasi Nasional (Puspresnas), Kemendikdasmen",
+   "registration_url": "https://daftar-bpti.kemendikdasmen.go.id/",
+   "source_url": "https://pusatprestasinasional.kemendikdasmen.go.id/event/riset-dan-inovasi/sma/festival-inovasi-dan-kewirausahaan-siswa-nasional-2026-2026-sma",
+   "verified_at": "2026-12-03T23:34:30.866Z",
+   "updated_at": "2026-12-03T23:34:30.866Z"
+  },
+  {
+   "slug": "isef",
+   "type": "lomba",
+   "title": "Regeneron International Science and Engineering Fair (ISEF)",
+   "summary": "Pameran riset sains remaja terbesar dunia; siswa SMA lolos lewat fair afiliasi, bukan pendaftaran langsung.",
+   "levels": [
+    "sma"
+   ],
+   "scope": "nasional",
+   "country": "Amerika Serikat",
+   "deadline": null,
+   "is_free": true,
+   "funding_type": null,
+   "organizer": "Society for Science",
+   "registration_url": "https://findafair.societyforscience.org/",
+   "source_url": "https://www.societyforscience.org/isef/",
+   "verified_at": "2026-12-03T23:34:30.866Z",
+   "updated_at": "2026-12-03T23:34:30.866Z"
+  },
+  {
+   "slug": "peksiminas",
+   "type": "lomba",
+   "title": "Pekan Seni Mahasiswa Nasional (Peksiminas)",
+   "summary": "Pesta seni mahasiswa nasional dengan 15 tangkai lomba, dari musik dan tari hingga film pendek.",
+   "levels": [
+    "d3",
+    "s1"
+   ],
+   "scope": "nasional",
+   "country": "Indonesia",
+   "deadline": null,
+   "is_free": true,
+   "funding_type": null,
+   "organizer": "Direktorat Pembelajaran dan Kemahasiswaan (Belmawa) & Badan Pembina Seni Mahasiswa Indonesia (BPSMI)",
+   "registration_url": "https://simbelmawa.kemdiktisaintek.go.id/peksiminas",
+   "source_url": "https://simbelmawa.kemdiktisaintek.go.id/portal/panduan-pekan-seni-mahasiswa-nasional-peksiminas-xviii-tahun-2026",
+   "verified_at": "2026-12-03T23:34:30.866Z",
+   "updated_at": "2026-12-03T23:34:30.866Z"
+  },
+  {
+   "slug": "gemastik",
+   "type": "lomba",
+   "title": "GEMASTIK (Pagelaran Mahasiswa Nasional Bidang TIK)",
+   "summary": "Pagelaran TIK nasional dengan 11 cabang, dari pemrograman dan keamanan siber hingga UX dan game.",
+   "levels": [
+    "d3",
+    "s1"
+   ],
+   "scope": "nasional",
+   "country": "Indonesia",
+   "deadline": null,
+   "is_free": true,
+   "funding_type": null,
+   "organizer": "Direktorat Pembelajaran dan Kemahasiswaan (Belmawa), Kemdiktisaintek",
+   "registration_url": "https://kompetisicerdas.kemdiktisaintek.go.id/gemastik/",
+   "source_url": "https://kemdiktisaintek.go.id/announcement/article/penawaran-gemastik-2026",
+   "verified_at": "2026-12-03T23:34:30.866Z",
+   "updated_at": "2026-12-03T23:34:30.866Z"
+  },
+  {
+   "slug": "kontes-robot-terbang-indonesia",
+   "type": "lomba",
+   "title": "Kontes Robot Terbang Indonesia (KRTI)",
+   "summary": "Kompetisi wahana terbang nirawak (UAV) nasional dengan lima divisi, dari fixed-wing hingga VTOL.",
+   "levels": [
+    "d3",
+    "s1"
+   ],
+   "scope": "nasional",
+   "country": "Indonesia",
+   "deadline": null,
+   "is_free": true,
+   "funding_type": null,
+   "organizer": "Direktorat Pembelajaran dan Kemahasiswaan (Belmawa), Kemdiktisaintek",
+   "registration_url": "https://kompetisicerdas.kemdiktisaintek.go.id/",
+   "source_url": "https://simbelmawa.kemdiktisaintek.go.id/portal/krti-2026-siap-digelar-di-ikn-94-tim-mahasiswa-adu-inovasi-teknologi-pesawat-nirawak",
+   "verified_at": "2026-12-03T23:34:30.866Z",
+   "updated_at": "2026-12-03T23:34:30.866Z"
+  },
+  {
+   "slug": "kontes-kapal-indonesia",
+   "type": "lomba",
+   "title": "Kontes Kapal Indonesia (KKI)",
+   "summary": "Kontes desain dan prototipe kapal coast guard untuk mahasiswa, digelar tahunan oleh Belmawa.",
+   "levels": [
+    "d3",
+    "s1"
+   ],
+   "scope": "nasional",
+   "country": "Indonesia",
+   "deadline": null,
+   "is_free": true,
+   "funding_type": null,
+   "organizer": "Direktorat Pembelajaran dan Kemahasiswaan (Belmawa), Kemdiktisaintek",
+   "registration_url": "https://kompetisicerdas.kemdiktisaintek.go.id/",
+   "source_url": "https://www.kemdiktisaintek.go.id/announcement/article/penawaran-kki-2026",
+   "verified_at": "2026-12-03T23:34:30.866Z",
+   "updated_at": "2026-12-03T23:34:30.866Z"
+  },
+  {
+   "slug": "onmipa-pt",
+   "type": "lomba",
+   "title": "ON MIPA-PT (Olimpiade Nasional Matematika dan IPA Perguruan Tinggi)",
+   "summary": "Olimpiade matematika, fisika, kimia, dan biologi tingkat nasional untuk mahasiswa S1/D4.",
+   "levels": [
+    "s1"
+   ],
+   "scope": "nasional",
+   "country": "Indonesia",
+   "deadline": null,
+   "is_free": true,
+   "funding_type": null,
+   "organizer": "Direktorat Pembelajaran dan Kemahasiswaan (Belmawa), Kemdiktisaintek",
+   "registration_url": "https://kompetisicerdas.kemdiktisaintek.go.id/",
+   "source_url": "https://kompetisicerdas.kemdiktisaintek.go.id/wp-content/uploads/2026/03/Panduan-ONMIPA-2026-FINAL.pdf",
+   "verified_at": "2026-12-03T23:34:30.866Z",
+   "updated_at": "2026-12-03T23:34:30.866Z"
+  },
+  {
+   "slug": "nudc",
+   "type": "lomba",
+   "title": "NUDC (National University Debating Championship)",
+   "summary": "Kejuaraan debat mahasiswa berbahasa Inggris, berjenjang dari kampus hingga nasional.",
+   "levels": [
+    "d3",
+    "s1"
+   ],
+   "scope": "nasional",
+   "country": "Indonesia",
+   "deadline": null,
+   "is_free": true,
+   "funding_type": null,
+   "organizer": "Direktorat Jenderal Pendidikan Tinggi, Kemdiktisaintek",
+   "registration_url": "https://simbelmawa.kemdiktisaintek.go.id/",
+   "source_url": "https://www.kemdiktisaintek.go.id/news/article/nudc-dan-kdmi-2025-jalur-cepat-mahasiswa-asah-nalar-kritis-dan-keterampilan-komunikasi",
+   "verified_at": "2026-12-03T23:34:30.866Z",
+   "updated_at": "2026-12-03T23:34:30.866Z"
+  },
+  {
+   "slug": "shell-eco-marathon",
+   "type": "lomba",
+   "title": "Shell Eco-marathon",
+   "summary": "Kompetisi kendaraan super hemat energi mahasiswa; 2027 digelar di AS, Polandia, dan Brasil.",
+   "levels": [
+    "d3",
+    "s1"
+   ],
+   "scope": "internasional",
+   "country": "Amerika Serikat",
+   "deadline": null,
+   "is_free": true,
+   "funding_type": null,
+   "organizer": "Shell",
+   "registration_url": "https://register.makethefuture.shell/",
+   "source_url": "https://www.shellecomarathon.com/programme.html",
    "verified_at": "2026-12-03T23:34:30.866Z",
    "updated_at": "2026-12-03T23:34:30.866Z"
   }

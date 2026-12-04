@@ -65,6 +65,26 @@ npx next build --webpack
 > Turbopack butuh junction/symlink; di drive `H:` (tanpa symlink) build harus
 > jalan di drive lain. `npm run build` sudah memakai `--webpack`.
 
+## Analytics
+
+Tanpa skrip pihak ketiga & tanpa cookie: statistik pengunjung dibaca langsung
+dari GitHub Traffic API (butuh push access, hanya menyimpan 14 hari terakhir).
+
+```bash
+npm run stats:traffic
+```
+
+## Pemeliharaan
+
+```bash
+npm run verify:links   # cek semua sourceUrl, tulis lib/seed/link-status.json (persisten)
+npm run db:stats       # ringkasan dataset
+npm run stats:traffic  # statistik pengunjung 14 hari
+```
+
+Hasil `verify:links` disimpan ke `lib/seed/link-status.json` dan di-merge lagi
+saat `data:export`, jadi status tautan tidak hilang walau database di-reset.
+
 ## Struktur
 
 | Path | Isi |
