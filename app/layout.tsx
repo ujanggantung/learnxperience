@@ -4,7 +4,6 @@ import "./globals.css";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { MobileNav } from "@/components/mobile-nav";
-import { CommandK } from "@/components/command-k";
 import { site } from "@/lib/site";
 import { jsonLdScript, organizationJsonLd, websiteJsonLd } from "@/lib/jsonld";
 
@@ -58,6 +57,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="id" className={`${font.variable} h-full`}>
       <body className="flex min-h-full flex-col pb-16 md:pb-0">
         <script
+          // Tema terpasang sebelum paint supaya tidak flash.
+          dangerouslySetInnerHTML={{
+            __html: `(function(){try{var t=localStorage.getItem("learnxperience:theme");if(t!=="light"&&t!=="dark"){t=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";}document.documentElement.setAttribute("data-theme",t);document.documentElement.style.colorScheme=t;}catch(e){}})();`,
+          }}
+        />
+        <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: jsonLdScript(websiteJsonLd()) }}
         />
@@ -69,7 +74,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main className="flex-1 pb-20 md:pb-0">{children}</main>
         <SiteFooter />
         <MobileNav />
-        <CommandK />
       </body>
     </html>
   );

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { site } from "@/lib/site";
 import { IconBookmark, IconSearch } from "@/components/icons";
+import { ThemeToggle } from "@/components/theme-toggle";
 import { CmdKHandler } from "@/components/cmdk";
 
 const nav = [
@@ -37,6 +38,7 @@ export function SiteHeader() {
         </nav>
 
         <div className="ml-auto flex items-center gap-2">
+          <ThemeToggle />
           <Link
             href="/cari"
             className="focus-ring flex h-10 items-center gap-2 rounded-xl border bg-[var(--surface-2)] px-3 text-sm text-muted transition hover:border-brand-300 md:w-56"
