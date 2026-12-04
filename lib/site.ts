@@ -50,5 +50,4 @@ export const DEADLINE_BUCKETS = [
 export const SORTS = [
   { value: "deadline", label: "Deadline terdekat" },
   { value: "newest", label: "Terbaru diverifikasi" },
-  { value: "popular", label: "Paling dilihat" },
 ] as const;

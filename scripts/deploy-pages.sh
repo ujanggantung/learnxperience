@@ -42,6 +42,14 @@ npm run db:reset
 echo "▸ export dataset"
 npm run data:export
 
+# Opsional: cek ulang semua link sumber sebelum build (lambat, ~15 menit).
+# Tanpa LX_VERIFY=1, dataset memakai linkStatus terakhir yang tersimpan di seed.
+if [ "${LX_VERIFY:-0}" = "1" ]; then
+  echo "▸ verify links (lambat)"
+  npm run verify:links || echo "  ! ada link bermasalah — lanjut build, status tersimpan di dataset"
+  npm run data:export
+fi
+
 echo "▸ next build (static export)"
 NEXT_PUBLIC_SITE_URL="$SITE_URL" \
 NEXT_PUBLIC_BASE_PATH="$BASE_PATH" \

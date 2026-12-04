@@ -52,7 +52,8 @@ async function check(url: string): Promise<{ status: CheckResult; code?: number;
 }
 
 async function main() {
-  const onlyBroken = process.argv.includes("--update");
+  // Status link SELALU ditulis ke DB — kalau hanya dengan flag, hasilnya hilang
+  // setiap `db:reset` dan kolom linkStatus jadi "unknown" selamanya.
   const rows = await db
     .select({
       id: opportunities.id,
@@ -72,12 +73,11 @@ async function main() {
     const res = await check(target);
     if (res.status === "broken") broken.push(`${row.slug} — ${res.code} — ${target}`);
 
-    if (onlyBroken) {
-      await db
-        .update(opportunities)
-        .set({ linkStatus: res.status, linkCheckedAt: new Date() })
-        .where(eq(opportunities.id, row.id));
-    }
+    await db
+      .update(opportunities)
+      .set({ linkStatus: res.status, linkCheckedAt: new Date() })
+      .where(eq(opportunities.id, row.id));
+
     const icon = res.status === "ok" ? "OK " : res.status === "broken" ? "BAD" : "?? ";
     console.log(`${icon} ${row.slug} ${res.code ?? res.note ?? ""}`);
   }

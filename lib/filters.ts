@@ -12,7 +12,7 @@ export interface ListParams {
   /** true = hanya yang benar-benar masih bisa didaftari hari ini. */
   openNow?: boolean;
   q?: string;
-  sort?: "deadline" | "newest" | "popular";
+  sort?: "deadline" | "newest";
   page?: number;
   perPage?: number;
 }
@@ -46,7 +46,7 @@ export function parseListParams(sp: Record<string, string | string[] | undefined
     deadlineIn: Number.isFinite(deadlineRaw) && deadlineRaw > 0 ? deadlineRaw : undefined,
     openNow: split(sp.buka)[0] === "1" ? true : undefined,
     q: (split(sp.q)[0] ?? "").slice(0, 80) || undefined,
-    sort: sortRaw === "newest" || sortRaw === "popular" ? sortRaw : "deadline",
+    sort: sortRaw === "newest" ? sortRaw : "deadline",
     page,
     perPage: 24,
   };

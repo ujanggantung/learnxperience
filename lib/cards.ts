@@ -48,7 +48,6 @@ export function filterCards(params: ListParams, source: Opp[] = allCards): Opp[]
 
   list = [...list].sort((a, b) => {
     if (params.sort === "newest") return (b.verifiedAt ?? "").localeCompare(a.verifiedAt ?? "");
-    if (params.sort === "popular") return b.viewCount - a.viewCount;
     // deadline: buka dulu → jadwal belum diumumkan → sudah tutup
     const rank = (d: string | null) => (d === null ? 1 : d >= today ? 0 : 2);
     const ra = rank(a.deadline);
