@@ -1,0 +1,338 @@
+{
+ "kip-kuliah": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:00.168Z"
+ },
+ "beasiswa-unggulan": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:00.746Z"
+ },
+ "beasiswa-pendidikan-indonesia-doktor": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:01.300Z"
+ },
+ "bpddi-beasiswa-program-doktor-dosen": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:01.468Z"
+ },
+ "omi-matematika": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:02.050Z"
+ },
+ "bpi-gtk-guru-calon-guru": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:02.715Z"
+ },
+ "lpdp-dalam-negeri": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:03.195Z"
+ },
+ "djarum-beasiswa-plus": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:03.698Z"
+ },
+ "teladan-tanoto-foundation": {
+  "status": "unknown",
+  "checkedAt": "2026-12-04T15:17:03.896Z"
+ },
+ "bebras": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:04.646Z"
+ },
+ "beasiswa-politeknik-astra": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:05.027Z"
+ },
+ "pertamina-sobat-bumi": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:05.331Z"
+ },
+ "astra-1st": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:05.476Z"
+ },
+ "beasiswa-cendekia-baznas": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:06.063Z"
+ },
+ "osn-smp": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:06.578Z"
+ },
+ "beasiswa-riset-baznas": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:06.927Z"
+ },
+ "bright-scholarship-ybm-brilian": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:09.068Z"
+ },
+ "beasiswa-bakti-bca": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:09.200Z"
+ },
+ "beasiswa-ppbp-ppti-bca": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:09.392Z"
+ },
+ "bsi-scholarship": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:09.966Z"
+ },
+ "beasiswa-talenta-digital-ubsi": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:10.470Z"
+ },
+ "kjmu-kartu-jakarta-mahasiswa-unggul": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:13.303Z"
+ },
+ "beasiswa-jakarta-unggul-s2": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:14.494Z"
+ },
+ "beasiswa-sdm-sawit": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:16.163Z"
+ },
+ "bantuan-penyelesaian-pendidikan-kemenag": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:17.199Z"
+ },
+ "beasiswa-pesantren-kemenag": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:17.855Z"
+ },
+ "beasiswa-unggulan-keagamaan-magister-doktor": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:18.453Z"
+ },
+ "osn-sma": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:18.541Z"
+ },
+ "beasiswa-kse": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:20.292Z"
+ },
+ "beasiswa-prestasi-telkom-university": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:20.476Z"
+ },
+ "lpdp-beasiswa-luar-negeri": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:21.613Z"
+ },
+ "beasiswa-garuda-s1-luar-negeri": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:21.748Z"
+ },
+ "bpi-luar-negeri": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:21.806Z"
+ },
+ "daad-epos": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:22.434Z"
+ },
+ "chevening-scholarship": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:24.248Z"
+ },
+ "fulbright-masters-degree": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:24.908Z"
+ },
+ "australia-awards-scholarships": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:26.859Z"
+ },
+ "mext-scholarship": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:27.574Z"
+ },
+ "global-korea-scholarship": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:28.899Z"
+ },
+ "turkiye-burslari": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:29.850Z"
+ },
+ "erasmus-mundus-joint-masters": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:31.040Z"
+ },
+ "stipendium-hungaricum": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:32.071Z"
+ },
+ "csc-chinese-government-scholarship": {
+  "status": "unknown",
+  "checkedAt": "2026-12-04T15:17:43.478Z"
+ },
+ "taiwan-moe-scholarship": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:46.588Z"
+ },
+ "kaust-fellowship": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:48.116Z"
+ },
+ "nl-scholarship": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:49.228Z"
+ },
+ "eiffel-excellence-scholarship": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:50.510Z"
+ },
+ "sisgp": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:51.282Z"
+ },
+ "swiss-government-excellence-scholarships": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:53.033Z"
+ },
+ "brunei-government-scholarship": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:55.030Z"
+ },
+ "gates-cambridge-scholarship": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:56.904Z"
+ },
+ "osn-sd": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:56.993Z"
+ },
+ "osn-astronomi": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:57.075Z"
+ },
+ "o2sn": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:57.166Z"
+ },
+ "fls3n": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:57.264Z"
+ },
+ "lks-smk": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:17:57.358Z"
+ },
+ "opsi": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:18:00.676Z"
+ },
+ "fiksi": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:18:00.763Z"
+ },
+ "ldi": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:18:08.111Z"
+ },
+ "olimpiade-madrasah-indonesia": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:18:08.648Z"
+ },
+ "ikmc": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:18:09.118Z"
+ },
+ "amc": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:18:09.458Z"
+ },
+ "iymc": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:18:10.994Z"
+ },
+ "isef": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:18:11.113Z"
+ },
+ "world-scholars-cup": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:18:13.368Z"
+ },
+ "sayembara-cerdik": {
+  "status": "unknown",
+  "checkedAt": "2026-12-04T15:18:13.506Z"
+ },
+ "ofi-fisika": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:18:14.193Z"
+ },
+ "pkm-pimnas": {
+  "status": "unknown",
+  "checkedAt": "2026-12-04T15:18:14.277Z"
+ },
+ "peksiminas": {
+  "status": "unknown",
+  "checkedAt": "2026-12-04T15:18:14.331Z"
+ },
+ "satria-data": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:18:14.427Z"
+ },
+ "gemastik": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:18:14.900Z"
+ },
+ "kontes-robot-indonesia": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:18:15.195Z"
+ },
+ "kontes-robot-terbang-indonesia": {
+  "status": "unknown",
+  "checkedAt": "2026-12-04T15:18:15.242Z"
+ },
+ "kontes-mobil-hemat-energi": {
+  "status": "unknown",
+  "checkedAt": "2026-12-04T15:18:15.300Z"
+ },
+ "kontes-kapal-indonesia": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:18:15.691Z"
+ },
+ "kompetisi-jembatan-indonesia": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:18:16.104Z"
+ },
+ "onmipa-pt": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:18:16.282Z"
+ },
+ "pilmapres": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:18:23.399Z"
+ },
+ "nudc": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:18:23.769Z"
+ },
+ "icpc-asia-jakarta": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:18:24.573Z"
+ },
+ "shell-eco-marathon": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:18:24.859Z"
+ },
+ "huawei-ict-competition": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:18:25.118Z"
+ },
+ "google-solution-challenge": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:18:26.391Z"
+ },
+ "arkavidia": {
+  "status": "ok",
+  "checkedAt": "2026-12-04T15:18:26.582Z"
+ }
+}
