@@ -61,6 +61,12 @@ function xmlEscape(s: string) {
   return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 }
 
+/** Buang kolom hitungan yang belum dipakai (selalu 0) dari output publik. */
+function stripCounters<T extends { viewCount: number; saveCount: number }>(r: T) {
+  const { viewCount: _v, saveCount: _s, ...rest } = r;
+  return rest;
+}
+
 async function main() {
   const client = new PGlite(process.env.PGLITE_PATH ?? ".data/pg");
   await client.waitReady;
@@ -96,7 +102,7 @@ async function main() {
   const topicRows = await db.select().from(topics);
 
   fs.mkdirSync(OUT, { recursive: true });
-  fs.writeFileSync(path.join(OUT, "items.json"), JSON.stringify(published));
+  fs.writeFileSync(path.join(OUT, "items.json"), JSON.stringify(published.map(stripCounters)));
   fs.writeFileSync(path.join(OUT, "cards.json"), JSON.stringify(published.map(card)));
   fs.writeFileSync(
     path.join(OUT, "topics.json"),
@@ -128,7 +134,7 @@ async function main() {
     JSON.stringify({ meta: { total: list.length, generated_at: new Date().toISOString(), license: "CC BY 4.0" }, data: list }, null, 1),
   );
   for (const r of published) {
-    const detail = { ...r, api_url: `${SITE}/api/v1/detail/${r.slug}.json` };
+    const detail = { ...stripCounters(r), api_url: `${SITE}/api/v1/detail/${r.slug}.json` };
     fs.writeFileSync(path.join(apiDir, "detail", `${r.slug}.json`), JSON.stringify(detail, null, 1));
   }
 

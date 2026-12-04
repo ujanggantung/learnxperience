@@ -43,8 +43,6 @@ export interface Opp {
   staleAfterDays: number | null;
   linkStatus: string | null;
   linkCheckedAt: string | null;
-  viewCount: number;
-  saveCount: number;
   createdAt: string | null;
   updatedAt: string | null;
 }
